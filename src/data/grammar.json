@@ -1,0 +1,3077 @@
+[
+  {
+    "id": "gram-a1-01",
+    "level": "A1",
+    "order": 1,
+    "titleDe": "Personalpronomen im Nominativ",
+    "titleVi": "Đại từ nhân xưng",
+    "summary": "Cách dùng các đại từ nhân xưng làm chủ ngữ (ich, du, er, sie, es, wir, ihr, sie, Sie) và phân biệt ngôi xưng thân mật – lịch sự trong tiếng Đức.",
+    "explanation": [
+      "Đại từ nhân xưng ở cách chủ ngữ (Nominativ) đóng vai trò làm chủ thể thực hiện hành động trong câu, tương tự như 'tôi, bạn, anh ấy, chúng tôi...' trong tiếng Việt. Đây là nền tảng quan trọng nhất ở trình độ A1 vì mọi động từ trong tiếng Đức đều phải chia biến đổi đuôi phụ thuộc trực tiếp vào đại từ nhân xưng đi kèm.",
+      "Ở ngôi thứ ba số ít, tiếng Đức phân chia thành 3 đại từ: 'er' (anh ấy / vật giống đực - der), 'sie' (cô ấy / vật giống cái - die) và 'es' (nó / vật giống trung - das). Khác với tiếng Việt hay tiếng Anh dùng 'it' cho mọi đồ vật, trong tiếng Đức một chiếc bàn ('der Tisch' - giống đực) sẽ được thay thế bằng 'er', còn chiếc túi ('die Tasche' - giống cái) được thay bằng 'sie'.",
+      "Khi giao tiếp trực tiếp với người đối diện, tiếng Đức phân biệt rất rõ mức độ thân mật và lịch sự: 'du' dùng cho một người thân thiết (bạn bè, người thân, trẻ em), 'ihr' dùng cho một nhóm người thân thiết ('các bạn'), còn 'Sie' (luôn viết hoa chữ S ở mọi vị trí trong câu) dùng để xưng hô lịch sự với người lạ, cấp trên, đối tác cho cả một người ('Ngài/Ông/Bà/Anh/Chị') lẫn nhiều người.",
+      "Người học cần đặc biệt lưu ý ba chữ 'sie/Sie' có phát âm giống hệt nhau nhưng khác nhau về nghĩa và cách chia động từ: 'sie' viết thường đi với động từ đuôi -t có nghĩa là 'cô ấy', 'sie' viết thường đi với động từ đuôi -en có nghĩa là 'họ/chúng nó', còn 'Sie' viết hoa đi với động từ đuôi -en mang nghĩa trang trọng 'Ngài/Quý vị'."
+    ],
+    "formulas": [
+      {
+        "label": "Ngôi số ít (Singular)",
+        "pattern": "ich (tôi) | du (bạn - thân mật) | er (anh ấy/der) | sie (cô ấy/die) | es (nó/das)",
+        "note": "Đại từ 'ich' chỉ viết hoa khi đứng đầu câu, không viết hoa giữa câu như 'I' trong tiếng Anh."
+      },
+      {
+        "label": "Ngôi số nhiều (Plural) & Xưng hô lịch sự",
+        "pattern": "wir (chúng tôi) | ihr (các bạn - thân mật) | sie (họ) | Sie (Ngài/Quý vị - lịch sự)",
+        "note": "'Sie' lịch sự luôn viết hoa chữ cái đầu dù đứng ở bất kỳ đâu trong câu."
+      },
+      {
+        "label": "Thay thế danh từ bằng đại từ ngôi thứ 3",
+        "pattern": "der-Nomen → er | die-Nomen (số ít) → sie | das-Nomen → es | die-Nomen (số nhiều) → sie",
+        "note": "Đại từ thay thế phụ thuộc vào giống ngữ pháp (Genus) của danh từ chứ không chỉ giới tính sinh học."
+      },
+      {
+        "label": "Quy tắc chọn du / ihr / Sie",
+        "pattern": "1 người quen → du | Nhiều người quen → ihr | 1 hoặc nhiều người cần lịch sự → Sie",
+        "note": "Trong môi trường công sở, cửa hàng hoặc gặp lần đầu ở Đức, luôn ưu tiên dùng 'Sie'."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich heiße Minh und ich komme aus Vietnam.",
+        "vi": "Tôi tên là Minh và tôi đến từ Việt Nam.",
+        "note": "Chữ 'ich' thứ hai đứng giữa câu nên viết thường."
+      },
+      {
+        "de": "Woher kommst du? – Ich komme aus Hanoi.",
+        "vi": "Bạn đến từ đâu? – Mình đến từ Hà Nội.",
+        "note": "Dùng 'du' khi hỏi chuyện bạn bè đồng trang lứa."
+      },
+      {
+        "de": "Guten Tag, Herr Müller! Wo wohnen Sie?",
+        "vi": "Xin chào ông Müller! Ông sống ở đâu ạ?",
+        "note": "Đi kèm danh xưng 'Herr/Frau + Họ' luôn phải dùng đại từ lịch sự 'Sie'."
+      },
+      {
+        "de": "Der Kaffee ist heiß. Er schmeckt sehr gut.",
+        "vi": "Cà phê đang nóng. Nó rất ngon.",
+        "note": "'Der Kaffee' mang giống đực nên câu sau dùng đại từ 'er' để thay thế."
+      },
+      {
+        "de": "Anna und Lukas lernen Deutsch. Sie sind sehr fleißig.",
+        "vi": "Anna và Lukas đang học tiếng Đức. Họ rất chăm chỉ.",
+        "note": "'Sie' đầu câu viết hoa do đứng đầu câu, mang nghĩa là 'họ' (thay cho Anna và Lukas)."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Heute gehe Ich in die Schule.",
+        "right": "Heute gehe ich in die Schule.",
+        "reason": "Ảnh hưởng từ chữ 'I' trong tiếng Anh khiến người học viết hoa 'Ich' giữa câu; trong tiếng Đức 'ich' luôn viết thường trừ khi đứng đầu câu."
+      },
+      {
+        "wrong": "Der Tisch ist neu. Es ist groß.",
+        "right": "Der Tisch ist neu. Er ist groß.",
+        "reason": "Dịch từng từ 'nó = es' từ tiếng Việt/Anh sang tiếng Đức là sai vì 'der Tisch' là danh từ giống đực nên phải thay bằng 'er'."
+      },
+      {
+        "wrong": "Frau Weber, wie heißen du?",
+        "right": "Frau Weber, wie heißen Sie?",
+        "reason": "Khi gọi ai đó bằng 'Herr' hoặc 'Frau' kèm họ (xưng hô trang trọng), bắt buộc dùng 'Sie' chứ không được dùng 'du'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-01-ex1",
+        "question": "Điền đại từ thích hợp: „Guten Morgen, Frau Schmidt! Wie geht es ___?“ – „Danke, gut. Und woher kommen ___?“",
+        "options": [
+          "du",
+          "ihr",
+          "Sie",
+          "sie"
+        ],
+        "correctIndex": 2,
+        "explanation": "Giao tiếp với 'Frau Schmidt' là ngữ cảnh lịch sự, trang trọng nên đại từ chủ ngữ ở câu hỏi thứ hai phải là 'Sie' (viết hoa)."
+      },
+      {
+        "id": "gram-a1-01-ex2",
+        "question": "Chọn đại từ thay thế đúng: „Das Buch liegt auf dem Tisch. ___ ist sehr interessant.“",
+        "options": [
+          "Es",
+          "Sie",
+          "Er",
+          "Ihr"
+        ],
+        "correctIndex": 0,
+        "explanation": "Danh từ 'das Buch' mang giống trung (das), do đó đại từ nhân xưng thay thế ở câu sau là 'Es'."
+      },
+      {
+        "id": "gram-a1-01-ex3",
+        "question": "Khi nói chuyện trực tiếp với hai người bạn thân (Lisa và Tom), bạn dùng đại từ nào để gọi 'các bạn'?",
+        "options": [
+          "du",
+          "ihr",
+          "wir",
+          "sie"
+        ],
+        "correctIndex": 1,
+        "explanation": "'du' dùng cho 1 người bạn, còn khi nói trực tiếp với 2 người bạn trở lên ('các bạn') ta dùng ngôi thứ hai số nhiều 'ihr'."
+      },
+      {
+        "id": "gram-a1-01-ex4",
+        "question": "Chọn đại từ đúng: „Mein Bruder und ich wohnen in Berlin. ___ studieren zusammen.“",
+        "options": [
+          "Ihr",
+          "Sie",
+          "Er",
+          "Wir"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cụm 'Mein Bruder und ich' (Anh trai tôi và tôi) tương đương ngôi thứ nhất số nhiều 'wir' (chúng tôi)."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-02",
+    "level": "A1",
+    "order": 2,
+    "titleDe": "Verben sein und haben",
+    "titleVi": "Động từ sein và haben",
+    "summary": "Cách chia và cách sử dụng hai động từ cốt lõi nhất trong tiếng Đức: sein (thì, là, ở) và haben (có).",
+    "explanation": [
+      "Hai động từ 'sein' (thì, là, ở) và 'haben' (có) là hai động từ xuất hiện với tần suất cao nhất trong tiếng Đức. Cả hai đều là động từ bất quy tắc hoàn toàn ở thì hiện tại (Präsens), vì vậy người học cần học thuộc lòng bảng chia của chúng ngay từ những bài đầu tiên.",
+      "Động từ 'sein' được dùng để giới thiệu tên tuổi, nghề nghiệp, quốc tịch, miêu tả tính chất (đi với tính từ) hoặc chỉ vị trí nơi chốn. Khác với tiếng Việt có thể nói thẳng 'Tôi mệt' hay 'Cô ấy rất đẹp' mà không cần động từ nối, tiếng Đức bắt buộc phải có động từ 'sein': 'Ich bin müde', 'Sie ist sehr schön'.",
+      "Động từ 'haben' mang nghĩa sở hữu ('có cái gì đó'), nói về gia đình, lịch trình thời gian ('có thời gian'), hoặc diễn tả một số trạng thái cơ thể đặc trưng như đói ('Hunger haben'), khát ('Durst haben'), sợ ('Angst haben') hay may mắn ('Glück haben').",
+      "Về lâu dài ở cuối trình độ A1 và sang A2, 'sein' và 'haben' còn đóng vai trò làm trợ động từ (Hilfsverben) để cấu thành thì quá khứ hoàn thành (Perfekt). Việc nắm chắc dạng chia của chúng ở hiện tại sẽ giúp bạn tránh nhầm lẫn xuyên suốt quá trình học tiếng Đức."
+    ],
+    "formulas": [
+      {
+        "label": "Bảng chia động từ sein (thì, là, ở)",
+        "pattern": "ich bin | du bist | er/sie/es ist | wir sind | ihr seid | sie/Sie sind",
+        "note": "Chú ý phân biệt 'wir/sie sind' (đuôi -nd) và 'ihr seid' (đuôi -d, không có n)."
+      },
+      {
+        "label": "Bảng chia động từ haben (có)",
+        "pattern": "ich habe | du hast | er/sie/es hat | wir haben | ihr habt | sie/Sie haben",
+        "note": "Ở ngôi 'du' và 'er/sie/es', chữ 'b' trong gốc từ bị lược bỏ thành 'du hast' và 'er hat'."
+      },
+      {
+        "label": "Nói tuổi và nghề nghiệp với sein",
+        "pattern": "Subjekt + sein + [Số tuổi] (Jahre alt) / [Nghề nghiệp không có mạo từ]",
+        "note": "Tiếng Đức dùng 'sein' (là) để nói tuổi chứ không dùng 'haben': Ich bin 20 Jahre alt."
+      },
+      {
+        "label": "Cụm trạng thái cố định với haben",
+        "pattern": "Hunger haben (đói) | Durst haben (khát) | Zeit haben (rảnh/có thời gian) | Recht haben (có lý)",
+        "note": "Các danh từ này đi với 'haben' và luôn viết hoa chữ cái đầu."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich bin 22 Jahre alt und ich bin Studentin.",
+        "vi": "Tôi 22 tuổi và tôi là nữ sinh viên.",
+        "note": "Dùng 'bin' cho cả tuổi tác lẫn nghề nghiệp (không dùng mạo từ 'eine' trước nghề nghiệp)."
+      },
+      {
+        "de": "Seid ihr heute Abend zu Hause?",
+        "vi": "Tối nay các bạn có ở nhà không?",
+        "note": "'seid' là dạng chia của 'sein' ứng với chủ ngữ 'ihr'."
+      },
+      {
+        "de": "Hast du morgen Zeit? Wir haben Deutschunterricht.",
+        "vi": "Ngày mai bạn có thời gian không? Chúng ta có giờ học tiếng Đức.",
+        "note": "Kết hợp 'du hast' ở câu hỏi và 'wir haben' ở câu trần thuật."
+      },
+      {
+        "de": "Mein Bruder hat großen Hunger und Durst.",
+        "vi": "Anh trai tôi đang rất đói và khát.",
+        "note": "'Mein Bruder' tương đương ngôi 'er' nên động từ 'haben' chia thành 'hat'."
+      },
+      {
+        "de": "Herr und Frau Klein sind sehr freundlich. Sie haben zwei Kinder.",
+        "vi": "Ông bà Klein rất thân thiện. Họ có hai người con.",
+        "note": "Chủ ngữ số nhiều đi với 'sind' và 'haben'."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Ich müde heute.",
+        "right": "Ich bin heute müde.",
+        "reason": "Trong tiếng Việt tính từ có thể làm vị ngữ trực tiếp, nhưng tiếng Đức bắt buộc phải có động từ 'sein' nối chủ ngữ với tính từ."
+      },
+      {
+        "wrong": "Du habst ein schönes Auto.",
+        "right": "Du hast ein schönes Auto.",
+        "reason": "Chia theo quy tắc máy móc thành 'habst' là sai; ngôi 'du' và 'er/sie/es' của 'haben' bỏ chữ 'b' thành 'hast' và 'hat'."
+      },
+      {
+        "wrong": "Ich habe 25 Jahre alt.",
+        "right": "Ich bin 25 Jahre alt.",
+        "reason": "Một số ngoại ngữ dùng động từ 'có' cho tuổi tác, nhưng tiếng Đức luôn dùng động từ 'sein' để nói tuổi."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-02-ex1",
+        "question": "Chọn dạng động từ đúng: „Lisa, ___ du Geschwister?“ – „Ja, ich ___ einen Bruder.“",
+        "options": [
+          "habst / habe",
+          "hast / habe",
+          "bist / bin",
+          "hat / habe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hỏi 'bạn có anh chị em ruột không' dùng động từ 'haben': ngôi 'du' chia là 'hast', ngôi 'ich' chia là 'habe'."
+      },
+      {
+        "id": "gram-a1-02-ex2",
+        "question": "Điền vào chỗ trống: „Kinder, wo ___ ihr? Das Essen ___ fertig!“",
+        "options": [
+          "sind / ist",
+          "habt / hat",
+          "bist / sind",
+          "seid / ist"
+        ],
+        "correctIndex": 3,
+        "explanation": "Hỏi vị trí 'Các con đang ở đâu?' với ngôi 'ihr' dùng 'seid'; câu sau 'Das Essen' (ngôi es) đi với 'ist'."
+      },
+      {
+        "id": "gram-a1-02-ex3",
+        "question": "Câu nào sau đây diễn tả ĐÚNG câu „Tôi đang rất đói“ trong tiếng Đức?",
+        "options": [
+          "Ich habe großen Hunger.",
+          "Ich bin großen Hunger.",
+          "Ich hat großen Hunger.",
+          "Ich sind hungrig."
+        ],
+        "correctIndex": 0,
+        "explanation": "Danh từ 'Hunger' đi với cụm cố định 'Hunger haben'; chủ ngữ 'ich' chia thành 'Ich habe großen Hunger'."
+      },
+      {
+        "id": "gram-a1-02-ex4",
+        "question": "Chọn đáp án đúng: „Meine Eltern ___ Lehrer von Beruf. Sie ___ viel Arbeit.“",
+        "options": [
+          "ist / hat",
+          "seid / habt",
+          "sind / haben",
+          "bin / habe"
+        ],
+        "correctIndex": 2,
+        "explanation": "'Meine Eltern' (bố mẹ tôi) là danh từ số nhiều tương ứng ngôi 'sie' (họ), nên chia 'sind' và 'haben'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-03",
+    "level": "A1",
+    "order": 3,
+    "titleDe": "Regelmäßige Verben im Präsens",
+    "titleVi": "Chia động từ có quy tắc ở thì hiện tại",
+    "summary": "Quy tắc tách gốc động từ và gắn đuôi chia (-e, -st, -t, -en, -t, -en) cho các động từ có quy tắc ở thì hiện tại.",
+    "explanation": [
+      "Phần lớn động từ trong tiếng Đức ở dạng nguyên mẫu (Infinitiv) đều kết thúc bằng đuôi '-en' (ví dụ: lernen, wohnen, kaufen, machen) hoặc đôi khi là '-n' (ví dụ: wandern, sammeln). Khi bỏ phần đuôi '-en' này đi, ta thu được gốc động từ (Verbstamm): lern-, wohn-, kauf-, mach-.",
+      "Để chia động từ có quy tắc (còn gọi là động từ yếu - schwache Verben) ở thì hiện tại (Präsens), bạn chỉ cần giữ nguyên gốc động từ và gắn thêm đuôi tương ứng với từng chủ ngữ: ich (-e), du (-st), er/sie/es (-t), wir (-en), ihr (-t), sie/Sie (-en).",
+      "Có hai trường hợp điều chỉnh phát âm quan trọng cần nhớ: Thứ nhất, nếu gốc động từ kết thúc bằng '-t' hoặc '-d' (như arbeiten, warten, finden, antworten), ta phải chèn thêm nguyên âm '-e-' trước đuôi '-st' và '-t' để đọc được rõ âm (du arbeitest, er arbeitet, ihr arbeitet). Thứ hai, nếu gốc động từ kết thúc bằng âm xuýt '-s, -ß, -z, -x' (như heißen, reisen, tanzen), ở ngôi 'du' ta chỉ thêm '-t' thay vì '-st' (du heißt, du tanzt).",
+      "Thì hiện tại Präsens trong tiếng Đức rất linh hoạt: nó vừa diễn tả thói quen ở hiện tại, vừa diễn tả hành động đang diễn ra ngay lúc nói (tiếng Đức không có thì hiện tại tiếp diễn riêng như tiếng Anh), và thậm chí dùng cho cả kế hoạch tương lai gần khi đi kèm trạng từ chỉ thời gian (ví dụ: 'Morgen spiele ich Fußball')."
+    ],
+    "formulas": [
+      {
+        "label": "Công thức đuôi chuẩn (Ví dụ: lernen → gốc lern-)",
+        "pattern": "ich lern-e | du lern-st | er/sie/es lern-t | wir lern-en | ihr lern-t | sie/Sie lern-en",
+        "note": "Quy tắc nhớ nhanh bộ đuôi theo thứ tự ngôi: -e, -st, -t, -en, -t, -en."
+      },
+      {
+        "label": "Gốc kết thúc bằng -t / -d (Ví dụ: arbeiten → gốc arbeit-)",
+        "pattern": "ich arbeite | du arbeit-est | er/sie/es arbeit-et | wir arbeiten | ihr arbeit-et | sie/Sie arbeiten",
+        "note": "Thêm '-e-' ở các ngôi du, er/sie/es và ihr để tránh hai phụ âm t/d đứng sát nhau."
+      },
+      {
+        "label": "Gốc kết thúc bằng -s, -ß, -z, -x (Ví dụ: heißen → gốc heiß-)",
+        "pattern": "ich heiße | du heiß-t | er/sie/es heiß-t | wir heißen | ihr heiß-t | sie/Sie heißen",
+        "note": "Do gốc đã có âm /s/, ngôi 'du' bỏ bớt chữ 's' trong '-st', nên ngôi 'du' và 'er/sie/es' viết giống hệt nhau."
+      },
+      {
+        "label": "Động từ đuôi -eln / -ern (Ví dụ: wandern, sammeln)",
+        "pattern": "wandern: ich wandere, wir wandern | sammeln: ich sammle, wir sammeln",
+        "note": "Ở ngôi 'wir' và 'sie/Sie', đuôi chỉ là '-n' (giống nguyên mẫu) chứ không phải '-enen'."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich wohne in München und studiere Informatik.",
+        "vi": "Tôi sống ở München và học ngành Công nghệ thông tin.",
+        "note": "Ngôi 'ich' đi với đuôi '-e': wohne, studiere."
+      },
+      {
+        "de": "Wo arbeitest du? – Ich arbeite bei Siemens.",
+        "vi": "Bạn làm việc ở đâu? – Mình làm việc tại Siemens.",
+        "note": "Gốc 'arbeit-' kết thúc bằng '-t' nên ngôi 'du' thêm '-est' thành 'arbeitest'."
+      },
+      {
+        "de": "Mein Vater kocht jeden Abend das Abendessen.",
+        "vi": "Bố tôi nấu bữa tối vào mỗi buổi tối.",
+        "note": "'Mein Vater' (ngôi er) + kochen → kocht."
+      },
+      {
+        "de": "Wie heißt du? – Ich heiße Lan.",
+        "vi": "Bạn tên là gì? – Mình tên là Lan.",
+        "note": "Gốc 'heiß-' kết thúc bằng '-ß' nên ngôi 'du' chỉ thêm '-t' thành 'heißt'."
+      },
+      {
+        "de": "Am Wochenende spielen wir oft Tennis.",
+        "vi": "Vào cuối tuần chúng tôi thường chơi quần vợt.",
+        "note": "Ngôi 'wir' giữ dạng nguyên mẫu có đuôi '-en': spielen."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Ich bin lerne Deutsch jeden Tag.",
+        "right": "Ich lerne jeden Tag Deutsch.",
+        "reason": "Người học hay bê nguyên cấu trúc 'I am learning' từ tiếng Anh sang ghép 'bin + động từ'; tiếng Đức tuyệt đối không ghép 'sein' với động từ thường ở thì hiện tại."
+      },
+      {
+        "wrong": "Er arbeitt im Krankenhaus.",
+        "right": "Er arbeitet im Krankenhaus.",
+        "reason": "Quên chèn âm nối '-e-' khi gốc động từ kết thúc bằng '-t' hoặc '-d' khiến từ sai chính tả và không thể phát âm."
+      },
+      {
+        "wrong": "Du heißst Nam.",
+        "right": "Du heißt Nam.",
+        "reason": "Gốc từ 'heiß-' đã kết thúc bằng âm /s/ (ß), không được thêm '-st' mà chỉ thêm '-t'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-03-ex1",
+        "question": "Chọn dạng chia đúng của động từ „warten“ (chờ đợi): „Auf wen ___ du hier?“",
+        "options": [
+          "wartst",
+          "wartet",
+          "wartest",
+          "warten"
+        ],
+        "correctIndex": 2,
+        "explanation": "Động từ 'warten' có gốc 'wart-' kết thúc bằng '-t', nên ở ngôi 'du' phải chèn thêm '-e-' trước '-st' → 'wartest'."
+      },
+      {
+        "id": "gram-a1-03-ex2",
+        "question": "Điền vào chỗ trống: „Herr Meyer ___ ein neues Auto und seine Kinder ___ im Garten.“",
+        "options": [
+          "kauft / spielen",
+          "kaufen / spielt",
+          "kauft / spielt",
+          "kaufst / spielen"
+        ],
+        "correctIndex": 0,
+        "explanation": "'Herr Meyer' là ngôi thứ ba số ít (er) → 'kauft'; 'seine Kinder' là số nhiều (sie - chúng nó) → 'spielen'."
+      },
+      {
+        "id": "gram-a1-03-ex3",
+        "question": "Chọn câu viết ĐÚNG cho ý „Cô ấy đang nghe nhạc“:",
+        "options": [
+          "Sie ist hört Musik.",
+          "Sie hörst Musik.",
+          "Sie hören Musik.",
+          "Sie hört Musik."
+        ],
+        "correctIndex": 3,
+        "explanation": "Thì hiện tại tiếng Đức dùng trực tiếp động từ chia theo ngôi (không có 'ist' đi kèm) để diễn tả hành động đang xảy ra: 'Sie hört Musik'."
+      },
+      {
+        "id": "gram-a1-03-ex4",
+        "question": "Động từ „tanzen“ (khiêu vũ) chia với chủ ngữ „du“ như thế nào?",
+        "options": [
+          "du tanzst",
+          "du tanzt",
+          "du tanzest",
+          "du tanzen"
+        ],
+        "correctIndex": 1,
+        "explanation": "Gốc 'tanz-' kết thúc bằng '-z', thuộc nhóm âm xuýt (-s, -ß, -z, -x), nên ở ngôi 'du' chỉ thêm '-t' thành 'du tanzt'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-04",
+    "level": "A1",
+    "order": 4,
+    "titleDe": "Unregelmäßige Verben mit Vokalwechsel",
+    "titleVi": "Động từ bất quy tắc đổi nguyên âm",
+    "summary": "Nhóm động từ mạnh biến đổi nguyên âm gốc (e → i, e → ie, a → ä) ở ngôi thứ hai và ngôi thứ ba số ít (du và er/sie/es).",
+    "explanation": [
+      "Bên cạnh các động từ có quy tắc, tiếng Đức có một nhóm động từ rất thông dụng gọi là động từ mạnh (starke Verben) có sự biến đổi nguyên âm ở phần gốc từ trong thì hiện tại. Các động từ như sprechen (nói), essen (ăn), lesen (đọc), sehen (nhìn), fahren (lái xe/đi), schlafen (ngủ) đều thuộc nhóm này.",
+      "Quy tắc vàng cực kỳ dễ nhớ là: sự đổi nguyên âm CHỈ xảy ra duy nhất ở hai ngôi số ít là 'du' và 'er/sie/es'. Ở tất cả các ngôi còn lại gồm 'ich', 'wir', 'ihr', và 'sie/Sie', nguyên âm gốc hoàn toàn giữ nguyên như động từ có quy tắc bình thường!",
+      "Có 3 kiểu đổi nguyên âm chính ở trình độ A1: (1) 'e' đổi thành 'i' ngắn như sprechen → du sprichst, essen → er isst, geben → er gibt, helfen → du hilfst, nehmen → er nimmt; (2) 'e' đổi thành 'ie' dài như lesen → du liest, sehen → er sieht; và (3) 'a' đổi thành 'ä' (hoặc 'au' thành 'äu') như fahren → du fährst, schlafen → er schläft, laufen → er läuft.",
+      "Lưu ý đặc biệt với một vài từ có biến đổi phụ âm đi kèm như 'nehmen' (lấy/dùng): du nimmst, er nimmt (bỏ h, gấp đôi m) và khi gốc đã kết thúc bằng '-t' sau khi đổi nguyên âm (như halten → er hält, raten → er rät), ta KHÔNG thêm đuôi '-et' nữa mà giữ gọn ở dạng 'er hält'."
+    ],
+    "formulas": [
+      {
+        "label": "Nhóm 1: Đổi nguyên âm e → i (sprechen, essen, geben, helfen, treffen)",
+        "pattern": "ich spreche | du sprichst | er/sie/es spricht | wir sprechen | ihr sprecht | sie/Sie sprechen",
+        "note": "Đặc biệt: nehmen → du nimmst, er nimmt; essen → du isst, er isst (ngôi du và er viết giống nhau)."
+      },
+      {
+        "label": "Nhóm 2: Đổi nguyên âm e → ie (lesen, sehen, empfehlen)",
+        "pattern": "ich lese | du liest | er/sie/es liest | wir lesen | ihr lest | sie/Sie lesen",
+        "note": "Do gốc 'les-' kết thúc bằng '-s', ngôi 'du' chỉ thêm '-t' → 'du liest' (trùng với 'er liest')."
+      },
+      {
+        "label": "Nhóm 3: Đổi nguyên âm a → ä / au → äu (fahren, schlafen, waschen, laufen)",
+        "pattern": "ich fahre | du fährst | er/sie/es fährt | wir fahren | ihr fahrt | sie/Sie fahren",
+        "note": "Ngôi 'ihr' KHÔNG bao giờ đổi nguyên âm: ihr fahrt, ihr schlaft, ihr esst, ihr lest!"
+      },
+      {
+        "label": "Trường hợp đặc biệt: wissen (biết thông tin)",
+        "pattern": "ich weiß | du weißt | er/sie/es weiß | wir wissen | ihr wisst | sie/Sie wissen",
+        "note": "'wissen' đổi ở cả 3 ngôi số ít (ich weiß và er weiß không có đuôi -e hay -t)."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Sprichst du Deutsch oder Englisch? – Ich spreche beides.",
+        "vi": "Bạn nói tiếng Đức hay tiếng Anh? – Mình nói cả hai thứ tiếng.",
+        "note": "Ngôi 'du' đổi e → i ('sprichst'), còn ngôi 'ich' giữ nguyên 'e' ('spreche')."
+      },
+      {
+        "de": "Mein Großvater liest jeden Morgen die Zeitung.",
+        "vi": "Ông tôi đọc báo vào mỗi buổi sáng.",
+        "note": "lesen (e → ie) ở ngôi thứ 3 số ít chia thành 'liest'."
+      },
+      {
+        "de": "Am Sonntag schläft Paul immer bis zehn Uhr.",
+        "vi": "Vào Chủ nhật Paul luôn ngủ đến 10 giờ.",
+        "note": "schlafen (a → ä) chia với Paul (er) thành 'schläft'."
+      },
+      {
+        "de": "Was isst du gern zum Frühstück? – Ich nehme ein Brötchen.",
+        "vi": "Bạn thích ăn gì cho bữa sáng? – Mình lấy một ổ bánh mì nhỏ.",
+        "note": "essen → 'du isst'; ngôi 'ich' của nehmen giữ nguyên nguyên âm 'e' → 'ich nehme'."
+      },
+      {
+        "de": "Wohin fahrt ihr im Sommer? Fährt Anna auch mit?",
+        "vi": "Mùa hè các bạn đi đâu? Anna có đi cùng không?",
+        "note": "Đối chiếu rõ nét: 'ihr fahrt' (không có Umlaut) với 'Fährt Anna' (có Umlaut ä)."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Ihr fährt mit dem Zug nach Hamburg.",
+        "right": "Ihr fahrt mit dem Zug nach Hamburg.",
+        "reason": "Người học rất hay đổi nguyên âm nhầm sang ngôi 'ihr'; hãy nhớ đổi nguyên âm chỉ áp dụng cho 'du' và 'er/sie/es'."
+      },
+      {
+        "wrong": "Er nehmt eine Tasse Kaffee.",
+        "right": "Er nimmt eine Tasse Kaffee.",
+        "reason": "Động từ 'nehmen' bất quy tắc cả nguyên âm lẫn phụ âm ở ngôi du/er: 'du nimmst', 'er nimmt' chứ không phải 'nehmt'."
+      },
+      {
+        "wrong": "Meine Schwester esst kein Fleisch.",
+        "right": "Meine Schwester isst kein Fleisch.",
+        "reason": "Quên đổi nguyên âm e → i của động từ 'essen' ở ngôi thứ 3 số ít ('Meine Schwester' = sie → 'isst')."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-04-ex1",
+        "question": "Chọn dạng chia đúng của động từ „sehen“: „___ du gern Filme im Kino?“",
+        "options": [
+          "Siehst",
+          "Sehst",
+          "Seht",
+          "Sieht"
+        ],
+        "correctIndex": 0,
+        "explanation": "Động từ 'sehen' thuộc nhóm đổi nguyên âm 'e → ie' ở ngôi 'du' và 'er/sie/es', nên với chủ ngữ 'du' ta chia là 'Siehst'."
+      },
+      {
+        "id": "gram-a1-04-ex2",
+        "question": "Điền vào chỗ trống: „Tom ___ seinem Freund bei den Hausaufgaben.“ (helfen)",
+        "options": [
+          "helft",
+          "hilfst",
+          "hilft",
+          "helfen"
+        ],
+        "correctIndex": 2,
+        "explanation": "'helfen' đổi nguyên âm 'e → i' ở ngôi thứ 3 số ít (Tom = er), vì vậy đáp án đúng là 'hilft'."
+      },
+      {
+        "id": "gram-a1-04-ex3",
+        "question": "Chọn cặp động từ đúng cho câu: „Wann ___ ihr nach Berlin? – Mein Bruder ___ schon heute.“ (fahren)",
+        "options": [
+          "fährt / fährt",
+          "fahrt / fährt",
+          "fahrt / fahrt",
+          "fährst / fährt"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chủ ngữ 'ihr' không đổi nguyên âm ('fahrt'), còn 'Mein Bruder' (ngôi er) đổi a → ä ('fährt')."
+      },
+      {
+        "id": "gram-a1-04-ex4",
+        "question": "Câu nào dưới đây chia động từ ĐÚNG?",
+        "options": [
+          "Ich spriche ein bisschen Deutsch.",
+          "Was nehmst du zum Mittagessen?",
+          "Ihr isst heute in der Mensa.",
+          "Lukas liest am Abend gern Romane."
+        ],
+        "correctIndex": 3,
+        "explanation": "'Lukas liest' chia đúng (lesen → er liest). Các câu khác sai vì: 'ich spreche' (không đổi ở ich), 'du nimmst', và 'ihr esst' (không đổi ở ihr)."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-05",
+    "level": "A1",
+    "order": 5,
+    "titleDe": "Bestimmter und unbestimmter Artikel: der, die, das / ein, eine",
+    "titleVi": "Mạo từ xác định & không xác định",
+    "summary": "Ba giống ngữ pháp (đực, cái, trung) của danh từ tiếng Đức và cách chọn giữa mạo từ xác định (der, die, das) và không xác định (ein, eine).",
+    "explanation": [
+      "Mọi danh từ trong tiếng Đức đều viết hoa chữ cái đầu và mang một trong ba giống ngữ pháp (Genus): giống đực (Maskulinum – mạo từ 'der'), giống cái (Femininum – mạo từ 'die'), và giống trung (Neutrum – mạo từ 'das'). Vì giống ngữ pháp không hoàn toàn trùng với giới tính tự nhiên (ví dụ: 'das Mädchen' - cô gái lại là giống trung, 'die Sonne' - mặt trời là giống cái), bạn bắt buộc phải học thuộc từng danh từ kèm luôn mạo từ của nó.",
+      "Mạo từ không xác định (unbestimmter Artikel) tương đương với 'một' (a/an trong tiếng Anh), được dùng khi nhắc đến một người hoặc sự vật lần đầu tiên, chưa xác định cụ thể. Ở cách chủ ngữ (Nominativ), giống đực ('der') và giống trung ('das') cùng dùng 'ein', còn giống cái ('die') dùng 'eine'. Danh từ số nhiều không có mạo từ không xác định!",
+      "Mạo từ xác định (bestimmter Artikel: der, die, das, và số nhiều là die) tương đương với 'the' trong tiếng Anh, được dùng khi sự vật đã được nhắc tới ở câu trước, cả người nói lẫn người nghe đều biết rõ đang nói về vật nào, hoặc vật đó là duy nhất (die Sonne, der Mond, der Bahnhof ở một thị trấn nhỏ).",
+      "Mẹo nhận biết giống danh từ hữu ích cho trình độ A1: Danh từ chỉ người nam, các ngày/tháng/mùa thường là 'der'; danh từ tận cùng bằng '-ung', '-heit', '-keit', '-schaft', '-ion', '-tät' hoặc '-e' (đa số) là 'die'; danh từ tận cùng bằng '-chen', '-lein' (hậu tố giảm nhẹ) hoặc '-um', '-ment' luôn luôn là 'das'."
+    ],
+    "formulas": [
+      {
+        "label": "Đối chiếu mạo từ ở cách chủ ngữ (Nominativ)",
+        "pattern": "Giống đực: der / ein | Giống cái: die / eine | Giống trung: das / ein | Số nhiều: die / — (bỏ mạo từ)",
+        "note": "Ở Nominativ, 'ein' được dùng chung cho cả giống đực (ein Tisch) và giống trung (ein Buch)."
+      },
+      {
+        "label": "Quy trình từ chưa xác định → đã xác định",
+        "pattern": "Câu 1 (nhắc lần đầu): Das ist ein/eine + Nomen. → Câu 2 (nhắc lại): Der/Die/Das + Nomen ist ...",
+        "note": "Ví dụ: Das ist eine Lampe. Die Lampe ist modern."
+      },
+      {
+        "label": "Các đuôi danh từ luôn mang giống cái (die)",
+        "pattern": "-ung (die Wohnung) | -heit (die Gesundheit) | -keit (die Möglichkeit) | -ion (die Information)",
+        "note": "Học thuộc nhóm đuôi này giúp bạn đoán đúng mạo từ của hàng trăm danh từ tiếng Đức."
+      },
+      {
+        "label": "Các đuôi danh từ luôn mang giống trung (das)",
+        "pattern": "-chen (das Mädchen, das Brötchen) | -lein (das Büchlein) | -um (das Museum, das Zentrum)",
+        "note": "Dù 'das Mädchen' chỉ bé gái nhưng vì có hậu tố '-chen' nên ngữ pháp luôn là giống trung."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Das ist ein Stuhl. Der Stuhl ist sehr bequem.",
+        "vi": "Đây là một chiếc ghế. Chiếc ghế này rất êm ái.",
+        "note": "Câu đầu giới thiệu lần đầu dùng 'ein Stuhl', câu sau xác định rõ chiếc ghế đó nên dùng 'Der Stuhl'."
+      },
+      {
+        "de": "Hier ist eine Tasche. Die Tasche kostet 30 Euro.",
+        "vi": "Ở đây có một chiếc túi. Chiếc túi có giá 30 Euro.",
+        "note": "'Tasche' là danh từ giống cái nên dùng 'eine' (không xác định) và 'die' (xác định)."
+      },
+      {
+        "de": "Das Mädchen liest ein Buch im Garten.",
+        "vi": "Cô bé đang đọc một cuốn sách trong vườn.",
+        "note": "'Mädchen' có đuôi '-chen' nên đi với mạo từ xác định 'das'."
+      },
+      {
+        "de": "Das sind Bücher. Die Bücher sind auf Deutsch.",
+        "vi": "Đây là những cuốn sách. Những cuốn sách này bằng tiếng Đức.",
+        "note": "Số nhiều không có 'ein/eine' (chỉ nói 'Bücher'), còn mạo từ xác định số nhiều là 'die'."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Die Mädchen ist zehn Jahre alt.",
+        "right": "Das Mädchen ist zehn Jahre alt.",
+        "reason": "Suy luận theo giới tính nữ mà dùng 'die' là sai; mọi danh từ có hậu tố '-chen' đều bắt buộc mang giống trung 'das'."
+      },
+      {
+        "wrong": "Das sind eine Äpfel.",
+        "right": "Das sind Äpfel.",
+        "reason": "'ein/eine' mang nghĩa gốc là 'một', do đó tuyệt đối không bao giờ đứng trước danh từ số nhiều."
+      },
+      {
+        "wrong": "Das ist eine Zimmer. Die Zimmer ist hell.",
+        "right": "Das ist ein Zimmer. Das Zimmer ist hell.",
+        "reason": "'das Zimmer' (căn phòng) mang giống trung nên phải dùng 'ein Zimmer' và 'das Zimmer', không phải 'eine/die'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-05-ex1",
+        "question": "Điền cặp mạo từ đúng: „Das ist ___ Wohnung. ___ Wohnung ist groß und hell.“",
+        "options": [
+          "ein / Der",
+          "eine / Das",
+          "ein / Das",
+          "eine / Die"
+        ],
+        "correctIndex": 3,
+        "explanation": "Danh từ 'Wohnung' có đuôi '-ung' nên luôn mang giống cái (die): nhắc lần đầu dùng 'eine', nhắc lại ở câu sau dùng 'Die'."
+      },
+      {
+        "id": "gram-a1-05-ex2",
+        "question": "Danh từ nào sau đây mang mạo từ xác định là „das“?",
+        "options": [
+          "Zeitung",
+          "Museum",
+          "Freundschaft",
+          "Bahnhof"
+        ],
+        "correctIndex": 1,
+        "explanation": "'das Museum' có đuôi '-um' nên mang giống trung (das). 'die Zeitung' (-ung), 'die Freundschaft' (-schaft) là giống cái, còn 'der Bahnhof' là giống đực."
+      },
+      {
+        "id": "gram-a1-05-ex3",
+        "question": "Chọn câu ĐÚNG ở dạng số nhiều của câu „Das ist ein Apfel.“:",
+        "options": [
+          "Das sind ein Äpfel.",
+          "Das sind eine Äpfel.",
+          "Das sind Äpfel.",
+          "Das ist Äpfel."
+        ],
+        "correctIndex": 2,
+        "explanation": "Khi đổi sang số nhiều, động từ 'ist' đổi thành 'sind', mạo từ không xác định 'ein' được lược bỏ hoàn toàn và 'Apfel' đổi thành số nhiều 'Äpfel'."
+      },
+      {
+        "id": "gram-a1-05-ex4",
+        "question": "Điền mạo từ thích hợp: „Was ist das? – Das ist ___ Computer. ___ Computer ist ganz neu.“ (der Computer)",
+        "options": [
+          "ein / Der",
+          "eine / Die",
+          "ein / Das",
+          "der / Ein"
+        ],
+        "correctIndex": 0,
+        "explanation": "'Computer' là giống đực (der): câu giới thiệu lần đầu dùng mạo từ không xác định 'ein', câu tiếp theo chỉ đích danh chiếc máy tính đó dùng 'Der'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-06",
+    "level": "A1",
+    "order": 6,
+    "titleDe": "Pluralbildung der Nomen",
+    "titleVi": "Danh từ số nhiều trong tiếng Đức",
+    "summary": "5 nhóm quy tắc tạo danh từ số nhiều phổ biến trong tiếng Đức và sự thống nhất mạo từ số nhiều thành 'die'.",
+    "explanation": [
+      "Khác với tiếng Việt chỉ cần thêm từ 'những/các' trước danh từ hoặc tiếng Anh hầu hết chỉ thêm '-s/-es', tiếng Đức có 5 nhóm hậu tố chính để lập danh từ số nhiều, đôi khi kết hợp với việc thêm dấu Umlaut (a → ä, o → ö, u → ü) lên nguyên âm gốc. Tuy nhiên, điểm dễ thở là ở cách chủ ngữ (Nominativ) và đối cách (Akkusativ), MỌI danh từ số nhiều bất kể giống gốc là gì đều dùng chung một mạo từ xác định là 'die'!",
+      "Năm kiểu tạo số nhiều gồm: (1) Thêm '-(e)n': phổ biến nhất cho hầu hết danh từ giống cái (die Frau → die Frauen, die Tasche → die Taschen); (2) Thêm '-e' (có hoặc không có Umlaut): thường gặp ở danh từ giống đực một âm tiết (der Tisch → die Tische, der Stuhl → die Stühle); (3) Thêm '-er' (thường kèm Umlaut): đặc trưng cho nhiều danh từ giống trung một âm tiết (das Kind → die Kinder, das Buch → die Bücher).",
+      "Hai nhóm còn lại là: (4) Giữ nguyên không thêm đuôi '-' (đôi khi có Umlaut): thường gặp ở các danh từ đã kết thúc bằng '-er', '-el', '-en', '-chen', '-lein' (der Lehrer → die Lehrer, der Apfel → die Äpfel, das Mädchen → die Mädchen); và (5) Thêm '-s': dành cho các từ mượn ngoại lai hoặc kết thúc bằng nguyên âm a, i, o, u (das Auto → die Autos, das Hotel → die Hotels, das Hobby → die Hobbys).",
+      "Khi tra từ điển hoặc học flashcard trên DeutschStart, bạn sẽ thấy ký hiệu viết tắt như 'der Apfel, ¨-' (giữ nguyên đuôi, thêm Umlaut → die Äpfel) hoặc 'das Haus, ¨-er' (thêm Umlaut và -er → die Häuser). Hãy tập thói quen nhẩm bộ ba 'mạo từ + danh từ số ít + dạng số nhiều' mỗi khi học từ mới."
+    ],
+    "formulas": [
+      {
+        "label": "Nhóm 1: Thêm đuôi -n / -en (Không bao giờ thêm Umlaut)",
+        "pattern": "die Tasche → die Taschen | die Wohnung → die Wohnungen | der Student → die Studenten",
+        "note": "Hơn 90% danh từ giống cái (die) tạo số nhiều bằng đuôi -n hoặc -en."
+      },
+      {
+        "label": "Nhóm 2 & 3: Thêm đuôi -e hoặc -er (Thường kèm Umlaut ä, ö, ü)",
+        "pattern": "-e: der Tag → die Tage, der Stuhl → die Stühle | -er: das Kind → die Kinder, das Buch → die Bücher",
+        "note": "Danh từ giống trung ngắn rất hay đi với nhóm '-(¨)er' (das Haus → die Häuser, das Wort → die Wörter)."
+      },
+      {
+        "label": "Nhóm 4: Không thêm đuôi (Đuôi -er, -el, -en, -chen)",
+        "pattern": "das Zimmer → die Zimmer | das Mädchen → die Mädchen | der Apfel → die Äpfel | der Vater → die Väter",
+        "note": "Nhận biết số ít hay số nhiều nhờ mạo từ ('das Zimmer' vs 'die Zimmer') và dạng chia động từ."
+      },
+      {
+        "label": "Nhóm 5: Thêm đuôi -s (Từ mượn & tận cùng bằng a, i, o, u)",
+        "pattern": "das Auto → die Autos | das Sofa → die Sofas | das Büro → die Büros | das Hobby → die Hobbys",
+        "note": "Trong tiếng Đức, chữ '-y' khi sang số nhiều viết là '-ys' (die Hobbys, die Babys) chứ KHÔNG đổi thành '-ies' như tiếng Anh!"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Auf dem Tisch liegen zwei Bücher und drei Hefte.",
+        "vi": "Trên bàn có hai cuốn sách và ba quyển vở.",
+        "note": "das Buch → die Bücher (nhóm ¨-er); das Heft → die Hefte (nhóm -e)."
+      },
+      {
+        "de": "Meine Schwestern haben viele Hobbys.",
+        "vi": "Các chị gái của tôi có nhiều sở thích.",
+        "note": "die Schwester → die Schwestern (-n); das Hobby → die Hobbys (-s, giữ nguyên y)."
+      },
+      {
+        "de": "Die Äpfel aus Deutschland sind heute im Angebot.",
+        "vi": "Những quả táo từ Đức hôm nay đang giảm giá.",
+        "note": "der Apfel → die Äpfel (giữ nguyên đuôi, chỉ đổi a → ä và mạo từ der → die)."
+      },
+      {
+        "de": "In unserer Straße stehen viele alte Häuser.",
+        "vi": "Trên con phố của chúng tôi có nhiều ngôi nhà cổ.",
+        "note": "das Haus → die Häuser (nguyên âm đôi 'au' khi thêm Umlaut đổi thành 'äu')."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Meine Hobbies sind Musik und Sport.",
+        "right": "Meine Hobbys sind Musik und Sport.",
+        "reason": "Áp dụng quy tắc đổi '-y' thành '-ies' của tiếng Anh là sai chính tả tiếng Đức; tiếng Đức chỉ thêm thẳng '-s' thành 'Hobbys', 'Partys', 'Babys'."
+      },
+      {
+        "wrong": "Die Mädchens spielen im Park.",
+        "right": "Die Mädchen spielen im Park.",
+        "reason": "Danh từ có hậu tố '-chen' giữ nguyên hình thức ở số nhiều (chỉ đổi mạo từ từ 'das' sang 'die'), không thêm '-s' hay '-en'."
+      },
+      {
+        "wrong": "Ich kaufe drei Buchs.",
+        "right": "Ich kaufe drei Bücher.",
+        "reason": "Tự ý gắn '-s' như tiếng Anh cho từ thuần Đức; 'das Buch' có dạng số nhiều chuẩn là 'die Bücher'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-06-ex1",
+        "question": "Dạng số nhiều đúng của danh từ „das Haus“ là gì?",
+        "options": [
+          "die Hause",
+          "die Häuser",
+          "die Hausen",
+          "die Hauses"
+        ],
+        "correctIndex": 1,
+        "explanation": "'das Haus' thuộc nhóm thêm Umlaut (au → äu) và hậu tố '-er', tạo thành 'die Häuser'."
+      },
+      {
+        "id": "gram-a1-06-ex2",
+        "question": "Chọn câu viết ĐÚNG dạng số nhiều:",
+        "options": [
+          "Im Hotel sind zwanzig Zimmer frei.",
+          "Im Hotel sind zwanzig Zimmers frei.",
+          "Im Hotel sind zwanzig Zimmern frei.",
+          "Im Hotel ist zwanzig Zimmer frei."
+        ],
+        "correctIndex": 0,
+        "explanation": "Danh từ 'das Zimmer' kết thúc bằng '-er' nên số nhiều ở Nominativ giữ nguyên là 'Zimmer' và đi với động từ số nhiều 'sind'."
+      },
+      {
+        "id": "gram-a1-06-ex3",
+        "question": "Điền dạng số nhiều đúng: „Ich kaufe vier ___ (die Banane) und zwei ___ (der Apfel).“",
+        "options": [
+          "Bananas / Äpfeln",
+          "Bananes / Apfeln",
+          "Bananen / Apfel",
+          "Bananen / Äpfel"
+        ],
+        "correctIndex": 3,
+        "explanation": "'die Banane' kết thúc bằng '-e' thêm '-n' → 'Bananen'; 'der Apfel' thêm Umlaut lên nguyên âm gốc → 'Äpfel'."
+      },
+      {
+        "id": "gram-a1-06-ex4",
+        "question": "Số nhiều của danh từ „das Baby“ và „die Party“ trong tiếng Đức được viết như thế nào?",
+        "options": [
+          "die Babies / die Parties",
+          "die Babyen / die Partyen",
+          "die Babys / die Partys",
+          "die Baby / die Party"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong tiếng Đức, các từ mượn kết thúc bằng '-y' tạo số nhiều bằng cách thêm trực tiếp '-s': 'die Babys', 'die Partys'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-07",
+    "level": "A1",
+    "order": 7,
+    "titleDe": "Negation mit nicht und kein",
+    "titleVi": "Phủ định với nicht và kein",
+    "summary": "Phân biệt rõ khi nào dùng 'kein/keine' (phủ định danh từ không xác định) và khi nào dùng 'nicht' (phủ định động từ, tính từ, trạng từ, danh từ xác định).",
+    "explanation": [
+      "Trong tiếng Việt, chúng ta chỉ dùng từ 'không' (hoặc 'không có / không phải') cho hầu hết mọi câu phủ định. Tuy nhiên, tiếng Đức tách bạch rất rạch ròi thành hai từ phủ định khác nhau là 'kein' và 'nicht'. Chọn đúng giữa hai từ này là một trong những kỹ năng quan trọng nhất ở trình độ A1.",
+      "Từ 'kein' (biến đổi đuôi giống hệt mạo từ 'ein': kein, keine...) được dùng CHỈ ĐỂ phủ định danh từ đi với mạo từ không xác định ('ein/eine') hoặc danh từ không có mạo từ (như danh từ số nhiều, danh từ không đếm được: Geld, Zeit, Hunger, Kaffee). Hiểu đơn giản: 'kein = nicht + ein'. Ví dụ: 'ein Buch' → 'kein Buch', 'eine Idee' → 'keine Idee', 'Kinder' → 'keine Kinder', 'Zeit' → 'keine Zeit'.",
+      "Từ 'nicht' (không bao giờ biến đổi hình thức) được dùng để phủ định tất cả các thành phần còn lại: phủ định động từ (Ich arbeite nicht), phủ định tính từ/trạng từ (Das ist nicht teuer), phủ định tên riêng, đại từ sở hữu (Das ist nicht mein Buch), cụm giới từ chỉ nơi chốn (Ich wohne nicht in Berlin) và danh từ đã có mạo từ xác định 'der/die/das'.",
+      "Về vị trí của 'nicht': nếu phủ định cả câu/hành động của động từ chính, 'nicht' thường đứng ở cuối câu (hoặc ngay trước phần cuối câu như tiền tố tách được, động từ nguyên mẫu). Nếu phủ định riêng một tính từ, trạng từ hay cụm giới từ cụ thể, 'nicht' đứng ngay TRƯỚC thành phần mà nó phủ định (nicht gut, nicht heute, nicht nach Hause)."
+    ],
+    "formulas": [
+      {
+        "label": "Quy tắc dùng kein / keine (Ở cách Nominativ)",
+        "pattern": "ein + Nomen (đực/trung) → kein + Nomen | eine + Nomen (cái) → keine + Nomen | Ø + Số nhiều/Không đếm được → keine/kein",
+        "note": "Ở số nhiều, dù câu khẳng định không có 'ein' nhưng phủ định vẫn dùng 'keine' (Ich habe Kinder → Ich habe keine Kinder)."
+      },
+      {
+        "label": "Quy tắc dùng nicht cho động từ",
+        "pattern": "Subjekt + Verb + (Tân ngữ xác định / Trạng từ thời gian) + nicht.",
+        "note": "Ví dụ: Ich verstehe die Frage nicht. / Er kommt heute nicht."
+      },
+      {
+        "label": "Quy tắc dùng nicht trước tính từ, trạng từ, cụm giới từ",
+        "pattern": "nicht + Adjektiv/Adverb (nicht teuer) | nicht + Präposition + Ort (nicht in Köln) | nicht + mein/dein...",
+        "note": "Khi có mạo từ sở hữu (mein, dein...) hoặc mạo từ xác định (der, die, das), phải dùng 'nicht' chứ không dùng 'kein'."
+      },
+      {
+        "label": "Bảng tóm tắt nhanh: kein hay nicht?",
+        "pattern": "Trước danh từ có ein/eine hoặc Ø mạo từ → KEIN | Mọi trường hợp khác (động từ, tính từ, giới từ, der/mein) → NICHT",
+        "note": "Tuyệt đối không bao giờ nói 'nicht ein' trong tiếng Đức tự nhiên (luôn gộp thành 'kein')."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich habe heute leider keine Zeit und kein Geld.",
+        "vi": "Tiếc là hôm nay tôi không có thời gian và không có tiền.",
+        "note": "'die Zeit' (giống cái, không mạo từ) → 'keine Zeit'; 'das Geld' (giống trung) → 'kein Geld'."
+      },
+      {
+        "de": "Das Wetter ist heute nicht schön. Ich gehe nicht spazieren.",
+        "vi": "Thời tiết hôm nay không đẹp. Tôi không đi dạo.",
+        "note": "'nicht' đứng trước tính từ 'schön' và trước động từ nguyên mẫu 'spazieren' ở cuối câu."
+      },
+      {
+        "de": "Das ist nicht meine Tasche. Ich kenne den Mann nicht.",
+        "vi": "Đó không phải là chiếc túi của tôi. Tôi không quen người đàn ông đó.",
+        "note": "Có đại từ sở hữu 'meine' và mạo từ xác định 'den Mann' nên bắt buộc phủ định bằng 'nicht'."
+      },
+      {
+        "de": "Trinkst du Kaffee? – Nein, ich trinke keinen Kaffee, ich trinke lieber Tee.",
+        "vi": "Bạn có uống cà phê không? – Không, mình không uống cà phê, mình thích uống trà hơn.",
+        "note": "'der Kaffee' làm tân ngữ trực tiếp (Akkusativ) nên 'kein' đổi thành 'keinen Kaffee'."
+      },
+      {
+        "de": "Wir wohnen nicht in Frankfurt, sondern in Stuttgart.",
+        "vi": "Chúng tôi không sống ở Frankfurt mà sống ở Stuttgart.",
+        "note": "'nicht' đứng ngay trước cụm giới từ chỉ nơi chốn 'in Frankfurt'."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Ich habe nicht Auto.",
+        "right": "Ich habe kein Auto.",
+        "reason": "'Auto' là danh từ đếm được không xác định (ein Auto), khi phủ định bắt buộc phải dùng 'kein Auto' chứ không được dùng 'nicht'."
+      },
+      {
+        "wrong": "Ich nicht verstehe das.",
+        "right": "Ich verstehe das nicht.",
+        "reason": "Trong tiếng Việt từ 'không' đứng trước động từ ('tôi không hiểu'), nhưng trong câu chính tiếng Đức động từ phải giữ vị trí số 2 và 'nicht' đẩy ra sau."
+      },
+      {
+        "wrong": "Das Hotel ist kein teuer.",
+        "right": "Das Hotel ist nicht teuer.",
+        "reason": "'teuer' là tính từ (đắt), không phải danh từ, nên chỉ được phủ định bằng 'nicht'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-07-ex1",
+        "question": "Điền từ phủ định đúng: „Hast du eine Schwester? – Nein, ich habe ___ Schwester.“",
+        "options": [
+          "nicht",
+          "kein",
+          "keine",
+          "nicht eine"
+        ],
+        "correctIndex": 2,
+        "explanation": "Danh từ 'eine Schwester' (giống cái, có mạo từ không xác định 'eine') khi phủ định chuyển thành 'keine Schwester'."
+      },
+      {
+        "id": "gram-a1-07-ex2",
+        "question": "Chọn câu phủ định ĐÚNG cho câu „Anna arbeitet am Sonntag.“:",
+        "options": [
+          "Anna arbeitet am Sonntag nicht.",
+          "Anna arbeitet kein am Sonntag.",
+          "Anna nicht arbeitet am Sonntag.",
+          "Anna kein arbeitet am Sonntag."
+        ],
+        "correctIndex": 0,
+        "explanation": "Để phủ định hành động của động từ 'arbeitet', ta dùng 'nicht' đặt sau trạng ngữ thời gian ở cuối câu: 'Anna arbeitet am Sonntag nicht.'"
+      },
+      {
+        "id": "gram-a1-07-ex3",
+        "question": "Điền vào chỗ trống: „Die Suppe ist ___ heiß und wir haben ___ Hunger.“",
+        "options": [
+          "kein / nicht",
+          "nicht / keinen",
+          "nicht / nicht",
+          "keine / kein"
+        ],
+        "correctIndex": 1,
+        "explanation": "'heiß' là tính từ nên đi với 'nicht'; 'der Hunger' là danh từ giống đực không mạo từ làm tân ngữ của 'haben' nên đi với 'keinen'."
+      },
+      {
+        "id": "gram-a1-07-ex4",
+        "question": "Chọn đáp án đúng: „Ist das dein Fahrrad? – Nein, das ist ___ mein Fahrrad.“",
+        "options": [
+          "kein",
+          "keine",
+          "nichts",
+          "nicht"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trước danh từ đã có mạo từ sở hữu 'mein' (xác định), ta phải dùng 'nicht' đặt trước 'mein' chứ không dùng 'kein'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-08",
+    "level": "A1",
+    "order": 8,
+    "titleDe": "W-Fragen",
+    "titleVi": "Câu hỏi có từ để hỏi",
+    "summary": "Cách đặt câu hỏi mở bắt đầu bằng các từ để hỏi chữ W (Wer, Was, Wo, Wohin, Woher, Wann, Wie, Warum...) với động từ đứng ở vị trí số 2.",
+    "explanation": [
+      "Trong tiếng Đức, các từ dùng để hỏi thông tin cụ thể hầu hết đều bắt đầu bằng chữ cái 'W' nên loại câu hỏi này được gọi là 'W-Fragen' (tương đương Wh-questions trong tiếng Anh). Khác với tiếng Việt thường đặt từ để hỏi ở cuối câu ('Bạn tên là gì?', 'Anh ấy sống ở đâu?'), trong tiếng Đức từ để hỏi luôn luôn đứng ở đầu câu (vị trí số 1).",
+      "Ngay sau từ để hỏi (vị trí số 2) bắt buộc phải là động từ đã chia theo chủ ngữ, rồi mới đến chủ ngữ (vị trí số 3) và các thành phần bổ ngữ khác. Trật tự chuẩn luôn là: W-Wort + Verb + Subjekt + Rest? Ví dụ: 'Wo wohnst du?' (Ở đâu + sống + bạn?).",
+      "Bộ ba từ hỏi về không gian cực kỳ đặc trưng trong tiếng Đức mà người Việt cần phân biệt kỹ là: 'Wo?' (Ở đâu – vị trí tĩnh), 'Wohin?' (Đi đâu – hướng di chuyển tới đích), và 'Woher?' (Từ đâu tới – nguồn gốc, xuất xứ). Tiếng Việt đôi khi nói gọn 'Đi đâu?' hay 'Ở đâu ra?', nhưng tiếng Đức dùng 3 từ riêng biệt ứng với các giới từ trả lời khác nhau (in/bei, nach/in, aus).",
+      "Ngoài các từ đơn, chữ 'Wie' (như thế nào) còn ghép được với tính từ hoặc trạng từ để tạo cụm từ để hỏi mới rất thông dụng (cả cụm vẫn tính là vị trí số 1): 'Wie alt?' (bao nhiêu tuổi), 'Wie viel?' / 'Wie viele?' (bao nhiêu – cho danh từ không đếm được / đếm được số nhiều), 'Wie lange?' (bao lâu), 'Wie oft?' (bao lâu một lần), 'Wie spät ist es?' (mấy giờ rồi)."
+    ],
+    "formulas": [
+      {
+        "label": "Cấu trúc chuẩn của câu hỏi W-Frage",
+        "pattern": "[1. W-Wort / Cụm W] + [2. Động từ chia] + [3. Chủ ngữ] + [Thành phần khác]?",
+        "note": "Ngữ điệu câu hỏi W-Frage thường xuống giọng nhẹ ở cuối câu (giống câu trần thuật)."
+      },
+      {
+        "label": "Bộ từ hỏi về người, vật, thời gian và lý do",
+        "pattern": "Wer? (ai - chủ ngữ) | Wen? (ai - tân ngữ Akk.) | Was? (cái gì) | Wann? (khi nào) | Warum? (tại sao)",
+        "note": "Khi 'Wer' hoặc 'Was' đóng vai trò làm chủ ngữ luôn (Wer kommt heute?), động từ chia ở ngôi thứ 3 số ít."
+      },
+      {
+        "label": "Bộ ba từ hỏi không gian: Wo – Wohin – Woher",
+        "pattern": "Wo bist du? (ở đâu) | Wohin gehst du? (đi đâu) | Woher kommst du? (từ đâu đến)",
+        "note": "Mẹo nhớ: 'hin' chỉ hướng đi ra xa người nói, 'her' chỉ hướng đi về phía người nói."
+      },
+      {
+        "label": "Các cụm ghép với Wie (Tính chung là Vị trí 1)",
+        "pattern": "Wie viel kostet...? | Wie viele Kinder...? | Wie lange dauert...? | Wie alt bist du?",
+        "note": "'Wie viel' đi với danh từ không đếm được/động từ; 'Wie viele' đi với danh từ số nhiều."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Woher kommen Sie? – Ich komme aus der Schweiz.",
+        "vi": "Ngài đến từ đâu ạ? – Tôi đến từ Thụy Sĩ.",
+        "note": "'Woher' hỏi nguồn gốc xuất xứ, câu trả lời thường dùng giới từ 'aus'."
+      },
+      {
+        "de": "Wohin fährst du am Wochenende? – Ich fahre nach München.",
+        "vi": "Cuối tuần bạn đi đâu? – Mình đi tới München.",
+        "note": "'Wohin' hỏi hướng chuyển động nên đi với động từ 'fahren' và trả lời bằng 'nach/in'."
+      },
+      {
+        "de": "Wie viele Sprachen sprichst du?",
+        "vi": "Bạn nói được bao nhiêu thứ tiếng?",
+        "note": "Cả cụm 'Wie viele Sprachen' giữ vị trí số 1, ngay sau đó là động từ 'sprichst' ở vị trí số 2."
+      },
+      {
+        "de": "Wann beginnt der Deutschkurs? – Um acht Uhr.",
+        "vi": "Khi nào khóa học tiếng Đức bắt đầu? – Vào lúc 8 giờ.",
+        "note": "'Wann' hỏi thời điểm bắt đầu của sự việc."
+      },
+      {
+        "de": "Warum lernst du Deutsch? – Für meinen Beruf.",
+        "vi": "Tại sao bạn học tiếng Đức? – Vì công việc của mình.",
+        "note": "'Warum' hỏi nguyên nhân, lý do."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Wo du wohnst?",
+        "right": "Wo wohnst du?",
+        "reason": "Đặt chủ ngữ 'du' chen vào trước động từ do ảnh hưởng văn nói hoặc nhầm với câu phụ; trong câu hỏi trực tiếp, động từ phải đứng ngay vị trí số 2."
+      },
+      {
+        "wrong": "Wo gehst du jetzt? – In den Supermarkt.",
+        "right": "Wohin gehst du jetzt? – In den Supermarkt.",
+        "reason": "Động từ 'gehen' chỉ sự di chuyển tới đích nên tiếng Đức bắt buộc phải hỏi bằng 'Wohin' (đi đâu) chứ không dùng 'Wo' (ở đâu)."
+      },
+      {
+        "wrong": "Was ist dein Name?",
+        "right": "Wie ist dein Name? / Wie heißt du?",
+        "reason": "Dịch từng chữ từ 'What is your name?' của tiếng Anh; tiếng Đức luôn dùng 'Wie' khi hỏi tên, số điện thoại, địa chỉ, email ('Wie ist deine Adresse?')."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-08-ex1",
+        "question": "Điền từ để hỏi đúng: „___ fliegst du nächsten Monat? – Nach Frankfurt.“",
+        "options": [
+          "Wo",
+          "Wohin",
+          "Woher",
+          "Wann"
+        ],
+        "correctIndex": 1,
+        "explanation": "Câu trả lời 'Nach Frankfurt' (tới Frankfurt) và động từ 'fliegen' chỉ hướng di chuyển đến đích nên phải dùng 'Wohin'."
+      },
+      {
+        "id": "gram-a1-08-ex2",
+        "question": "Khi muốn hỏi số điện thoại của ai đó một cách tự nhiên bằng tiếng Đức, bạn hỏi như thế nào?",
+        "options": [
+          "Was ist deine Telefonnummer?",
+          "Wo ist deine Telefonnummer?",
+          "Wer ist deine Telefonnummer?",
+          "Wie ist deine Telefonnummer?"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong tiếng Đức, hỏi tên, địa chỉ, email hay số điện thoại đều dùng 'Wie ist...?' chứ không dùng 'Was ist...?'."
+      },
+      {
+        "id": "gram-a1-08-ex3",
+        "question": "Chọn câu có trật tự từ ĐÚNG:",
+        "options": [
+          "Wie lange bleibst du in Berlin?",
+          "Wie lange in Berlin bleibst du?",
+          "Wie lange du bleibst in Berlin?",
+          "Bleibst wie lange du in Berlin?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cụm từ hỏi 'Wie lange' đứng vị trí 1, động từ chia 'bleibst' đứng vị trí 2, tiếp theo là chủ ngữ 'du' và trạng ngữ 'in Berlin'."
+      },
+      {
+        "id": "gram-a1-08-ex4",
+        "question": "Điền từ để hỏi phù hợp: „___ Äpfel möchtest du kaufen? – Fünf Stück, bitte.“",
+        "options": [
+          "Wie viel",
+          "Wie lange",
+          "Wie viele",
+          "Wie alt"
+        ],
+        "correctIndex": 2,
+        "explanation": "'Äpfel' là danh từ đếm được ở dạng số nhiều nên phải đi với 'Wie viele' (có đuôi -e)."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-09",
+    "level": "A1",
+    "order": 9,
+    "titleDe": "Ja/Nein-Fragen",
+    "titleVi": "Câu hỏi Có/Không",
+    "summary": "Cách lập câu hỏi nghi vấn đảo động từ lên đầu câu và cách dùng bộ ba từ trả lời Ja, Nein và đặc biệt là Doch.",
+    "explanation": [
+      "Câu hỏi Có/Không (Ja/Nein-Fragen hay Entscheidungsfragen) là dạng câu hỏi nhằm xác nhận một thông tin đúng hay sai mà không có từ để hỏi W-Wort. Để tạo câu hỏi này trong tiếng Đức, bạn không cần thêm trợ động từ như 'do/does' của tiếng Anh hay tiểu từ 'không/à/hả' cuối câu của tiếng Việt, mà chỉ cần đảo thẳng động từ đã chia lên đầu câu (vị trí số 1)!",
+      "Ngay sau động từ (vị trí số 1) là chủ ngữ (vị trí số 2) rồi đến các thành phần còn lại, kết thúc bằng dấu chấm hỏi và lên giọng ở cuối câu. Ví dụ: câu kể 'Du trinkst gern Tee.' (Bạn thích uống trà) chuyển thành câu hỏi chỉ bằng cách đảo ngữ: 'Trinkst du gern Tee?' (Bạn có thích uống trà không?).",
+      "Với câu hỏi ở dạng khẳng định thông thường (ví dụ: 'Kommst du mit?'), cách trả lời hoàn toàn giống tiếng Việt: dùng 'Ja' (Có/Vâng) nếu đồng ý và dùng 'Nein' (Không) nếu phủ định.",
+      "Điểm thú vị và cực kỳ quan trọng của tiếng Đức nằm ở từ 'Doch'! Khi người đối diện đặt một câu hỏi CÓ CHỨA TỪ PHỦ ĐỊNH ('nicht' hoặc 'kein', ví dụ: 'Hast du keine Zeit?' – Bạn không có thời gian à?), nếu bạn muốn phản bác lại sự phủ định đó để khẳng định 'Không phải đâu, mình CÓ thời gian đấy!', bạn BẮT BUỘC phải dùng 'Doch' chứ không được dùng 'Ja'. Còn nếu thực sự không có thời gian, bạn trả lời bằng 'Nein, ich habe keine Zeit'."
+    ],
+    "formulas": [
+      {
+        "label": "Cấu trúc câu hỏi Ja/Nein-Frage",
+        "pattern": "[1. Động từ chia] + [2. Chủ ngữ] + [Các thành phần khác]?",
+        "note": "Không mượn thêm trợ động từ bên ngoài; mọi động từ (sein, haben, động từ thường, Modalverben) đều tự đảo lên đầu câu."
+      },
+      {
+        "label": "Trả lời câu hỏi KHẲNG ĐỊNH (Ví dụ: Lernst du Deutsch?)",
+        "pattern": "(+) Ja, ich lerne Deutsch. | (-) Nein, ich lerne kein Deutsch / nicht.",
+        "note": "Câu hỏi không có 'nicht/kein' thì chỉ trả lời bằng 'Ja' hoặc 'Nein'."
+      },
+      {
+        "label": "Trả lời câu hỏi PHỦ ĐỊNH (Ví dụ: Trinkst du keinen Kaffee?)",
+        "pattern": "(+ Có uống chứ!) Doch, ich trinke gern Kaffee. | (- Ừ, không uống) Nein, ich trinke keinen Kaffee.",
+        "note": "Tuyệt đối tránh thói quen tiếng Việt nói 'Ừ/Vâng, tôi không uống' ('Ja, ich trinke keinen...') vì sẽ gây hiểu lầm!"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Wohnen Sie in Hamburg? – Ja, ich wohne schon fünf Jahre hier.",
+        "vi": "Ngài sống ở Hamburg phải không ạ? – Vâng, tôi đã sống ở đây 5 năm rồi.",
+        "note": "Đảo động từ 'Wohnen' lên vị trí số 1 trước đại từ lịch sự 'Sie'."
+      },
+      {
+        "de": "Ist der Platz hier noch frei? – Nein, tut mir leid, der Platz ist besetzt.",
+        "vi": "Chỗ ngồi ở đây còn trống không? – Không, xin lỗi, chỗ này có người rồi.",
+        "note": "Động từ 'Ist' đứng đầu câu hỏi."
+      },
+      {
+        "de": "Kommst du heute nicht zur Party? – Doch, natürlich komme ich!",
+        "vi": "Hôm nay cậu không đến bữa tiệc à? – Có chứ, tất nhiên là mình có đến!",
+        "note": "Câu hỏi chứa 'nicht', người trả lời muốn bác bỏ phủ định ('có đến chứ') nên dùng 'Doch'."
+      },
+      {
+        "de": "Hast du keinen Hunger? – Nein, ich habe gerade gegessen.",
+        "vi": "Bạn không đói à? – Ừ (Không), mình vừa mới ăn xong.",
+        "note": "Đồng tình với ý phủ định ('không đói') trong tiếng Đức phải dùng 'Nein', không dùng 'Ja' như chữ 'Ừ' của tiếng Việt."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Du sprichst Englisch? (trong văn viết chuẩn)",
+        "right": "Sprichst du Englisch?",
+        "reason": "Giữ nguyên trật tự câu kể và chỉ thêm dấu hỏi giống tiếng Việt ('Bạn nói tiếng Anh hả?'); câu hỏi chuẩn phải đảo động từ 'Sprichst' lên đầu."
+      },
+      {
+        "wrong": "Hast du kein Geld? – Ja, ich habe Geld.",
+        "right": "Hast du kein Geld? – Doch, ich habe Geld.",
+        "reason": "Trước câu hỏi phủ định ('kein Geld'), muốn khẳng định ngược lại ('Có tiền chứ!') phải dùng 'Doch' thay vì 'Ja'."
+      },
+      {
+        "wrong": "Kommst du nicht mit? – Ja, ich komme nicht mit.",
+        "right": "Kommst du nicht mit? – Nein, ich komme nicht mit.",
+        "reason": "Người Việt hay nói 'Ừ, mình không đi' nên dịch 'Ừ = Ja'; trong tiếng Đức nếu vế sau là phủ định ('nicht mit') thì từ mở đầu luôn phải là 'Nein'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-09-ex1",
+        "question": "Chuyển câu trần thuật „Ihr habt morgen frei.“ thành câu hỏi Ja/Nein-Frage đúng:",
+        "options": [
+          "Ihr habt morgen frei?",
+          "Frei habt ihr morgen?",
+          "Habt ihr morgen frei?",
+          "Haben ihr morgen frei?"
+        ],
+        "correctIndex": 2,
+        "explanation": "Để lập câu hỏi Có/Không, ta đảo động từ đã chia 'Habt' lên đầu câu ngay trước chủ ngữ 'ihr': 'Habt ihr morgen frei?'."
+      },
+      {
+        "id": "gram-a1-09-ex2",
+        "question": "Chọn từ trả lời đúng: „Arbeitest du heute nicht?“ – „___, ich muss heute bis 18 Uhr arbeiten.“",
+        "options": [
+          "Doch",
+          "Nein",
+          "Ja",
+          "Kein"
+        ],
+        "correctIndex": 0,
+        "explanation": "Câu hỏi có từ phủ định 'nicht' ('Hôm nay bạn không làm việc à?'). Người trả lời thực tế CÓ phải làm việc đến 18 giờ, nên dùng 'Doch' để phản bác ý phủ định."
+      },
+      {
+        "id": "gram-a1-09-ex3",
+        "question": "Chọn từ trả lời đúng: „Trinkst du keine Milch?“ – „___, ich mag keine Milch.“",
+        "options": [
+          "Doch",
+          "Ja",
+          "Nicht",
+          "Nein"
+        ],
+        "correctIndex": 3,
+        "explanation": "Người trả lời xác nhận mình thực sự không uống sữa ('ich mag keine Milch'), nên trong tiếng Đức phải bắt đầu bằng 'Nein'."
+      },
+      {
+        "id": "gram-a1-09-ex4",
+        "question": "Câu hỏi nào dưới đây đúng ngữ pháp tiếng Đức?",
+        "options": [
+          "Bist du machst gern Sport?",
+          "Machst du gern Sport?",
+          "machst du gern Sport?",
+          "Du machst gern Sport?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Động từ thường 'Machst' tự đảo lên đầu câu (viết hoa chữ cái đầu) và không đi kèm 'Bist': 'Machst du gern Sport?'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-10",
+    "level": "A1",
+    "order": 10,
+    "titleDe": "Akkusativ",
+    "titleVi": "Cách đối cách cơ bản",
+    "summary": "Hiểu bản chất tân ngữ trực tiếp (Akkusativ), quy tắc biến đổi duy nhất ở giống đực (der → den, ein → einen) và đại từ nhân xưng ở Akkusativ.",
+    "explanation": [
+      "Nếu Nominativ là cách dành cho chủ ngữ (người/vật thực hiện hành động, trả lời câu hỏi Wer?/Was?), thì Akkusativ (đối cách) là cách dành cho tân ngữ trực tiếp – tức người hoặc vật chịu tác động trực tiếp của động từ (trả lời câu hỏi Wen? – ai, hoặc Was? – cái gì). Hơn 80% ngoại động từ tiếng Đức đi với Akkusativ: haben, brauchen, suchen, kaufen, essen, trinken, lesen, sehen, lieben, besuchen, kennen...",
+      "Tin cực vui cho người học A1 là khi chuyển từ Nominativ sang Akkusativ, CHỈ DUY NHẤT danh từ GIỐNG ĐỰC (Maskulinum) bị biến đổi mạo từ: 'der' đổi thành 'den', 'ein' đổi thành 'einen', và 'kein' đổi thành 'keinen' (cùng các mạo từ sở hữu mein → meinen, dein → deinen). Danh từ giống cái (die/eine), giống trung (das/ein) và số nhiều (die/keine) GIỮ NGUYÊN 100% giống hệt Nominativ!",
+      "Một bẫy kinh điển cần tránh: Động từ 'sein' (thì, là, ở) KHÔNG BAO GIỜ đi với Akkusativ mà luôn đi với Nominativ (vì hai vế ngang bằng nhau). Hãy so sánh: 'Das ist ein Tisch.' (Sau 'ist' là Nominativ → 'ein Tisch') nhưng 'Ich kaufe einen Tisch.' (Sau 'kaufe' là tân ngữ trực tiếp Akkusativ → 'einen Tisch'). Ngoài ra, cấu trúc 'Es gibt + Akkusativ' (Có cái gì đó tồn tại) luôn luôn đòi hỏi Akkusativ ('Es gibt einen Park').",
+      "Bên cạnh danh từ, các đại từ nhân xưng khi làm tân ngữ trực tiếp cũng biến đổi sang dạng Akkusativ: ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie/Sie → sie/Sie. Ví dụ: 'Liebst du mich?' (Anh có yêu em không?), 'Ich rufe ihn morgen an' (Mai tôi sẽ gọi cho anh ấy)."
+    ],
+    "formulas": [
+      {
+        "label": "Bảng mạo từ ở cách Akkusativ (Chỉ giống đực đổi sang đuôi -en!)",
+        "pattern": "Giống đực: den / einen / keinen | Giống cái: die / eine / keine | Giống trung: das / ein / kein | Số nhiều: die / — / keine",
+        "note": "Mẹo nhớ nhanh: Ở Akkusativ, thấy danh từ 'der' thì đổi mọi mạo từ sang đuôi '-en'; còn die/das giữ nguyên!"
+      },
+      {
+        "label": "Đại từ nhân xưng ở cách Akkusativ",
+        "pattern": "ich → mich | du → dich | er → ihn | sie → sie | es → es | wir → uns | ihr → euch | sie/Sie → sie/Sie",
+        "note": "Tương tự mạo từ: các ngôi 'sie', 'es', 'Sie' giữ nguyên không đổi, riêng 'er' đổi thành 'ihn' (cũng kết thúc bằng -n)."
+      },
+      {
+        "label": "Nhóm động từ luôn đi với Akkusativ & cấu trúc Es gibt",
+        "pattern": "haben, brauchen, kaufen, suchen, finden, sehen, besuchen, anrufen, kennen + Akkusativ | Es gibt + Akkusativ",
+        "note": "Ví dụ: Hier gibt es einen Supermarkt (Ở đây có một siêu thị – der Supermarkt → einen)."
+      },
+      {
+        "label": "Phân biệt Nominativ (sau sein) và Akkusativ (sau ngoại động từ)",
+        "pattern": "Nominativ: Das ist der / ein Hund. ↔ Akkusativ: Ich sehe den / einen Hund.",
+        "note": "Trước khi chia mạo từ, luôn tự hỏi: danh từ này là chủ ngữ/bổ ngữ của 'sein' hay là tân ngữ chịu tác động?"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich trinke jeden Morgen einen Kaffee und esse ein Brötchen.",
+        "vi": "Mỗi sáng tôi uống một ly cà phê và ăn một ổ bánh mì nhỏ.",
+        "note": "'der Kaffee' (giống đực) ở Akkusativ đổi thành 'einen Kaffee'; 'das Brötchen' (giống trung) giữ nguyên 'ein Brötchen'."
+      },
+      {
+        "de": "Suchst du den Schlüssel? – Ja, ich finde ihn nicht!",
+        "vi": "Bạn đang tìm chiếc chìa khóa à? – Ừ, mình không tìm thấy nó!",
+        "note": "'der Schlüssel' → 'den Schlüssel' (Akkusativ), câu sau thay thế bằng đại từ Akkusativ 'ihn'."
+      },
+      {
+        "de": "In meiner Stadt gibt es einen Bahnhof, eine Universität und ein Theater.",
+        "vi": "Ở thành phố của tôi có một nhà ga, một trường đại học và một nhà hát.",
+        "note": "Cấu trúc 'Es gibt' cộng Akkusativ: einen Bahnhof (der), eine Universität (die), ein Theater (das)."
+      },
+      {
+        "de": "Wir besuchen am Sonntag unsere Großeltern. Kennst du sie?",
+        "vi": "Chủ nhật chúng tôi đi thăm ông bà. Bạn có quen ông bà không?",
+        "note": "'besuchen' và 'kennen' đều đi với tân ngữ trực tiếp Akkusativ."
+      },
+      {
+        "de": "Hallo Maria, hörst du mich gut? – Ja, ich höre dich sehr gut!",
+        "vi": "Chào Maria, bạn nghe mình rõ không? – Có, mình nghe bạn rất rõ!",
+        "note": "Đại từ Akkusativ 'mich' (tôi - tân ngữ) và 'dich' (bạn - tân ngữ)."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Ich habe ein Bruder und ein Hund.",
+        "right": "Ich habe einen Bruder und einen Hund.",
+        "reason": "Sau động từ 'haben' bắt buộc là tân ngữ Akkusativ; 'der Bruder' và 'der Hund' là giống đực nên 'ein' phải đổi thành 'einen'."
+      },
+      {
+        "wrong": "Das ist einen Computer.",
+        "right": "Das ist ein Computer.",
+        "reason": "Quá đà khi học Akkusativ nên đổi luôn cả danh từ đứng sau 'sein' ('ist'); sau 'sein' luôn là cách chủ ngữ Nominativ ('ein Computer')."
+      },
+      {
+        "wrong": "Hier gibt es ein Park.",
+        "right": "Hier gibt es einen Park.",
+        "reason": "Quên quy tắc cố định 'Es gibt + Akkusativ'; vì 'der Park' là giống đực nên phải dùng 'einen Park'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-10-ex1",
+        "question": "Điền mạo từ đúng: „Ich brauche ___ Stift (der), ___ Tasche (die) und ___ Heft (das).“",
+        "options": [
+          "einen / eine / ein",
+          "ein / eine / ein",
+          "einen / einen / ein",
+          "den / eine / das"
+        ],
+        "correctIndex": 0,
+        "explanation": "Động từ 'brauchen' (cần) đòi hỏi Akkusativ: giống đực đổi thành 'einen Stift', giống cái giữ nguyên 'eine Tasche', giống trung giữ nguyên 'ein Heft'."
+      },
+      {
+        "id": "gram-a1-10-ex2",
+        "question": "Chọn cặp từ đúng để hoàn thành hai câu: „Das ist ___ Salat. Ich esse ___ Salat gern.“ (der Salat)",
+        "options": [
+          "der / der",
+          "den / den",
+          "ein / den",
+          "ein / ein"
+        ],
+        "correctIndex": 2,
+        "explanation": "Câu đầu sau 'Das ist' là Nominativ ('ein Salat'); câu sau làm tân ngữ trực tiếp của 'esse' và đã xác định nên đổi 'der' thành 'den Salat'."
+      },
+      {
+        "id": "gram-a1-10-ex3",
+        "question": "Điền đại từ nhân xưng ở Akkusativ: „Wo ist denn Lukas? Ich sehe ___ gar nicht.“",
+        "options": [
+          "er",
+          "ihn",
+          "ihm",
+          "es"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lukas là nam giới (ngôi 'er'), khi làm tân ngữ trực tiếp cho động từ 'sehen' ở cách Akkusativ thì 'er' đổi thành 'ihn'."
+      },
+      {
+        "id": "gram-a1-10-ex4",
+        "question": "Chọn câu ĐÚNG với cấu trúc „Es gibt“:",
+        "options": [
+          "In der Nähe gibt es kein Supermarkt.",
+          "In der Nähe gibt es nicht Supermarkt.",
+          "In der Nähe gibt es keine Supermarkt.",
+          "In der Nähe gibt es keinen Supermarkt."
+        ],
+        "correctIndex": 3,
+        "explanation": "Cấu trúc 'es gibt' luôn đi với Akkusativ; 'der Supermarkt' là danh từ giống đực nên dạng phủ định ở Akkusativ là 'keinen Supermarkt'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-11",
+    "level": "A1",
+    "order": 11,
+    "titleDe": "Trennbare Verben",
+    "titleVi": "Động từ tách được",
+    "summary": "Cách nhận biết các tiền tố tách được (ab-, an-, auf-, aus-, ein-, mit-, fern-, zurück-...) và quy tắc đẩy tiền tố xuống cuối câu chính.",
+    "explanation": [
+      "Một nét đặc sắc trong tiếng Đức là hệ thống động từ ghép có tiền tố tách được (trennbare Verben). Từ một động từ gốc đơn giản như 'stehen' (đứng), 'kaufen' (mua), 'rufen' (gọi), người Đức ghép thêm các tiền tố ở đầu để tạo ra nghĩa mới cụ thể hơn: 'aufstehen' (thức dậy), 'einkaufen' (đi mua sắm thực phẩm), 'anrufen' (gọi điện thoại).",
+      "Trong câu trần thuật đơn hoặc câu hỏi ở thì hiện tại (Präsens), động từ tách được sẽ bị 'tách làm đôi': phần động từ gốc được chia theo chủ ngữ và đứng ở vị trí số 2 (hoặc số 1 trong câu hỏi Có/Không), còn phần tiền tố tách ra bị đẩy thẳng xuống vị trí CUỐI CÙNG của câu! Ví dụ với 'aufstehen': 'Ich stehe jeden Tag um sechs Uhr auf.'",
+      "Làm sao biết tiền tố nào tách được và tiền tố nào không tách được? Quy tắc phát âm và danh sách tiền tố rất rõ ràng: Các tiền tố TÁCH ĐƯỢC luôn luôn nhận trọng âm nhấn mạnh khi đọc, bao gồm: ab-, an-, auf-, aus-, bei-, ein-, fern-, her-, hin-, los-, mit-, nach-, vor-, weg-, weiter-, zu-, zurück-. Ngược lại, bộ tiền tố KHÔNG bao giờ tách (untrennbare Präfixe, không nhận trọng âm) gồm: be-, emp-, ent-, er-, ge-, miss-, ver-, zer- (ví dụ: verstehen → Ich verstehe dich, besuchen → Wir besuchen Oma).",
+      "Lưu ý quan trọng: Khi trong câu xuất hiện động từ khuyết thiếu (Modalverben như können, müssen, wollen, möchten), động từ khuyết thiếu đã chiếm vị trí số 2 rồi, nên động từ tách được sẽ KHÔNG bị tách ra nữa mà quay về nằm gọn ở cuối câu dưới dạng nguyên mẫu viết liền: 'Ich muss morgen früh aufstehen.'"
+    ],
+    "formulas": [
+      {
+        "label": "Trong câu trần thuật (Hauptsatz)",
+        "pattern": "Subjekt + [Động từ gốc đã chia (Pos. 2)] + Mittelfeld (thời gian/tân ngữ/nơi chốn) + [Tiền tố tách (Cuối câu)].",
+        "note": "Người nghe tiếng Đức luôn phải đợi đến từ cuối cùng mới nắm trọn nghĩa của động từ (ví dụ 'machen' + 'auf' = mở ra, + 'zu' = đóng lại)."
+      },
+      {
+        "label": "Trong câu hỏi (W-Frage & Ja/Nein-Frage)",
+        "pattern": "Wann stehst du morgen auf? | Kommst du heute Abend mit?",
+        "note": "Tiền tố tách vẫn kiên định đứng ở cuối câu hỏi."
+      },
+      {
+        "label": "Khi đi kèm Động từ khuyết thiếu (Modalverben)",
+        "pattern": "Subjekt + Modalverb (Pos. 2) + ... + [Tiền tố + Động từ nguyên mẫu viết liền] (Cuối câu).",
+        "note": "Ví dụ: Kannst du bitte das Fenster aufmachen? (Không tách 'aufmachen')."
+      },
+      {
+        "label": "Đối chiếu Tiền tố tách được vs. Không tách được",
+        "pattern": "Tách được (nhấn âm đầu): an-, auf-, aus-, ein-, mit-, fern-, zu-, zurück- ↔ Không tách: be-, emp-, ent-, er-, ge-, ver-, zer-",
+        "note": "Ví dụ: 'bekommen' (nhận được) có 'be-' không tách → Ich bekomme ein Geschenk."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich stehe unter der Woche immer um halb sieben auf.",
+        "vi": "Vào các ngày trong tuần tôi luôn thức dậy lúc 6 giờ rưỡi.",
+        "note": "aufstehen → 'stehe ... auf'."
+      },
+      {
+        "de": "Am Samstag kauft meine Mutter auf dem Markt ein.",
+        "vi": "Vào thứ Bảy mẹ tôi đi mua sắm ở chợ.",
+        "note": "einkaufen → 'kauft ... ein'."
+      },
+      {
+        "de": "Rufst du mich heute Abend bitte an?",
+        "vi": "Tối nay bạn làm ơn gọi điện thoại cho mình nhé?",
+        "note": "anrufen (+ Akkusativ 'mich') trong câu hỏi Có/Không → 'Rufst ... an?'."
+      },
+      {
+        "de": "Der Zug aus Köln kommt pünktlich um 14 Uhr an.",
+        "vi": "Chuyến tàu từ Köln đến nơi đúng giờ vào lúc 14 giờ.",
+        "note": "ankommen (đến nơi) → 'kommt ... an'."
+      },
+      {
+        "de": "Mein Vater sieht am Abend gern fern, aber ich möchte heute ausgehen.",
+        "vi": "Buổi tối bố tôi thích xem tivi, nhưng hôm nay tôi muốn đi chơi bên ngoài.",
+        "note": "Vế 1 tách 'fernsehen → sieht ... fern'; vế 2 có 'möchte' nên 'ausgehen' giữ nguyên mẫu viết liền cuối câu."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Ich aufstehe jeden Morgen um 7 Uhr.",
+        "right": "Ich stehe jeden Morgen um 7 Uhr auf.",
+        "reason": "Để nguyên cả cụm 'aufstehe' ở vị trí số 2 trong câu chính là sai ngữ pháp; phải tách tiền tố 'auf' đưa xuống cuối câu."
+      },
+      {
+        "wrong": "Ich stehe jeden Morgen um 7 Uhr.",
+        "right": "Ich stehe jeden Morgen um 7 Uhr auf.",
+        "reason": "Nói được nửa câu rồi quên mất tiền tố 'auf' ở cuối làm câu đổi hẳn nghĩa thành 'Tôi đứng lúc 7 giờ' thay vì 'thức dậy'."
+      },
+      {
+        "wrong": "Ich stehe dich nicht ver. (từ động từ verstehen)",
+        "right": "Ich verstehe dich nicht.",
+        "reason": "Tiền tố 'ver-' thuộc nhóm KHÔNG tách được (be-, ent-, er-, ver-, zer-), nên tuyệt đối không được tách ra cuối câu."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-11-ex1",
+        "question": "Chọn câu đúng sử dụng động từ tách được „mitkommen“ (đi cùng):",
+        "options": [
+          "Wir gehen ins Kino. Mitkommst du?",
+          "Wir gehen ins Kino. Du mitkommst?",
+          "Wir gehen ins Kino. Kommst mit du?",
+          "Wir gehen ins Kino. Kommst du mit?"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong câu hỏi Ja/Nein-Frage, động từ gốc 'Kommst' đứng đầu câu, chủ ngữ 'du' theo sau và tiền tố tách 'mit' đặt ở cuối câu."
+      },
+      {
+        "id": "gram-a1-11-ex2",
+        "question": "Điền vào chỗ trống với động từ „aufmachen“ (mở ra): „Es ist sehr warm hier. Ich ___ das Fenster ___.“",
+        "options": [
+          "aufmache / —",
+          "mache / auf",
+          "machst / auf",
+          "auf / mache"
+        ],
+        "correctIndex": 1,
+        "explanation": "Với chủ ngữ 'Ich' trong câu trần thuật, động từ 'aufmachen' tách thành 'mache' (vị trí số 2) và 'auf' (cuối câu)."
+      },
+      {
+        "id": "gram-a1-11-ex3",
+        "question": "Động từ nào trong bốn động từ dưới đây KHÔNG phải là động từ tách được?",
+        "options": [
+          "einkaufen",
+          "zurückfahren",
+          "bezahlen",
+          "anfangen"
+        ],
+        "correctIndex": 2,
+        "explanation": "'bezahlen' (thanh toán) bắt đầu bằng tiền tố 'be-' thuộc nhóm không bao giờ tách (Ich bezahle die Rechnung). Ba từ còn lại có tiền tố ein-, zurück-, an- đều tách được."
+      },
+      {
+        "id": "gram-a1-11-ex4",
+        "question": "Chọn câu đúng khi kết hợp động từ khuyết thiếu „müssen“ với „früh aufstehen“:",
+        "options": [
+          "Ich muss morgen früh aufstehen.",
+          "Ich muss morgen früh aufstehe.",
+          "Ich muss morgen früh stehe auf.",
+          "Ich aufmuss morgen früh stehen."
+        ],
+        "correctIndex": 0,
+        "explanation": "Khi đi với động từ khuyết thiếu 'muss' ở vị trí số 2, động từ tách được không tách nữa mà giữ nguyên mẫu viết liền 'aufstehen' ở cuối câu."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-12",
+    "level": "A1",
+    "order": 12,
+    "titleDe": "Modalverben: können, müssen, wollen, möchten, dürfen, sollen",
+    "titleVi": "Động từ khuyết thiếu cơ bản",
+    "summary": "Ý nghĩa, quy tắc chia đặc biệt (ngôi ich và er/sie/es giống hệt nhau) và cấu trúc khung câu với động từ nguyên mẫu đứng cuối câu.",
+    "explanation": [
+      "Sáu động từ khuyết thiếu (Modalverben) là công cụ không thể thiếu để diễn đạt thái độ, khả năng và mong muốn trong giao tiếp hằng ngày: 'können' (có thể – năng lực/cơ hội), 'müssen' (phải – bắt buộc cần thiết), 'wollen' (muốn – ý định mạnh mẽ), 'möchten' (muốn một cách lịch sự – dạng Konjunktiv II của mögen, cực kỳ hay dùng khi gọi đồ/yêu cầu), 'dürfen' (được phép – quy định/xin phép), và 'sollen' (nên/được bảo phải làm gì – lời khuyên từ người khác, bác sĩ).",
+      "Cách chia của các động từ khuyết thiếu (trừ 'möchten') có hai điểm đặc biệt so với động từ thường: Thứ nhất, nguyên âm gốc ở cả 3 ngôi số ít (ich, du, er/sie/es) thường bị biến đổi so với dạng nguyên mẫu (können → kann, müssen → muss, wollen → will, dürfen → darf). Thứ hai, ngôi thứ nhất 'ich' và ngôi thứ ba 'er/sie/es' KHÔNG CÓ ĐUÔI '-e' hay '-t' nên viết GIỐNG HỆT NHAU (ich kann = er kann, ich muss = sie muss, ich will = er will, ich darf = man darf, ich soll = er soll)!",
+      "Về trật tự câu, động từ khuyết thiếu tạo nên cấu trúc 'khung câu' (Satzklammer) kinh điển của tiếng Đức: Động từ khuyết thiếu được chia theo chủ ngữ và đứng ở vị trí số 2, còn động từ chính chỉ hành động bị đẩy về CUỐI CÂU ở dạng nguyên mẫu (Infinitiv, đuôi -en) không chia! Ví dụ: 'Ich kann schon gut schwimmen.'",
+      "Cần phân biệt tinh tế cặp phủ định 'nicht müssen' và 'nicht dürfen': 'nicht dürfen' mới có nghĩa là CẤM / KHÔNG ĐƯỢC PHÉP ('Hier darf man nicht rauchen' – Ở đây cấm hút thuốc), trong khi 'nicht müssen' chỉ mang nghĩa là KHÔNG CẦN PHẢI làm ('Am Sonntag muss ich nicht arbeiten' – Chủ nhật tôi không cần phải đi làm)."
+    ],
+    "formulas": [
+      {
+        "label": "Cấu trúc khung câu với Modalverb",
+        "pattern": "Subjekt + [Modalverb đã chia (Pos. 2)] + Mittelfeld + [Động từ chính nguyên mẫu -en (Cuối câu)].",
+        "note": "Riêng với 'möchten' hoặc khi ngữ cảnh đã quá rõ, đôi khi có thể lược bỏ động từ nguyên mẫu (Ich möchte einen Kaffee)."
+      },
+      {
+        "label": "Bảng chia können (có thể), müssen (phải), dürfen (được phép)",
+        "pattern": "können: ich/er kann, du kannst, wir/sie können, ihr könnt | müssen: ich/er muss, du musst, ihr müsst | dürfen: ich/er darf, du darfst, ihr dürft",
+        "note": "Các ngôi số nhiều (wir, ihr, sie/Sie) giữ nguyên dấu Umlaut của nguyên mẫu; các ngôi số ít mất dấu Umlaut!"
+      },
+      {
+        "label": "Bảng chia wollen (muốn), sollen (nên), möchten (muốn lịch sự)",
+        "pattern": "wollen: ich/er will, du willst, ihr wollt | sollen: ich/er soll, du sollst, ihr sollt | möchten: ich/er möchte, du möchtest, wir/sie möchten, ihr möchtet",
+        "note": "Chú ý: 'ich/er möchte' có chữ '-e' sẵn của dạng lịch sự, nên 'er möchte' KHÔNG thêm '-t' thành 'möchtet'!"
+      },
+      {
+        "label": "Phân biệt sắc thái nghĩa quan trọng",
+        "pattern": "wollen (quyết tâm cá nhân) vs. möchten (gọi món/ước muốn lịch sự) | nicht dürfen (bị cấm) vs. nicht müssen (không bắt buộc)",
+        "note": "Ở nhà hàng/tiệm bánh, luôn nói 'Ich möchte...' thay vì 'Ich will...' để tránh nghe thô lỗ như đòi hỏi."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Kannst du mir bitte helfen? – Ja, klar, ich kann dir sofort helfen.",
+        "vi": "Bạn có thể giúp mình được không? – Được chứ, mình có thể giúp bạn ngay.",
+        "note": "'Kannst/kann' đứng đầu/vị trí 2, động từ chính 'helfen' nằm nguyên mẫu ở cuối câu."
+      },
+      {
+        "de": "Ich möchte bitte ein Stück Apfelkuchen und eine Tasse Tee bestellen.",
+        "vi": "Tôi muốn gọi một miếng bánh táo và một tách trà ạ.",
+        "note": "Dùng 'möchte' lịch sự khi gọi đồ tại quán cà phê."
+      },
+      {
+        "de": "Im Museum darf man nicht fotografieren.",
+        "vi": "Trong viện bảo tàng người ta không được phép chụp ảnh.",
+        "note": "Đại từ chung 'man' (người ta) chia giống ngôi 'er' → 'darf'; 'nicht dürfen' = bị cấm."
+      },
+      {
+        "de": "Der Arzt sagt, mein Vater soll viel Wasser trinken und mehr schlafen.",
+        "vi": "Bác sĩ nói rằng bố tôi nên uống nhiều nước và ngủ nhiều hơn.",
+        "note": "Dùng 'soll' để truyền đạt lời khuyên, chỉ định từ một người khác (bác sĩ)."
+      },
+      {
+        "de": "Morgen ist Feiertag. Wir müssen nicht früh aufstehen.",
+        "vi": "Ngày mai là ngày nghỉ lễ. Chúng tôi không cần phải dậy sớm.",
+        "note": "'nicht müssen' mang nghĩa không cần thiết/không bắt buộc."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Er kannt sehr gut Gitarre spielen.",
+        "right": "Er kann sehr gut Gitarre spielen.",
+        "reason": "Gắn thêm đuôi '-t' theo thói quen động từ thường cho ngôi 'er/sie/es' là sai; ở Modalverben, ngôi 'er' giống hệt ngôi 'ich' ('er kann', 'er muss', 'er will')."
+      },
+      {
+        "wrong": "Ich möchte zu nach Deutschland fliegen.",
+        "right": "Ich möchte nach Deutschland fliegen.",
+        "reason": "Dịch từ 'want to fly' trong tiếng Anh nên chèn chữ 'zu' trước động từ nguyên mẫu; Modalverben trong tiếng Đức KHÔNG bao giờ đi với 'zu'!"
+      },
+      {
+        "wrong": "Ich muss gehe jetzt nach Hause.",
+        "right": "Ich muss jetzt nach Hause gehen.",
+        "reason": "Chia cả hai động từ và đặt cạnh nhau giống tiếng Việt ('tôi phải đi về nhà'); chỉ 'muss' được chia ở vị trí 2, còn 'gehen' phải để nguyên mẫu ở cuối câu."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-12-ex1",
+        "question": "Chọn dạng chia đúng: „Mein kleiner Sohn ___ schon bis zwanzig zählen.“ (können)",
+        "options": [
+          "könnt",
+          "kann",
+          "kannt",
+          "kannst"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Mein kleiner Sohn' là ngôi thứ 3 số ít (er). Động từ 'können' ở ngôi 'ich' và 'er/sie/es' đều chia là 'kann' (không có đuôi -t)."
+      },
+      {
+        "id": "gram-a1-12-ex2",
+        "question": "Biển báo cấm đỗ xe ngoài đường được diễn đạt đúng bằng câu nào sau đây?",
+        "options": [
+          "Hier darf man nicht parken.",
+          "Hier muss man nicht parken.",
+          "Hier soll man kein parken.",
+          "Hier kann man zu nicht parken."
+        ],
+        "correctIndex": 0,
+        "explanation": "Quy định cấm đoán ('không được phép') trong tiếng Đức dùng 'nicht dürfen': 'Hier darf man nicht parken.' ('nicht müssen' chỉ là không cần đỗ xe)."
+      },
+      {
+        "id": "gram-a1-12-ex3",
+        "question": "Chọn câu có trật tự từ và cách chia ĐÚNG:",
+        "options": [
+          "Am Wochenende wollen wir unsere Freunde zu besuchen.",
+          "Am Wochenende wollen wir besuchen unsere Freunde.",
+          "Am Wochenende willt ihr eure Freunde besuchen.",
+          "Am Wochenende wollen wir unsere Freunde besuchen."
+        ],
+        "correctIndex": 3,
+        "explanation": "'wollen' chia với 'wir' đứng ở vị trí số 2, tân ngữ 'unsere Freunde' đứng giữa, và động từ chính 'besuchen' giữ nguyên mẫu không 'zu' ở cuối câu."
+      },
+      {
+        "id": "gram-a1-12-ex4",
+        "question": "Khi gọi đồ uống với nhân viên phục vụ trong nhà hàng, câu nào lịch sự và tự nhiên nhất?",
+        "options": [
+          "Ich will ein Glas Mineralwasser!",
+          "Ich muss ein Glas Mineralwasser trinken.",
+          "Ich möchte bitte ein Glas Mineralwasser.",
+          "Ich möchtet bitte ein Glas Mineralwasser."
+        ],
+        "correctIndex": 2,
+        "explanation": "Dùng 'Ich möchte bitte...' thể hiện mong muốn lịch sự khi gọi món; 'Ich will' nghe quá áp đặt, còn 'möchtet' là chia sai ngôi."
+      }
+    ]
+  },
+  {
+    "id": "gram-a1-13",
+    "level": "A1",
+    "order": 13,
+    "titleDe": "Wortstellung im Hauptsatz – Position 2 & Satzklammer",
+    "titleVi": "Trật tự từ trong câu chính",
+    "summary": "Quy tắc bất di bất dịch 'Động từ chia ở vị trí số 2', hiện tượng đảo ngữ khi đưa trạng từ lên đầu câu, quy tắc TeKaMoLo và khung câu Satzklammer.",
+    "explanation": [
+      "Luật tối thượng của câu trần thuật chính (Hauptsatz) trong tiếng Đức là: ĐỘNG TỪ ĐÃ CHIA LUÔN ĐỨNG Ở VỊ TRÍ SỐ 2 (Position 2 / Verbzweitstellung). Lưu ý 'vị trí số 2' có nghĩa là thành phần ngữ pháp thứ hai trong câu, chứ không phải từ đơn thứ hai! Ví dụ cụm 'Am Sonntagmorgen um acht Uhr' dài 5 từ nhưng cả cụm chỉ tính là 1 thành phần thời gian ở vị trí số 1, nên từ tiếp theo bắt buộc phải là động từ.",
+      "Trong câu cơ bản, Chủ ngữ đứng ở vị trí số 1: 'Ich (1) fahre (2) morgen nach Berlin.' Tuy nhiên, tiếng Đức rất chuộng việc đưa trạng ngữ chỉ thời gian hoặc nơi chốn lên vị trí số 1 để nhấn mạnh hoặc liên kết câu mượt mà. Ngay khi một thành phần khác chiếm vị trí số 1, Chủ ngữ phải lùi ngay ra vị trí số 3 sau động từ để nhường vị trí số 2 bất di bất dịch cho động từ: 'Morgen (1) fahre (2) ich (3) nach Berlin.' (Hiện tượng đảo ngữ – Inversion). Ngoài ra, tiếng Đức tuyệt đối KHÔNG dùng dấu phẩy ngăn cách trạng ngữ đầu câu như tiếng Việt ('Hôm nay, tôi...').",
+      "Phần nằm ở giữa câu (Mittelfeld) khi có nhiều trạng ngữ khác nhau thường tuân theo quy tắc vàng 'TeKaMoLo': Temporal (Thời gian – khi nào?) → Kausal (Nguyên nhân – tại sao?) → Modal (Cách thức – như thế nào, bằng phương tiện gì?) → Lokal (Nơi chốn/Phương hướng – ở đâu, đi đâu?). Ví dụ: 'Ich fahre [heute - Te] [mit dem Bus - Mo] [in die Schule - Lo].'",
+      "Cuối cùng, tiếng Đức đóng câu lại bằng cấu trúc 'Khung câu' (Satzklammer – gọng kìm ngữ pháp): Vế trái của khung ở vị trí số 2 là động từ đã chia, còn vế phải của khung ở tận CUỐI CÂU dành cho phần thứ hai của cụm động từ (tiền tố tách được, động từ nguyên mẫu đi với Modalverb, hoặc phân từ II ở thì quá khứ Perfekt). Toàn bộ thông tin bổ nghĩa nằm gọn bên trong chiếc gọng kìm này!"
+    ],
+    "formulas": [
+      {
+        "label": "Trật tự xuôi (Chủ ngữ đứng đầu) vs. Đảo ngữ (Nhấn mạnh trạng ngữ)",
+        "pattern": "[1. Subjekt] + [2. Verb] + [Mittelfeld] ↔ [1. Thời gian/Nơi chốn] + [2. Verb] + [3. Subjekt] + [Mittelfeld]",
+        "note": "Không bao giờ đặt dấu phẩy sau trạng ngữ đứng đầu câu (Viết đúng: Heute lerne ich Deutsch)."
+      },
+      {
+        "label": "Quy tắc sắp xếp trạng ngữ TeKaMoLo",
+        "pattern": "Te (Temporal: wann?) → Ka (Kausal: warum?) → Mo (Modal: wie/womit?) → Lo (Lokal: wo/wohin?)",
+        "note": "Khác hẳn tiếng Anh (Place before Time), tiếng Đức luôn đặt THỜI GIAN đứng trước NƠI CHỐN!"
+      },
+      {
+        "label": "Cấu trúc Khung câu (Satzklammer)",
+        "pattern": "Vị trí 1 + [Khung trái: Động từ chia (Pos. 2)] + Mittelfeld (Chủ ngữ/Tân ngữ/TeKaMoLo) + [Khung phải: Tiền tố tách / Infinitiv / Partizip II].",
+        "note": "Ví dụ: Morgen [muss] ich früh mit dem Zug nach München [fahren]."
+      },
+      {
+        "label": "Các liên từ đẳng lập ở Vị trí 0 (und, aber, oder, denn)",
+        "pattern": "..., [0. und / aber / oder / denn] + [1. Subjekt / Trạng ngữ] + [2. Verb] + ...",
+        "note": "Các từ nối này không chiếm vị trí ngữ pháp (Position 0), nên sau chúng vẫn là Vị trí 1 + Động từ ở Vị trí 2."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Jeden Morgen trinkt meine Mutter in der Küche eine Tasse Kaffee.",
+        "vi": "Mỗi buổi sáng mẹ tôi uống một tách cà phê trong bếp.",
+        "note": "Cụm thời gian 'Jeden Morgen' ở vị trí 1 → động từ 'trinkt' giữ vị trí 2 → chủ ngữ 'meine Mutter' lùi sang vị trí 3."
+      },
+      {
+        "de": "Ich fahre morgen wegen der Arbeit mit dem ICE nach Frankfurt.",
+        "vi": "Ngày mai vì công việc nên tôi đi tàu cao tốc ICE tới Frankfurt.",
+        "note": "Chuẩn trật tự TeKaMoLo: morgen (Te) → wegen der Arbeit (Ka) → mit dem ICE (Mo) → nach Frankfurt (Lo)."
+      },
+      {
+        "de": "Am Abend kauft Paul im Supermarkt Lebensmittel ein.",
+        "vi": "Vào buổi tối Paul mua thực phẩm ở siêu thị.",
+        "note": "Kết hợp đảo ngữ ('Am Abend kauft Paul...') và khung câu của động từ tách 'einkaufen' ('kauft ... ein')."
+      },
+      {
+        "de": "Ich möchte ins Kino gehen, aber heute habe ich leider keine Zeit.",
+        "vi": "Tôi muốn đi xem phim, nhưng tiếc là hôm nay tôi không có thời gian.",
+        "note": "'aber' ở vị trí 0, tiếp theo 'heute' (vị trí 1) → 'habe' (vị trí 2) → 'ich' (vị trí 3)."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Heute, ich gehe in den Deutschkurs.",
+        "right": "Heute gehe ich in den Deutschkurs.",
+        "reason": "Mắc cùng lúc 2 lỗi phổ biến nhất của người Việt: đặt dấu phẩy sau 'Heute' và không đảo động từ 'gehe' lên vị trí số 2 trước 'ich'."
+      },
+      {
+        "wrong": "Wir fliegen nach Vietnam nächsten Monat.",
+        "right": "Wir fliegen nächsten Monat nach Vietnam.",
+        "reason": "Sắp xếp nơi chốn trước thời gian giống tiếng Anh ('fly to Vietnam next month'); theo quy tắc TeKaMoLo, thời gian ('nächsten Monat') phải đứng trước nơi chốn ('nach Vietnam')."
+      },
+      {
+        "wrong": "Ich will kaufen heute ein neues Fahrrad.",
+        "right": "Ich will heute ein neues Fahrrad kaufen.",
+        "reason": "Phá vỡ khung câu Satzklammer khi để động từ nguyên mẫu 'kaufen' đứng ngay cạnh 'will' thay vì đẩy xuống cuối câu."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a1-13-ex1",
+        "question": "Khi viết lại câu „Wir spielen am Nachmittag Fußball.“ bắt đầu bằng „Am Nachmittag“, câu nào ĐÚNG?",
+        "options": [
+          "Am Nachmittag, wir spielen Fußball.",
+          "Am Nachmittag wir spielen Fußball.",
+          "Am Nachmittag spielen wir Fußball.",
+          "Am Nachmittag Fußball spielen wir."
+        ],
+        "correctIndex": 2,
+        "explanation": "Không dùng dấu phẩy sau 'Am Nachmittag' (vị trí 1), động từ 'spielen' bắt buộc giữ vị trí số 2 và chủ ngữ 'wir' lùi sang vị trí số 3."
+      },
+      {
+        "id": "gram-a1-13-ex2",
+        "question": "Chọn câu sắp xếp các trạng ngữ đúng theo quy tắc TeKaMoLo:",
+        "options": [
+          "Lisa fährt jeden Tag mit dem Fahrrad zur Universität.",
+          "Lisa fährt zur Universität mit dem Fahrrad jeden Tag.",
+          "Lisa fährt mit dem Fahrrad zur Universität jeden Tag.",
+          "Lisa fährt zur Universität jeden Tag mit dem Fahrrad."
+        ],
+        "correctIndex": 0,
+        "explanation": "Theo TeKaMoLo: Temporal ('jeden Tag' - thời gian) → Modal ('mit dem Fahrrad' - phương tiện) → Lokal ('zur Universität' - đích đến)."
+      },
+      {
+        "id": "gram-a1-13-ex3",
+        "question": "Điền tiếp vế sau đúng ngữ pháp: „Max lernt viel, denn am Freitag ___“",
+        "options": [
+          "er hat eine Prüfung.",
+          "hat er eine Prüfung.",
+          "eine Prüfung er hat.",
+          "er eine Prüfung hat."
+        ],
+        "correctIndex": 1,
+        "explanation": "Liên từ 'denn' đứng ở vị trí 0 không làm thay đổi cấu trúc câu chính: 'am Freitag' đứng vị trí 1 nên động từ 'hat' phải ở vị trí 2 rồi mới đến 'er'."
+      },
+      {
+        "id": "gram-a1-13-ex4",
+        "question": "Chọn câu tuân thủ đúng cấu trúc khung câu (Satzklammer):",
+        "options": [
+          "Morgen muss Anna abholen ihre Mutter vom Bahnhof.",
+          "Morgen Anna muss abholen ihre Mutter vom Bahnhof.",
+          "Morgen muss abholen Anna ihre Mutter vom Bahnhof.",
+          "Morgen muss Anna ihre Mutter vom Bahnhof abholen."
+        ],
+        "correctIndex": 3,
+        "explanation": "'Morgen' (1) + 'muss' (2 - khung trái) + 'Anna ihre Mutter vom Bahnhof' (Mittelfeld) + 'abholen' (cuối câu - khung phải)."
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-01",
+    "level": "A2",
+    "order": 1,
+    "titleDe": "Dativ",
+    "titleVi": "Cách tặng cách",
+    "summary": "Hiểu vai trò người nhận/tân ngữ gián tiếp của cách Dativ, quy tắc biến đổi mạo từ (dem, der, dem, den + -n), đại từ Dativ và nhóm động từ đi riêng với Dativ.",
+    "explanation": [
+      "Nếu Akkusativ trả lời cho câu hỏi 'Wen/Was?' (tác động trực tiếp lên ai/cái gì), thì Dativ (tặng cách) trả lời cho câu hỏi 'Wem?' (cho ai / đối với ai). Dativ thường chỉ người nhận lợi ích, người tiếp nhận thông tin hoặc cảm nhận trạng thái. Khác với Akkusativ chỉ đổi giống đực, ở cách Dativ TẤT CẢ các giống và số nhiều đều biến đổi mạo từ!",
+      "Quy tắc biến đổi mạo từ ở Dativ có thể nhớ ngắn gọn qua bộ chữ cái cuối 'M – R – M – N': giống đực 'der/ein' → 'dem/einem'; giống cái 'die/eine' → 'der/einer'; giống trung 'das/ein' → 'dem/einem' (giống hệt giống đực!); và số nhiều 'die' → 'den + danh từ thêm đuôi -n' (trừ khi danh từ số nhiều đó đã có sẵn đuôi -n hoặc kết thúc bằng -s như die Autos, die Frauen).",
+      "Cùng với mạo từ, đại từ nhân xưng ở cách Dativ cũng là kiến thức bắt buộc phải thuộc lòng vì xuất hiện trong giao tiếp từng phút: ich → mir, du → dir, er → ihm, sie → ihr, es → ihm, wir → uns, ihr → euch, sie → ihnen, và Sie (lịch sự) → Ihnen. Chẳng hạn câu quen thuộc 'Wie geht es dir? – Es geht mir gut!' chính là ứng dụng trực tiếp của Dativ!",
+      "Người Việt rất dễ nhầm một nhóm động từ đặc biệt trong tiếng Đức CHỈ ĐI VỚI DATIV dù dịch sang tiếng Việt nghe giống tân ngữ trực tiếp: 'helfen' (giúp đỡ ai), 'danken' (cảm ơn ai), 'gratulieren' (chúc mừng ai), 'antworten' (trả lời ai), 'gehören' (thuộc về ai), 'gefallen' (làm ai thích / hợp mắt ai), 'schmecken' (hợp khẩu vị ai) và 'passen' (vừa vặn với ai)."
+    ],
+    "formulas": [
+      {
+        "label": "Bảng mạo từ ở cách Dativ (Mẹo nhớ đuôi: -m, -r, -m, -n + Nomen-n)",
+        "pattern": "Giống đực: dem / einem | Giống cái: der / einer | Giống trung: dem / einem | Số nhiều: den / keinen + [Nomen-n]",
+        "note": "Ở số nhiều Dativ, nhớ gắn thêm '-n' vào cuối danh từ: die Kinder → den Kindern, die Freunde → den Freunden (trừ đuôi -n và -s sẵn)."
+      },
+      {
+        "label": "Đại từ nhân xưng ở cách Dativ (Trả lời câu hỏi Wem?)",
+        "pattern": "ich → mir | du → dir | er → ihm | sie → ihr | es → ihm | wir → uns | ihr → euch | sie/Sie → ihnen/Ihnen",
+        "note": "Chú ý tránh nhầm 'ihr' (cho cô ấy - Dativ của sie) với chủ ngữ 'ihr' (các bạn - Nominativ)!"
+      },
+      {
+        "label": "Nhóm động từ đơn lẻ luôn đòi hỏi Dativ",
+        "pattern": "helfen, danken, gratulieren, antworten, zuhören, vertrauen + [Người ở Dativ]",
+        "note": "Ví dụ: Ich helfe dir / dem Mann (KHÔNG dùng 'dich' hay 'den Mann')."
+      },
+      {
+        "label": "Cấu trúc diễn tả sở thích, cảm giác với Dativ",
+        "pattern": "[Vật làm chủ ngữ] + gefällt / schmeckt / passt / gehört + [Người ở Dativ]",
+        "note": "Ví dụ: Die Jacke gefällt mir sehr (Chiếc áo khoác làm tôi rất thích = Tôi rất thích chiếc áo khoác này)."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich helfe meinem Vater im Garten und meiner Mutter in der Küche.",
+        "vi": "Tôi giúp bố tôi ở ngoài vườn và giúp mẹ tôi ở trong bếp.",
+        "note": "'helfen' + Dativ: der Vater → meinem Vater (-m); die Mutter → meiner Mutter (-r)."
+      },
+      {
+        "de": "Die Suppe schmeckt den Kindern sehr gut.",
+        "vi": "Món súp rất hợp khẩu vị bọn trẻ (Bọn trẻ ăn thấy rất ngon).",
+        "note": "Số nhiều 'die Kinder' sang Dativ đổi thành 'den Kindern' (thêm '-n' vào cuối Kinder)."
+      },
+      {
+        "de": "Wie gefällt Ihnen die neue Wohnung, Frau Becker? – Sie gefällt mir super!",
+        "vi": "Bà thấy căn hộ mới thế nào hả bà Becker? – Tôi thích nó lắm!",
+        "note": "'die Wohnung' là chủ ngữ (Nominativ), còn người cảm nhận dùng Dativ ('Ihnen' viết hoa và 'mir')."
+      },
+      {
+        "de": "Wem gehört das rote Fahrrad? – Es gehört meinem Bruder.",
+        "vi": "Chiếc xe đạp màu đỏ thuộc về ai? – Nó thuộc về anh trai tôi.",
+        "note": "Từ hỏi của Dativ là 'Wem?' (cho ai / của ai với gehören)."
+      },
+      {
+        "de": "Wir gratulieren dir herzlich zum Geburtstag!",
+        "vi": "Chúng mình chân thành chúc mừng sinh nhật bạn!",
+        "note": "gratulieren + Dativ ('dir')."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Ich helfe dich morgen.",
+        "right": "Ich helfe dir morgen.",
+        "reason": "Trong tiếng Việt nói 'giúp bạn' nghe như tác động trực tiếp nên người học hay dùng Akkusativ 'dich'; trong tiếng Đức 'helfen' bắt buộc đi với Dativ 'dir'."
+      },
+      {
+        "wrong": "Die Oma erzählt den Kinder eine Geschichte.",
+        "right": "Die Oma erzählt den Kindern eine Geschichte.",
+        "reason": "Đã đổi mạo từ sang 'den' ở Dativ số nhiều nhưng quên gắn thêm đuôi '-n' vào danh từ 'Kinder' → 'den Kindern'."
+      },
+      {
+        "wrong": "Ich gefalle Berlin sehr.",
+        "right": "Berlin gefällt mir sehr.",
+        "reason": "Dùng 'gefallen' giống động từ 'like' của tiếng Anh khiến câu mang nghĩa ngược thành 'Tôi làm cho Berlin thích tôi'! Vật được thích phải làm chủ ngữ, người thích ở Dativ."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-01-ex1",
+        "question": "Điền đại từ đúng vào chỗ trống: „Vielen Dank! Du hilfst ___ immer sehr.“",
+        "options": [
+          "mich",
+          "mir",
+          "ich",
+          "mein"
+        ],
+        "correctIndex": 1,
+        "explanation": "Động từ 'helfen' luôn đòi hỏi cách Dativ; đại từ nhân xưng 'ich' khi chuyển sang Dativ là 'mir'."
+      },
+      {
+        "id": "gram-a2-01-ex2",
+        "question": "Chọn mạo từ đúng ở cách Dativ: „Der Lehrer antwortet ___ Schülerin (die) und ___ Schüler (der).“",
+        "options": [
+          "die / den",
+          "dem / der",
+          "einer / einen",
+          "der / dem"
+        ],
+        "correctIndex": 3,
+        "explanation": "Động từ 'antworten' đi với Dativ: danh từ giống cái 'die Schülerin' đổi thành 'der Schülerin', danh từ giống đực 'der Schüler' đổi thành 'dem Schüler'."
+      },
+      {
+        "id": "gram-a2-01-ex3",
+        "question": "Điền cụm danh từ số nhiều ở Dativ đúng: „Das Spielzeug gehört ___.“ (die Kinder)",
+        "options": [
+          "den Kindern",
+          "den Kinder",
+          "der Kindern",
+          "die Kinder"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ở cách Dativ số nhiều, mạo từ 'die' đổi thành 'den' và danh từ 'Kinder' chưa có đuôi -n nên phải cộng thêm '-n' → 'den Kindern'."
+      },
+      {
+        "id": "gram-a2-01-ex4",
+        "question": "Câu nào diễn đạt ĐÚNG ý „Chiếc quần bò này rất vừa với anh ấy“?",
+        "options": [
+          "Die Jeans passt ihn sehr gut.",
+          "Er passt die Jeans sehr gut.",
+          "Die Jeans passt ihm sehr gut.",
+          "Die Jeans passen er sehr gut."
+        ],
+        "correctIndex": 2,
+        "explanation": "Động từ 'passen' (vừa vặn) có vật làm chủ ngữ ('Die Jeans' số ít) và người mặc ở cách Dativ ('er' → 'ihm')."
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-02",
+    "level": "A2",
+    "order": 2,
+    "titleDe": "Verben mit Dativ und Akkusativ",
+    "titleVi": "Động từ đi với cả Akkusativ và Dativ",
+    "summary": "Cách sắp xếp thứ tự hai tân ngữ (Người nhận ở Dativ – Vật trao đi ở Akkusativ) và quy tắc đảo vị trí khi tân ngữ biến thành đại từ.",
+    "explanation": [
+      "Trong giao tiếp thực tế, các động từ chỉ sự trao tặng, gửi gắm hoặc truyền đạt thông tin như 'geben' (đưa), 'schenken' (tặng), 'schicken/senden' (gửi), 'kaufen' (mua cho), 'zeigen' (chỉ/cho xem), 'erklären' (giải thích), 'erzählen' (kể), 'empfehlen' (gợi ý/giới thiệu), 'leihen' (cho mượn) thường đi kèm CÙNG LÚC HAI TÂN NGỮ: ai đó trao [một vật] cho [một người].",
+      "Nguyên tắc phân vai bất biến là: NGƯỜI NHẬN luôn ở cách Dativ (trả lời câu hỏi Wem? – cho ai), còn VẬT ĐƯỢC TRAO luôn ở cách Akkusativ (trả lời câu hỏi Was? – cái gì). Ví dụ trong câu 'Tôi tặng mẹ tôi một bó hoa', 'mẹ tôi' là Dativ ('meiner Mutter'), còn 'một bó hoa' là Akkusativ ('einen Blumenstrauß').",
+      "Thứ tự đứng của hai tân ngữ này trong câu tuân theo 3 quy tắc cực kỳ chặt chẽ: (1) Nếu CẢ HAI đều là danh từ, Dativ (người) đứng TRƯỚC Akkusativ (vật): 'Ich gebe dem Mann den Schlüssel.' (2) Nếu MỘT TRONG HAI được thay bằng đại từ nhân xưng, ĐẠI TỪ luôn được ưu tiên nhảy lên đứng TRƯỚC danh từ (bất kể đại từ đó là Dativ hay Akkusativ!): 'Ich gebe ihm den Schlüssel' hoặc 'Ich gebe ihn dem Mann.'",
+      "Quy tắc thứ (3): Nếu CẢ HAI tân ngữ đều là đại từ nhân xưng, đại từ AKKUSATIV phải đứng TRƯỚC đại từ DATIV! Ví dụ: 'Gibst du mir den Schlüssel? – Ja, ich gebe ihn (Akk.) dir (Dat.) sofort.' Ghi nhớ câu thần chú: 'Danh – Danh: Dativ trước; Đại – Danh: Đại từ trước; Đại – Đại: Akkusativ trước!'"
+    ],
+    "formulas": [
+      {
+        "label": "Phân vai chuẩn cho nhóm động từ trao tặng / truyền đạt",
+        "pattern": "Subjekt (Nom.) + Verb (geben, schenken, zeigen, schicken, leihen...) + [NGƯỜI NHẬN: Dativ] + [VẬT: Akkusativ]",
+        "note": "Người nhận trả lời 'Wem?', vật được trao trả lời 'Was?'."
+      },
+      {
+        "label": "Trường hợp 1: Cả hai tân ngữ đều là Danh từ → Dativ đứng trước Akkusativ",
+        "pattern": "Der Kellner bringt [dem Gast (Dat.)] [einen Kaffee (Akk.)].",
+        "note": "Người nhận (Dativ) đứng gần động từ hơn vật (Akkusativ)."
+      },
+      {
+        "label": "Trường hợp 2: Một Đại từ + Một Danh từ → Đại từ LUÔN đứng trước Danh từ",
+        "pattern": "Der Kellner bringt [ihm (Dat.)] [einen Kaffee] | Der Kellner bringt [ihn (Akk.)] [dem Gast (Dat.)].",
+        "note": "Đại từ ngắn gọn hơn danh từ nên tiếng Đức luôn kéo đại từ lên sát động từ chia."
+      },
+      {
+        "label": "Trường hợp 3: Cả hai đều là Đại từ → Akkusativ đứng trước Dativ!",
+        "pattern": "Subjekt + Verb + [Đại từ Akkusativ (ihn/sie/es)] + [Đại từ Dativ (mir/dir/ihm/ihr/uns...)]",
+        "note": "Ví dụ: Das Buch ist toll. Ich leihe [es] [dir] gern."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Zum Geburtstag schenkt Lukas seiner Freundin eine Kette.",
+        "vi": "Nhân dịp sinh nhật, Lukas tặng bạn gái của anh ấy một sợi dây chuyền.",
+        "note": "Hai danh từ: 'seiner Freundin' (Dativ - người nhận) đứng trước 'eine Kette' (Akkusativ - món quà)."
+      },
+      {
+        "de": "Kannst du mir bitte den Weg zum Bahnhof erklären?",
+        "vi": "Bạn có thể làm ơn giải thích cho mình đường ra nhà ga được không?",
+        "note": "Đại từ 'mir' (Dativ) đứng trước danh từ 'den Weg' (Akkusativ)."
+      },
+      {
+        "de": "Der Mantel ist sehr warm. Meine Mutter kauft ihn meinem kleinen Bruder.",
+        "vi": "Chiếc áo măng tô rất ấm. Mẹ tôi mua nó cho em trai tôi.",
+        "note": "'ihn' là đại từ Akkusativ (thay cho der Mantel) nên nhảy lên đứng trước danh từ Dativ 'meinem kleinen Bruder'."
+      },
+      {
+        "de": "Wo ist mein Wörterbuch? – Ich gebe es dir morgen zurück!",
+        "vi": "Cuốn từ điển của mình đâu rồi? – Ngày mai mình sẽ trả nó lại cho bạn!",
+        "note": "Hai đại từ đi cạnh nhau: Akkusativ 'es' (nó) đứng trước Dativ 'dir' (cho bạn)."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Ich schenke eine Uhr meiner Mutter.",
+        "right": "Ich schenke meiner Mutter eine Uhr.",
+        "reason": "Khi cả hai tân ngữ đều là danh từ, người học dịch xuôi từ tiếng Việt/Anh hay để vật trước; chuẩn tiếng Đức là Dativ ('meiner Mutter') đứng trước Akkusativ ('eine Uhr')."
+      },
+      {
+        "wrong": "Das Handy ist neu. Er zeigt mir es.",
+        "right": "Das Handy ist neu. Er zeigt es mir.",
+        "reason": "Khi cả hai tân ngữ đều biến thành đại từ nhân xưng ('es' và 'mir'), đại từ Akkusativ ('es') bắt buộc phải đứng trước đại từ Dativ ('mir')."
+      },
+      {
+        "wrong": "Ich schicke meinen Freund eine E-Mail.",
+        "right": "Ich schicke meinem Freund eine E-Mail.",
+        "reason": "Chia nhầm người nhận sang Akkusativ ('meinen Freund'); người nhận email phải ở cách Dativ ('meinem Freund'), còn 'eine E-Mail' là Akkusativ."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-02-ex1",
+        "question": "Chọn câu có cách chia mạo từ và trật tự từ ĐÚNG (der Chef, der Bericht):",
+        "options": [
+          "Die Sekretärin gibt den Chef dem Bericht.",
+          "Die Sekretärin gibt den Bericht dem Chef.",
+          "Die Sekretärin gibt dem Chef den Bericht.",
+          "Die Sekretärin gibt der Chef den Bericht."
+        ],
+        "correctIndex": 2,
+        "explanation": "Khi cả hai tân ngữ là danh từ, người nhận ở Dativ ('dem Chef') đứng trước vật được đưa ở Akkusativ ('den Bericht')."
+      },
+      {
+        "id": "gram-a2-02-ex2",
+        "question": "Thay thế cả hai danh từ trong câu „Ich leihe meinem Freund das Auto.“ bằng đại từ:",
+        "options": [
+          "Ich leihe es ihm.",
+          "Ich leihe ihn es.",
+          "Ich leihe ihm es.",
+          "Ich leihe es ihn."
+        ],
+        "correctIndex": 0,
+        "explanation": "'meinem Freund' → đại từ Dativ 'ihm'; 'das Auto' → đại từ Akkusativ 'es'. Khi cả hai là đại từ, Akkusativ đứng trước Dativ → 'Ich leihe es ihm.'"
+      },
+      {
+        "id": "gram-a2-02-ex3",
+        "question": "Điền vào chỗ trống: „Die Touristin kennt die Stadt nicht. Wir zeigen ___ ___ Rathaus.“ (sie, das Rathaus)",
+        "options": [
+          "sie / das",
+          "sie / dem",
+          "ihr / dem",
+          "ihr / das"
+        ],
+        "correctIndex": 3,
+        "explanation": "Người được chỉ dẫn (die Touristin) ở cách Dativ → đại từ 'ihr'; vật được chỉ (das Rathaus) ở cách Akkusativ → 'das Rathaus'."
+      },
+      {
+        "id": "gram-a2-02-ex4",
+        "question": "Chọn cách viết lại đúng khi thay „den Brief“ bằng đại từ „ihn“ trong câu „Anna schickt ihrer Oma den Brief.“:",
+        "options": [
+          "Anna schickt ihrer Oma ihn.",
+          "Anna schickt ihn ihrer Oma.",
+          "Anna schickt ihm ihrer Oma.",
+          "Anna schickt ihn ihre Oma."
+        ],
+        "correctIndex": 1,
+        "explanation": "Khi có 1 đại từ ('ihn') và 1 danh từ ('ihrer Oma'), đại từ luôn phải được đưa lên đứng trước danh từ: 'Anna schickt ihn ihrer Oma.'"
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-03",
+    "level": "A2",
+    "order": 3,
+    "titleDe": "Präpositionen mit Akkusativ, Dativ & Wechselpräpositionen",
+    "titleVi": "Giới từ trong tiếng Đức",
+    "summary": "Phân loại 3 nhóm giới từ cốt lõi: nhóm luôn đi với Akkusativ, nhóm luôn đi với Dativ và 9 giới từ hai chiều (Wechselpräpositionen: Wo? → Dativ, Wohin? → Akkusativ).",
+    "explanation": [
+      "Trong tiếng Đức, mỗi giới từ (Präposition) đều 'cai quản' một cách ngữ pháp nhất định cho danh từ hoặc đại từ đứng ngay sau nó. Ở trình độ A2, bạn cần làm chủ 3 nhóm giới từ lớn: nhóm cố định Akkusativ, nhóm cố định Dativ và nhóm giới từ hai chiều (Wechselpräpositionen).",
+      "Nhóm 1 – Giới từ LUÔN đi với Akkusativ (mẹo nhớ viết tắt 'DOGFU'): durch (xuyên qua), ohne (không có), gegen (chống lại / va vào / khoảng chừng giờ), für (dành cho), um (xung quanh / vào lúc mấy giờ), cùng với 'bis' và 'entlang'. Nhóm 2 – Giới từ LUÔN đi với Dativ: aus (từ trong ra / xuất xứ), bei (ở chỗ ai / tại công ty), mit (với / bằng phương tiện), nach (tới thành phố, quốc gia / sau khi), seit (kể từ khi), von (của / từ chỗ ai về), zu (tới địa điểm gần, gặp ai đó) và gegenüber (đối diện).",
+      "Nhóm 3 – 9 giới từ hai chiều (Wechselpräpositionen) chỉ không gian gồm: in (trong), an (sát cạnh mặt đứng/bờ nước), auf (trên mặt phẳng chạm nhau), über (phía trên lơ lửng), unter (dưới), vor (trước), hinter (sau), neben (bên cạnh), zwischen (ở giữa). Chúng có lúc đi với Dativ, có lúc đi với Akkusativ tùy thuộc vào ĐỘNG TỪ!",
+      "Quy tắc phân biệt cho 9 giới từ hai chiều cực kỳ logic: Nếu câu diễn tả VỊ TRÍ TĨNH (trả lời câu hỏi 'Wo?' – đang ở đâu, thường đi với sein, stehen, liegen, sitzen, hängen, bleiben, arbeiten), giới từ đi với DATIV. Ngược lại, nếu câu diễn tả SỰ CHUYỂN ĐỘNG ĐỔI VỊ TRÍ TỚI ĐÍCH (trả lời câu hỏi 'Wohin?' – đi đâu / đặt vào đâu, đi với gehen, fahren, stellen, legen, setzen), giới từ đi với AKKUSATIV! Ngoài ra, hãy nhớ các dạng viết gộp bắt buộc như: in + dem = im, in + das = ins, an + dem = am, an + das = ans, zu + dem = zum, zu + der = zur, bei + dem = beim, von + dem = vom."
+    ],
+    "formulas": [
+      {
+        "label": "Nhóm cố định Akkusativ (DOGFU)",
+        "pattern": "durch, ohne, gegen, für, um + AKKUSATIV",
+        "note": "Ví dụ: für meinen Bruder, ohne dich, durch den Park, um den Tisch."
+      },
+      {
+        "label": "Nhóm cố định Dativ",
+        "pattern": "aus, bei, mit, nach, seit, von, zu, gegenüber + DATIV",
+        "note": "Dạng gộp thông dụng: bei + dem = beim | von + dem = vom | zu + dem = zum | zu + der = zur."
+      },
+      {
+        "label": "9 Giới từ hai chiều (in, an, auf, über, unter, vor, hinter, neben, zwischen)",
+        "pattern": "Hỏi WO? (Vị trí tĩnh: sein, liegen, stehen, sitzen) → DATIV | Hỏi WOHIN? (Di chuyển tới đích: gehen, legen, stellen) → AKKUSATIV",
+        "note": "Dạng gộp: in + dem = im (Wo?) vs. in + das = ins (Wohin?) | an + dem = am vs. an + das = ans."
+      },
+      {
+        "label": "Cặp động từ Đặt để (Wohin + Akk.) vs. Nằm đứng (Wo + Dat.)",
+        "pattern": "stellen (đặt đứng) ↔ stehen | legen (đặt nằm) ↔ liegen | setzen (đặt ngồi) ↔ sitzen",
+        "note": "Ví dụ: Ich lege das Buch auf den Tisch (Akk.) → Das Buch liegt auf dem Tisch (Dat.)."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Das Geschenk ist für meinen Vater. Ich fahre mit dem Bus zu ihm.",
+        "vi": "Món quà này dành cho bố tôi. Tôi đi bằng xe buýt tới chỗ ông ấy.",
+        "note": "'für' + Akkusativ ('meinen Vater'); 'mit' và 'zu' luôn + Dativ ('dem Bus', 'ihm')."
+      },
+      {
+        "de": "Heute Abend gehen wir ins Kino. Jetzt sind wir schon im Kino.",
+        "vi": "Tối nay chúng tôi đi tới rạp chiếu phim. Bây giờ chúng tôi đang ở trong rạp rồi.",
+        "note": "'gehen' (Wohin?) → in + das = 'ins Kino' (Akk.); 'sind' (Wo?) → in + dem = 'im Kino' (Dat.)."
+      },
+      {
+        "de": "Anna stellt die Vase auf den Tisch. Jetzt steht die Vase auf dem Tisch.",
+        "vi": "Anna đặt chiếc bình hoa lên bàn. Bây giờ chiếc bình đang đứng ở trên bàn.",
+        "note": "Đối chiếu rõ sự chuyển đổi từ hành động đặt tới đích ('auf den Tisch') sang trạng thái tĩnh ('auf dem Tisch')."
+      },
+      {
+        "de": "Seit einem Jahr wohnt Minh bei seinen Eltern in München.",
+        "vi": "Từ một năm nay Minh sống ở chỗ bố mẹ mình tại München.",
+        "note": "'seit' (về thời gian kéo dài) và 'bei' luôn đi với cách Dativ ('einem Jahr', 'seinen Eltern')."
+      },
+      {
+        "de": "Ohne meinen Regenschirm gehe ich heute nicht durch den Regen.",
+        "vi": "Không có chiếc ô của mình, hôm nay tôi sẽ không đi xuyên qua cơn mưa.",
+        "note": "'ohne' và 'durch' luôn đòi hỏi Akkusativ ('meinen Regenschirm', 'den Regen')."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Ich fahre jeden Tag mit den Zug.",
+        "right": "Ich fahre jeden Tag mit dem Zug.",
+        "reason": "Thấy động từ 'fahren' chỉ chuyển động nên chia nhầm sang Akkusativ; giới từ 'mit' thuộc nhóm CỐ ĐỊNH Dativ (không phải giới từ 2 chiều), nên luôn là 'mit dem Zug'!"
+      },
+      {
+        "wrong": "Meine Kinder gehen im Park.",
+        "right": "Meine Kinder gehen in den Park.",
+        "reason": "Động từ 'gehen' chỉ hướng di chuyển tới đích (Wohin?) nên với giới từ 2 chiều 'in' phải chia Akkusativ ('in den Park'); 'im Park' chỉ dùng khi đang ở sẵn trong công viên."
+      },
+      {
+        "wrong": "Ich kaufe Blumen für meiner Mutter.",
+        "right": "Ich kaufe Blumen für meine Mutter.",
+        "reason": "Nghĩ 'cho mẹ' là người nhận nên chia Dativ; nhưng khi đã dùng giới từ 'für' (thuộc nhóm DOGFU), danh từ theo sau bắt buộc chia theo giới từ đó ở Akkusativ ('für meine Mutter')."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-03-ex1",
+        "question": "Điền giới từ kèm mạo từ đúng: „Am Sonntag gehen wir ___ Restaurant, und danach sitzen wir ___ Café.“ (das Restaurant, das Café)",
+        "options": [
+          "ins / im",
+          "im / ins",
+          "in dem / in das",
+          "zum / in das"
+        ],
+        "correctIndex": 0,
+        "explanation": "'gehen' chỉ hướng đi tới (Wohin? + Akkusativ: in + das = 'ins Restaurant'); 'sitzen' chỉ vị trí tĩnh (Wo? + Dativ: in + dem = 'im Café')."
+      },
+      {
+        "id": "gram-a2-03-ex2",
+        "question": "Chọn mạo từ đúng sau hai giới từ cố định: „Kommst du ___ (ohne) ___ Bruder oder ___ (mit) ___ Bruder?“ (dein Bruder)",
+        "options": [
+          "deinen / deinen",
+          "deinem / deinen",
+          "deinen / deinem",
+          "dein / deinem"
+        ],
+        "correctIndex": 2,
+        "explanation": "Giới từ 'ohne' luôn đi với Akkusativ ('ohne deinen Bruder'), còn giới từ 'mit' luôn đi với Dativ ('mit deinem Bruder')."
+      },
+      {
+        "id": "gram-a2-03-ex3",
+        "question": "Điền vào chỗ trống: „Lukas legt sein Handy auf ___ Schreibtisch. Später liegt es immer noch auf ___ Schreibtisch.“ (der Schreibtisch)",
+        "options": [
+          "dem / den",
+          "den / dem",
+          "den / den",
+          "der / dem"
+        ],
+        "correctIndex": 1,
+        "explanation": "Động từ 'legen' (đặt nằm xuống - Wohin?) đi với Akkusativ ('auf den Schreibtisch'); động từ 'liegen' (đang nằm - Wo?) đi với Dativ ('auf dem Schreibtisch')."
+      },
+      {
+        "id": "gram-a2-03-ex4",
+        "question": "Chọn câu sử dụng ĐÚNG giới từ chỉ nơi đến trong tiếng Đức:",
+        "options": [
+          "Ich muss heute Nachmittag nach dem Arzt gehen.",
+          "Ich muss heute Nachmittag zu den Arzt gehen.",
+          "Ich muss heute Nachmittag beim Arzt gehen.",
+          "Ich muss heute Nachmittag zum Arzt gehen."
+        ],
+        "correctIndex": 3,
+        "explanation": "Khi đi tới chỗ một người/bác sĩ/cửa hàng, tiếng Đức dùng 'zu + Dativ' (zu + dem = 'zum Arzt'). 'nach' chỉ dùng cho thành phố/quốc gia và 'zu Hause → nach Hause'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-04",
+    "level": "A2",
+    "order": 4,
+    "titleDe": "Reflexive Verben",
+    "titleVi": "Động từ phản thân",
+    "summary": "Cách dùng các đại từ phản thân (mich, dich, sich, uns, euch, sich) và các động từ phản thân gắn liền với sinh hoạt hằng ngày & cảm xúc.",
+    "explanation": [
+      "Động từ phản thân (Reflexive Verben) là những động từ có hành động quay ngược trở lại tác động lên chính chủ ngữ thực hiện hành động đó, luôn đi kèm với một đại từ phản thân (Reflexivpronomen). Trong từ điển, chúng được ghi ở dạng có chữ 'sich' đằng trước, ví dụ: 'sich waschen' (tự rửa mặt/tắm rửa), 'sich anziehen' (mặc quần áo), 'sich duschen' (tắm vòi sen).",
+      "Điều quan trọng mà người học Việt Nam cần biết là tiếng Đức có hai loại động từ phản thân: Loại thực sự phản thân (mình tự làm cho mình như 'sich kämmen' – tự chải tóc, 'sich rasieren' – tự cạo râu) và một nhóm rất lớn các động từ BẮT BUỘC có đại từ phản thân về mặt ngữ pháp dù dịch sang tiếng Việt không hề có chữ 'tự mình'! Chẳng hạn: 'sich freuen' (vui mừng), 'sich interessieren für' (quan tâm tới), 'sich beeilen' (khẩn trương/vội lên), 'sich ausruhen' (nghỉ ngơi), 'sich treffen' (gặp gỡ), 'sich erinnern an' (nhớ về).",
+      "Bảng đại từ phản thân ở cách Akkusativ cực kỳ dễ học vì gần như trùng khớp với đại từ nhân xưng Akkusativ, chỉ khác duy nhất ở ngôi thứ 3 (er/sie/es và sie/Sie) đều dùng chung một từ là 'sich' (luôn viết thường, kể cả khi đi với đại từ lịch sự 'Sie'!): ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich.",
+      "Nâng cao một chút ở A2: Khi bạn thực hiện hành động lên một BỘ PHẬN CƠ THỂ cụ thể làm tân ngữ trực tiếp Akkusativ (ví dụ: rửa tay, đánh răng, mặc áo khoác), thì đại từ phản thân ở ngôi 'ich' và 'du' chuyển sang cách Dativ là 'mir' và 'dir' (còn các ngôi khác giữ nguyên không đổi!): 'Ich wasche mich' (Tôi tắm rửa) nhưng 'Ich wasche mir die Hände' (Tôi rửa đôi tay cho mình); 'Du putzt dir die Zähne' (Bạn đánh răng)."
+    ],
+    "formulas": [
+      {
+        "label": "Bảng đại từ phản thân chuẩn (Akkusativ)",
+        "pattern": "ich → mich | du → dich | er/sie/es → sich | wir → uns | ihr → euch | sie/Sie → sich",
+        "note": "Lưu ý cực quan trọng: Đại từ phản thân 'sich' đi với 'Sie' lịch sự vẫn luôn VIẾT THƯỜNG (Bitte setzen Sie sich!)."
+      },
+      {
+        "label": "Đại từ phản thân ở Dativ (Khi đã có thêm một tân ngữ vật/bộ phận cơ thể Akkusativ)",
+        "pattern": "ich → mir | du → dir | er/sie/es → sich | wir → uns | ihr → euch | sie/Sie → sich",
+        "note": "Chỉ khác biệt ở ngôi 'ich' (mich → mir) và 'du' (dich → dir). Ví dụ: Ich ziehe mir eine Jacke an."
+      },
+      {
+        "label": "Vị trí của đại từ phản thân trong câu chính & câu hỏi",
+        "pattern": "Câu kể: Subjekt + Verb + [Reflexivpronomen] + ... | Đảo ngữ/Câu hỏi: Verb + Subjekt (đại từ) + [Reflexivpronomen] ...",
+        "note": "Nếu chủ ngữ khi đảo ngữ là một danh từ dài, 'sich' thường đứng ngay sau động từ chia: Heute freut sich mein Bruder sehr."
+      },
+      {
+        "label": "Các cụm động từ phản thân + Giới từ thông dụng nhất ở A2",
+        "pattern": "sich freuen auf (+ Akk: háo hức chờ đợi tương lai) vs. sich freuen über (+ Akk: vui vì việc đã xảy ra) | sich interessieren für (+ Akk)",
+        "note": "Học thuộc cả cụm động từ + phản thân + giới từ + cách!"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Jeden Morgen dusche ich mich und ziehe mich schnell an.",
+        "vi": "Mỗi buổi sáng tôi tắm vòi sen và mặc quần áo thật nhanh.",
+        "note": "sich duschen và động từ tách phản thân 'sich anziehen' với ngôi 'ich' → 'mich'."
+      },
+      {
+        "de": "Ich putze mir dreimal täglich die Zähne und wasche mir die Hände.",
+        "vi": "Tôi đánh răng ba lần mỗi ngày và rửa tay.",
+        "note": "Vì đã có tân ngữ trực tiếp 'die Zähne' và 'die Hände' (Akkusativ), đại từ phản thân của 'ich' chuyển sang Dativ 'mir'."
+      },
+      {
+        "de": "Guten Tag, Herr König! Bitte setzen Sie sich doch!",
+        "vi": "Xin chào ông König! Xin mời ông ngồi ạ!",
+        "note": "'Sie' viết hoa nhưng đại từ phản thân 'sich' luôn luôn viết thường."
+      },
+      {
+        "de": "Wir freuen uns schon sehr auf den Sommerurlaub!",
+        "vi": "Chúng tôi đã rất háo hức mong chờ kỳ nghỉ hè rồi!",
+        "note": "'sich freuen auf + Akkusativ' diễn tả niềm vui hướng về sự kiện sắp tới."
+      },
+      {
+        "de": "Wofür interessierst du dich? – Ich interessiere mich für Fotografie.",
+        "vi": "Bạn quan tâm đến lĩnh vực gì? – Mình quan tâm đến nhiếp ảnh.",
+        "note": "sich interessieren für + Akkusativ; ngôi 'du' dùng 'dich', ngôi 'ich' dùng 'mich'."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Wir treffen morgen um 19 Uhr vor dem Kino.",
+        "right": "Wir treffen uns morgen um 19 Uhr vor dem Kino.",
+        "reason": "Bỏ quên đại từ phản thân/tương hỗ 'uns' theo thói quen tiếng Việt ('Chúng ta gặp nhau lúc 19h'); không có 'uns', động từ 'treffen' bị thiếu tân ngữ."
+      },
+      {
+        "wrong": "Frau Meier, fühlen Sich heute besser?",
+        "right": "Frau Meier, fühlen Sie sich heute besser?",
+        "reason": "Bỏ sót chủ ngữ 'Sie' hoặc viết hoa nhầm đại từ phản thân 'sich'; chữ 'sich' không bao giờ viết hoa ở giữa câu."
+      },
+      {
+        "wrong": "Du musst dich vor dem Essen die Hände waschen.",
+        "right": "Du musst dir vor dem Essen die Hände waschen.",
+        "reason": "Khi đã có bộ phận cơ thể 'die Hände' làm tân ngữ trực tiếp (Akkusativ), đại từ phản thân của ngôi 'du' phải ở cách Dativ là 'dir' chứ không phải 'dich'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-04-ex1",
+        "question": "Điền đại từ phản thân thích hợp: „Beeilt ___ bitte, Kinder! Der Bus kommt gleich!“",
+        "options": [
+          "sich",
+          "uns",
+          "dich",
+          "euch"
+        ],
+        "correctIndex": 3,
+        "explanation": "Gọi 'Kinder!' (các con/các em) tương ứng với ngôi 'ihr' (câu mệnh lệnh ngôi ihr), nên đại từ phản thân đi kèm 'sich beeilen' là 'euch'."
+      },
+      {
+        "id": "gram-a2-04-ex2",
+        "question": "Chọn cặp đại từ phản thân đúng: „Ich wasche ___ schnell, und danach putze ich ___ die Zähne.“",
+        "options": [
+          "mich / mich",
+          "mich / mir",
+          "mir / mir",
+          "mir / mich"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vế 1 không có tân ngữ bộ phận cơ thể riêng nên dùng Akkusativ 'mich'; vế 2 có tân ngữ 'die Zähne' (Akkusativ) nên đại từ phản thân chuyển sang Dativ 'mir'."
+      },
+      {
+        "id": "gram-a2-04-ex3",
+        "question": "Chọn giới từ đúng đi kèm „sich freuen“: „Vielen Dank für dein Geschenk! Ich freue mich sehr ___ die Blumen!“ (đã nhận được hoa)",
+        "options": [
+          "auf",
+          "für",
+          "über",
+          "mit"
+        ],
+        "correctIndex": 2,
+        "explanation": "'sich freuen über + Akkusativ' dùng khi vui mừng về điều ĐÃ xảy ra / món quà đang cầm trên tay; còn 'sich freuen auf' dùng cho việc ở tương lai."
+      },
+      {
+        "id": "gram-a2-04-ex4",
+        "question": "Câu nào dưới đây viết ĐÚNG ngữ pháp?",
+        "options": [
+          "Mein Bruder interessiert sich für Geschichte.",
+          "Mein Bruder interessiert ihn für Geschichte.",
+          "Mein Bruder interessiert er für Geschichte.",
+          "Mein Bruder interessiert für Geschichte."
+        ],
+        "correctIndex": 0,
+        "explanation": "Với chủ ngữ ngôi thứ ba số ít ('Mein Bruder' = er), mọi động từ phản thân đều dùng đại từ phản thân là 'sich': 'interessiert sich für...'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-05",
+    "level": "A2",
+    "order": 5,
+    "titleDe": "Perfekt mit haben und sein",
+    "titleVi": "Thì quá khứ hoàn thành",
+    "summary": "Cách dùng thì quá khứ phổ biến nhất trong giao tiếp hằng ngày (Perfekt), quy tắc tạo phân từ hai (Partizip II) và phân biệt trợ động từ haben / sein.",
+    "explanation": [
+      "Mặc dù có tên gọi tương tự 'hiện tại hoàn thành', trong tiếng Đức thì Perfekt chính là THÌ QUÁ KHỨ CHÍNH dùng trong giao tiếp nói hằng ngày, tin nhắn, email thân mật để kể lại mọi sự việc đã xảy ra và kết thúc trong quá khứ (hôm qua, tuần trước, sáng nay...). Cấu trúc của Perfekt luôn tạo thành một khung câu (Satzklammer): Trợ động từ 'haben' hoặc 'sein' chia ở vị trí số 2 + Phân từ hai (Partizip II) nằm cố định ở CUỐI CÂU!",
+      "Cách cấu tạo Partizip II chia làm 4 nhóm rõ rệt: (1) Động từ có quy tắc (yếu): gắn tiền tố 'ge-' vào đầu và đuôi '-t' (hoặc '-et') vào cuối gốc từ: machen → gemacht, kaufen → gekauft, arbeiten → gearbeitet. (2) Động từ bất quy tắc (mạnh): gắn 'ge-' vào đầu, đuôi giữ là '-en' và thường đổi nguyên âm gốc: trinken → getrunken, schreiben → geschrieben, fahren → gefahren, essen → gegessen.",
+      "Hai nhóm Partizip II đặc biệt tiếp theo rất dễ nhận diện: (3) Động từ tách được: chèn chữ '-ge-' vào GIỮA tiền tố tách và gốc động từ: einkaufen → eingekauft, aufstehen → aufgestanden, fernsehen → ferngesehen. (4) Động từ có tiền tố KHÔNG tách (be-, emp-, ent-, er-, ver-, zer-) và mọi động từ kết thúc bằng đuôi '-ieren' (studieren, telefonieren, reparieren): KHÔNG THÊM 'ge-'! Ví dụ: besuchen → besucht, verstehen → verstanden, studieren → studiert.",
+      "Khi nào dùng trợ động từ 'sein' thay vì 'haben'? Đa số động từ (đặc biệt mọi động từ có tân ngữ trực tiếp Akkusativ và mọi động từ phản thân) đều đi với 'haben'. Bạn CHỈ dùng 'sein' cho 3 trường hợp: (a) Động từ chỉ sự DI CHUYỂN từ nơi A sang nơi B (gehen, fahren, fliegen, laufen, kommen, reisen, schwimmen...); (b) Động từ chỉ sự THAY ĐỔI TRẠNG THÁI (aufstehen – thức dậy, einschlafen – ngủ thiếp đi, wachsen – lớn lên, sterben – mất); và (c) Ba động từ đặc biệt: sein (ist gewesen), bleiben (ist geblieben), passieren/geschehen (ist passiert – xảy ra)."
+    ],
+    "formulas": [
+      {
+        "label": "Khung câu thì quá khứ Perfekt",
+        "pattern": "Subjekt + [haben / sein chia theo chủ ngữ (Pos. 2)] + Mittelfeld + [Partizip II (Cuối câu)].",
+        "note": "Partizip II ở cuối câu luôn cố định một hình thức duy nhất, không bao giờ chia theo chủ ngữ."
+      },
+      {
+        "label": "Quy tắc tạo Partizip II cho động từ thường & bất quy tắc",
+        "pattern": "Có quy tắc: ge + Stamm + (e)t (gelernt, gearbeitet) | Bất quy tắc: ge + [Stamm biến đổi] + en (getrunken, gesehen, geholfen)",
+        "note": "Động từ hỗn hợp (Mischverben) vừa đổi gốc vừa đuôi -t: bringen → gebracht, denken → gedacht, kennen → gekannt, wissen → gewusst."
+      },
+      {
+        "label": "Partizip II của Động từ tách vs. Không tách & Đuôi -ieren",
+        "pattern": "Tách được: Präfix + ge + Stamm + t/en (eingekauft, angerufen) | Không tách & -ieren: KHÔNG có ge- (bezahlt, verloren, fotografiert)",
+        "note": "Nhớ kỹ: telefonieren → telefoniert (TUYỆT ĐỐI không viết 'getelefoniert')."
+      },
+      {
+        "label": "Quy tắc chọn trợ động từ: haben vs. sein",
+        "pattern": "sein: Di chuyển A→B (gegangen, gefahren, geflogen) + Đổi trạng thái (aufgestanden, eingeschlafen) + gewesen/geblieben/passiert | haben: Còn lại!",
+        "note": "'schlafen' (ngủ - trạng thái tĩnh) đi với 'haben' (hat geschlafen), nhưng 'einschlafen' (chìm vào giấc ngủ - đổi trạng thái) đi với 'sein' (ist eingeschlafen)!"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Gestern habe ich den ganzen Abend Deutsch gelernt und Musik gehört.",
+        "vi": "Hôm qua tôi đã học tiếng Đức và nghe nhạc suốt cả buổi tối.",
+        "note": "Trợ động từ 'habe' ở vị trí 2, hai Partizip II có quy tắc 'gelernt' và 'gehört' đứng cuối câu."
+      },
+      {
+        "de": "Letzten Sommer sind wir mit dem Flugzeug nach Spanien geflogen.",
+        "vi": "Mùa hè năm ngoái chúng tôi đã đi máy bay tới Tây Ban Nha.",
+        "note": "'fliegen' chỉ sự di chuyển A→B nên dùng trợ động từ 'sein' ('sind ... geflogen')."
+      },
+      {
+        "de": "Um wie viel Uhr bist du heute Morgen aufgestanden?",
+        "vi": "Sáng nay bạn đã thức dậy vào lúc mấy giờ?",
+        "note": "'aufstehen' vừa là động từ tách ('auf-ge-standen'), vừa chỉ sự thay đổi trạng thái (từ ngủ sang thức) nên đi với 'bist'."
+      },
+      {
+        "de": "Hast du die Rechnung schon bezahlt? – Ja, und ich habe auch mit dem Chef telefoniert.",
+        "vi": "Bạn đã thanh toán hóa đơn chưa? – Rồi, và mình cũng đã gọi điện trao đổi với sếp rồi.",
+        "note": "'bezahlt' (tiền tố không tách be-) và 'telefoniert' (đuôi -ieren) đều KHÔNG thêm 'ge-'."
+      },
+      {
+        "de": "Was ist passiert? Warum seid ihr zu Hause geblieben?",
+        "vi": "Chuyện gì đã xảy ra vậy? Tại sao các bạn lại ở lại nhà?",
+        "note": "Hai động từ đặc biệt 'passieren' và 'bleiben' luôn đi với trợ động từ 'sein' dù không có sự di chuyển!"
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Am Wochenende habe ich nach München gefahren.",
+        "right": "Am Wochenende bin ich nach München gefahren.",
+        "reason": "Quên rằng các động từ di chuyển như 'fahren, gehen, fliegen, kommen' bắt buộc phải đi với trợ động từ 'sein' chứ không phải 'haben'."
+      },
+      {
+        "wrong": "Ich habe in Hanoi vier Jahre gestudiert.",
+        "right": "Ich habe in Hanoi vier Jahre studiert.",
+        "reason": "Gắn thừa tiền tố 'ge-' vào động từ đuôi '-ieren'; mọi động từ tận cùng bằng '-ieren' (studieren, probieren, reparieren) đều không có 'ge-' ở Partizip II."
+      },
+      {
+        "wrong": "Wir haben gestern zu Hause geblieben.",
+        "right": "Wir sind gestern zu Hause geblieben.",
+        "reason": "Nghĩ 'bleiben' (ở lại) không di chuyển nên dùng 'haben'; nhưng 'sein' và 'bleiben' là ngoại lệ kinh điển luôn đi với trợ động từ 'sein'!"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-05-ex1",
+        "question": "Chọn trợ động từ và Partizip II đúng: „Wohin ___ ihr gestern Abend ___?“ (gehen)",
+        "options": [
+          "habt / gegangen",
+          "seid / gegangen",
+          "seid / gegeht",
+          "habt / gegeht"
+        ],
+        "correctIndex": 1,
+        "explanation": "'gehen' là động từ bất quy tắc chỉ sự di chuyển từ nơi này sang nơi khác nên đi với trợ động từ 'sein' (ihr → seid) và Partizip II là 'gegangen'."
+      },
+      {
+        "id": "gram-a2-05-ex2",
+        "question": "Dạng Partizip II đúng của ba động từ „einkaufen“, „besuchen“, „reparieren“ lần lượt là:",
+        "options": [
+          "eingekauft / besucht / repariert",
+          "geeinkauft / gebesucht / gerepariert",
+          "eingekauft / gebesucht / repariert",
+          "einkaufen / besuchen / repariert"
+        ],
+        "correctIndex": 0,
+        "explanation": "'einkaufen' (tách được) chèn -ge- vào giữa → 'eingekauft'; 'besuchen' (tiền tố không tách be-) → 'besucht'; 'reparieren' (đuôi -ieren) → 'repariert'."
+      },
+      {
+        "id": "gram-a2-05-ex3",
+        "question": "Điền vào chỗ trống: „Warum ___ du gestern den ganzen Tag zu Hause ___?“ (bleiben)",
+        "options": [
+          "hast / geblieben",
+          "bist / gebleibt",
+          "hast / gebleibt",
+          "bist / geblieben"
+        ],
+        "correctIndex": 3,
+        "explanation": "Động từ bất quy tắc 'bleiben' thuộc nhóm đặc biệt luôn đi với trợ động từ 'sein' (du → bist) và có Partizip II là 'geblieben'."
+      },
+      {
+        "id": "gram-a2-05-ex4",
+        "question": "Chọn câu ở thì Perfekt có trật tự từ ĐÚNG:",
+        "options": [
+          "Anna hat angerufen gestern Abend ihre Freundin.",
+          "Anna ist gestern Abend ihre Freundin angerufen.",
+          "Anna hat gestern Abend ihre Freundin angerufen.",
+          "Anna hat gestern Abend ihre Freundin geanrufen."
+        ],
+        "correctIndex": 2,
+        "explanation": "'anrufen' có tân ngữ trực tiếp nên đi với 'hat' (vị trí 2), và Partizip II tách được 'angerufen' nằm ở cuối câu tạo thành khung câu chuẩn."
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-06",
+    "level": "A2",
+    "order": 6,
+    "titleDe": "Präteritum von sein, haben und Modalverben",
+    "titleVi": "Thì quá khứ đơn của sein, haben và Modalverben",
+    "summary": "Cách chia và thói quen ưu tiên dùng thì quá khứ đơn (Präteritum: war, hatte, konnte, musste, wollte, durfte, sollte) thay vì Perfekt trong cả văn nói lẫn văn viết.",
+    "explanation": [
+      "Ở bài trước, bạn đã biết người Đức dùng thì Perfekt cho hầu hết các động từ thường khi nói chuyện về quá khứ. TUY NHIÊN, đối với động từ 'sein', 'haben' và các động từ khuyết thiếu (Modalverben: können, müssen, wollen, dürfen, sollen), người bản xứ gần như LUÔN LUÔN ưu tiên dùng thì quá khứ đơn (Präteritum) vì nó ngắn gọn, tự nhiên hơn rất nhiều!",
+      "Ví dụ, thay vì nói câu dài dòng 'Ich bin gestern krank gewesen' hay 'Ich habe viel Arbeit gehabt', người Đức nói cực gọn bằng Präteritum: 'Ich war gestern krank' (Hôm qua tôi bị ốm) và 'Ich hatte viel Arbeit' (Tôi đã có nhiều việc). Với Modalverben, dùng Perfekt lại càng phức tạp nên ở trình độ A2 bạn luôn dùng Präteritum: 'Ich musste gestern lange arbeiten' (Hôm qua tôi đã phải làm việc muộn).",
+      "Quy tắc chia Präteritum của nhóm này có một đặc điểm vàng giống hệt Modalverben ở hiện tại: NGÔI 'ich' VÀ NGÔI 'er/sie/es' LUÔN VIẾT GIỐNG HỆT NHAU! Cụ thể: 'sein' đổi gốc thành 'war-' (ich war = er war, du warst, wir waren, ihr wart, sie waren); 'haben' đổi thành 'hatte-' (ich hatte = er hatte, du hattest, wir hatten, ihr hattet, sie hatten).",
+      "Với các động từ khuyết thiếu ở Präteritum, tất cả dấu Umlaut (ä, ö, ü) đều BIẾN MẤT hoàn toàn và gắn thêm hậu tố '-te-' vào sau gốc từ: können → konnte, müssen → musste, dürfen → durfte, wollen → wollte, sollen → sollte. Lưu ý cực kỳ thực tế: Động từ lịch sự 'möchten' KHÔNG có dạng quá khứ riêng! Khi muốn nói 'Hôm qua tôi đã muốn...' ở quá khứ, bạn bắt buộc phải mượn quá khứ của 'wollen' là 'wollte' ('Ich wollte gestern ins Kino gehen')."
+    ],
+    "formulas": [
+      {
+        "label": "Bảng chia Präteritum của sein (war) và haben (hatte)",
+        "pattern": "sein: ich/er war, du warst, wir/sie waren, ihr wart | haben: ich/er hatte, du hattest, wir/sie hatten, ihr hattet",
+        "note": "Chú ý ngôi 'er/sie/es' của 'sein' là 'war' (KHÔNG có -t) và của 'haben' là 'hatte' (KHÔNG phải 'hattet')."
+      },
+      {
+        "label": "Bảng chia Präteritum của Modalverben (Mất hết dấu Umlaut + đuôi -te)",
+        "pattern": "können → ich/er konnte | müssen → ich/er musste | dürfen → ich/er durfte | wollen → ich/er wollte | sollen → ich/er sollte",
+        "note": "Các ngôi còn lại thêm đuôi trên nền '-te': du konntest, wir/sie konnten, ihr konntet."
+      },
+      {
+        "label": "Quá khứ của ý muốn lịch sự (möchten → wollte)",
+        "pattern": "Hiện tại: Ich möchte einen Kaffee trinken. → Quá khứ: Ich wollte einen Kaffee trinken.",
+        "note": "Tuyệt đối không tự chế từ 'möchtete'; trong quá khứ luôn dùng 'wollte'!"
+      },
+      {
+        "label": "Khung câu với Modalverb ở Präteritum",
+        "pattern": "Subjekt + [Modalverb ở Präteritum (Pos. 2)] + Mittelfeld + [Động từ chính nguyên mẫu -en (Cuối câu)].",
+        "note": "Cấu trúc khung câu giữ nguyên y hệt thì hiện tại, chỉ đổi mỗi Modalverb ở vị trí số 2 sang quá khứ."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Wo warst du gestern Abend? – Ich war im Theater, es war fantastisch!",
+        "vi": "Tối qua bạn đã ở đâu? – Mình đã ở nhà hát, buổi diễn tuyệt vời lắm!",
+        "note": "Dùng 'warst' (du) và 'war' (ich / es) để kể chuyện quá khứ tự nhiên."
+      },
+      {
+        "de": "Als Kind hatte mein Vater einen großen Hund.",
+        "vi": "Hồi còn nhỏ bố tôi đã có một chú chó lớn.",
+        "note": "'mein Vater' (ngôi er) chia với 'haben' ở Präteritum là 'hatte'."
+      },
+      {
+        "de": "Tut mir leid, ich konnte gestern nicht kommen, denn ich musste Überstunden machen.",
+        "vi": "Xin lỗi nhé, hôm qua mình đã không thể đến được vì mình đã phải làm thêm giờ.",
+        "note": "Kết hợp 'konnte ... kommen' và 'musste ... machen' (mất dấu Umlaut ö, ü)."
+      },
+      {
+        "de": "Früher durften wir unter der Woche nicht lange fernsehen.",
+        "vi": "Trước đây vào ngày thường chúng tôi không được phép xem tivi khuya.",
+        "note": "dürfen (wir) ở Präteritum bỏ Umlaut ü + -ten → 'durften', động từ tách 'fernsehen' để nguyên mẫu cuối câu."
+      },
+      {
+        "de": "Eigentlich wollte Anna Ärztin werden, aber jetzt arbeitet sie als Ingenieurin.",
+        "vi": "Thực ra trước đây Anna từng muốn trở thành bác sĩ, nhưng giờ cô ấy làm kỹ sư.",
+        "note": "'wollte' dùng cho cả ngôi 'ich' và ngôi 'sie' (Anna)."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Das Wetter wart gestern sehr schlecht.",
+        "right": "Das Wetter war gestern sehr schlecht.",
+        "reason": "Thêm đuôi '-t' theo thói quen ngôi 'er/sie/es' khiến câu bị trùng với ngôi 'ihr wart'; ở Präteritum, 'ich war' và 'er/sie/es war' giống hệt nhau."
+      },
+      {
+        "wrong": "Er könnete die Aufgabe nicht lösen.",
+        "right": "Er konnte die Aufgabe nicht lösen.",
+        "reason": "Quên bỏ dấu Umlaut (ö → o, ü → u, ü → u ở können, müssen, dürfen) khi chuyển động từ khuyết thiếu sang thì quá khứ Präteritum."
+      },
+      {
+        "wrong": "Gestern möchtete ich dich besuchen.",
+        "right": "Gestern wollte ich dich besuchen.",
+        "reason": "'möchten' bản chất đã là dạng giả định thức nên không có Präteritum riêng; khi kể về mong muốn trong quá khứ luôn phải dùng 'wollte'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-06-ex1",
+        "question": "Điền dạng Präteritum đúng của „sein“ và „haben“: „Letzte Woche ___ meine Schwester krank und ___ hohes Fieber.“",
+        "options": [
+          "wart / hattet",
+          "warst / hattest",
+          "war / hatte",
+          "waren / hatten"
+        ],
+        "correctIndex": 2,
+        "explanation": "'meine Schwester' là ngôi thứ 3 số ít (sie); ở Präteritum ngôi 'ich' và 'er/sie/es' chia giống hệt nhau là 'war' và 'hatte'."
+      },
+      {
+        "id": "gram-a2-06-ex2",
+        "question": "Chọn dạng quá khứ Präteritum đúng của „können“ và „dürfen“ cho chủ ngữ „wir“:",
+        "options": [
+          "konnten / durften",
+          "könnten / dürften",
+          "kannten / darften",
+          "konnte / durfte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ở thì Präteritum, các động từ khuyết thiếu bỏ hoàn toàn dấu Umlaut và gắn '-ten' cho ngôi 'wir': 'wir konnten', 'wir durften' ('könnten/dürften' có Umlaut là thức giả định Konjunktiv II!)."
+      },
+      {
+        "id": "gram-a2-06-ex3",
+        "question": "Chuyển câu „Ich möchte mir ein neues Fahrrad kaufen.“ sang quá khứ (Letzten Monat ...):",
+        "options": [
+          "Letzten Monat möchtete ich mir ein neues Fahrrad kaufen.",
+          "Letzten Monat wollte ich mir ein neues Fahrrad kaufen.",
+          "Letzten Monat willte ich mir ein neues Fahrrad kaufen.",
+          "Letzten Monat wollte ich mir ein neues Fahrrad gekauft."
+        ],
+        "correctIndex": 1,
+        "explanation": "Để diễn đạt 'möchte' ở quá khứ, tiếng Đức dùng Präteritum của 'wollen' là 'wollte', đi kèm động từ nguyên mẫu 'kaufen' ở cuối câu."
+      },
+      {
+        "id": "gram-a2-06-ex4",
+        "question": "Điền vào chỗ trống: „Kinder, wo ___ ihr denn? Wir ___ schon große Sorgen!“",
+        "options": [
+          "waren / hatten",
+          "wart / hattet",
+          "war / hatte",
+          "wart / hatten"
+        ],
+        "correctIndex": 3,
+        "explanation": "Chủ ngữ 'ihr' đi với 'sein' ở Präteritum là 'wart'; câu sau chủ ngữ 'Wir' đi với 'haben' ở Präteritum là 'hatten'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-07",
+    "level": "A2",
+    "order": 7,
+    "titleDe": "Imperativ: du, ihr, Sie",
+    "titleVi": "Câu mệnh lệnh",
+    "summary": "Cách đưa ra lời yêu cầu, hướng dẫn và lời khuyên lịch sự cho 3 đối tượng giao tiếp trực tiếp: du (1 người thân), ihr (nhiều người thân) và Sie (trang trọng).",
+    "explanation": [
+      "Thức mệnh lệnh (Imperativ) được dùng để đưa ra lời đề nghị, hướng dẫn đường đi, công thức nấu ăn, lời khuyên hoặc mệnh lệnh trực tiếp cho người đối diện. Vì chỉ nói với người đang nghe mình, tiếng Đức có 3 dạng mệnh lệnh chính tương ứng với 3 cách xưng hô 'bạn / các bạn / Ngài': ngôi 'du', ngôi 'ihr' và ngôi lịch sự 'Sie' (ngoài ra còn có dạng rủ rê 'wir': Gehen wir! – Chúng ta đi thôi!).",
+      "Hai ngôi DỄ NHẤT là 'Sie' và 'ihr': (1) Với ngôi lịch sự 'Sie', bạn chỉ cần đảo động từ nguyên mẫu lên đầu câu và GIỮ NGUYÊN đại từ 'Sie' theo sau: 'Kommen Sie bitte herein!', 'Nehmen Sie Platz!'. (2) Với ngôi 'ihr' (nói với nhóm bạn bè), bạn chia động từ giống hệt ngôi 'ihr' ở hiện tại rồi BỎ đại từ 'ihr' đi: 'ihr kommt' → 'Kommt bitte schnell!', 'ihr lest' → 'Lest den Text!'.",
+      "Ngôi cần chú ý kỹ nhất là ngôi 'du' (nói với 1 người bạn): Quy tắc gốc là lấy dạng chia hiện tại của ngôi 'du', sau đó BỎ CẢ ĐUÔI '-st' LẪN ĐẠI TỪ 'du'! Ví dụ: 'du kommst' → 'Komm!', 'du machst' → 'Mach!'. Nếu động từ thuộc nhóm đổi nguyên âm 'e → i / ie' ở hiện tại thì GIỮ NGUYÊN nguyên âm đã đổi đó ở mệnh lệnh: 'du sprichst' → 'Sprich leise!', 'du liest' → 'Lies bitte vor!', 'du isst' → 'Iss!', 'du nimmst' → 'Nimm!'. NGƯỢC LẠI, nếu động từ thuộc nhóm đổi 'a → ä' (như fahren, schlafen, laufen), ta PHẢI BỎ DẤU UMLAUT ở câu mệnh lệnh: 'du fährst' → 'Fahr langsam!', 'du schläfst' → 'Schlaf gut!'!",
+      "Các lưu ý bổ sung: Nếu gốc từ kết thúc bằng '-t/-d' (arbeiten, warten), ngôi 'du' giữ lại chữ '-e' ở cuối cho dễ đọc: 'Warte auf mich!', 'Arbeite nicht so viel!'. Ba động từ bất quy tắc riêng của Imperativ cần học thuộc là 'sein' (Sei ruhig! / Seid ruhig! / Seien Sie ruhig!), 'haben' (Hab keine Angst!) và 'werden' (Werde bald gesund!). Và đừng quên chèn chữ 'bitte' hoặc 'mal' để câu mệnh lệnh tiếng Đức nghe mềm mại, lịch sự nhé!"
+    ],
+    "formulas": [
+      {
+        "label": "Công thức tổng quát 3 ngôi Imperativ (Ví dụ: kommen, warten)",
+        "pattern": "du: Komm! / Warte! (bỏ 'du' + bỏ '-st') | ihr: Kommt! / Wartet! (bỏ 'ihr', giữ '-t') | Sie: Kommen Sie! / Warten Sie! (giữ 'Sie')",
+        "note": "Chỉ duy nhất ngôi lịch sự 'Sie' là giữ lại đại từ nhân xưng trong câu mệnh lệnh!"
+      },
+      {
+        "label": "Động từ đổi nguyên âm ở ngôi du: Giữ i/ie nhưng BỎ dấu Umlaut ä!",
+        "pattern": "e → i/ie GIỮ NGUYÊN: Sprich! Lies! Hilf! Nimm! Iss! Gib! ↔ a → ä BỎ UMLAUT: Fahr! Schlaf! Lauf! Wasch!",
+        "note": "Đây là điểm kiểm tra kinh điển nhất trong các đề thi A2 Goethe/Telc!"
+      },
+      {
+        "label": "Động từ đặc biệt sein (hãy là...) ở Imperativ",
+        "pattern": "du: Sei bitte pünktlich! | ihr: Seid bitte leise! | Sie: Seien Sie bitte vorsichtig!",
+        "note": "Ở ngôi 'Sie', động từ 'sein' thêm chữ '-e-' thành 'Seien Sie...' thay vì 'Sind Sie...'."
+      },
+      {
+        "label": "Động từ tách được ở Imperativ",
+        "pattern": "du: Steh auf! Ruf mich an! | ihr: Steht auf! | Sie: Stehen Sie bitte auf!",
+        "note": "Tiền tố tách được vẫn bị đẩy xuống cuối câu mệnh lệnh như câu trần thuật."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Fahr bitte vorsichtig und ruf mich sofort an, wenn du da bist!",
+        "vi": "Bạn hãy lái xe cẩn thận và gọi điện ngay cho mình khi tới nơi nhé!",
+        "note": "Ngôi 'du': 'fahren' bỏ Umlaut thành 'Fahr', động từ tách 'anrufen' tách thành 'ruf ... an'."
+      },
+      {
+        "de": "Nimm doch noch ein Stück Kuchen und iss in Ruhe!",
+        "vi": "Cậu lấy thêm một miếng bánh ngọt nữa đi và cứ thong thả ăn nhé!",
+        "note": "Ngôi 'du' giữ nguyên sự đổi nguyên âm e → i của 'nehmen' ('Nimm') và 'essen' ('iss')."
+      },
+      {
+        "de": "Kinder, macht den Fernseher aus und geht jetzt ins Bett!",
+        "vi": "Các con ơi, tắt tivi đi và đi ngủ ngay bây giờ nào!",
+        "note": "Nói với 'Kinder' = ngôi 'ihr': bỏ chữ 'ihr', giữ đuôi '-t' ('macht ... aus', 'geht')."
+      },
+      {
+        "de": "Entschuldigung, Herr Braun, unterschreiben Sie bitte hier auf der Linie!",
+        "vi": "Xin lỗi ông Braun, xin ông vui lòng ký tên vào đây trên dòng kẻ ạ!",
+        "note": "Ngôi lịch sự 'Sie': giữ nguyên đại từ 'Sie' ngay sau động từ."
+      },
+      {
+        "de": "Sei nicht traurig! Hab ein bisschen Geduld!",
+        "vi": "Đừng buồn nhé! Hãy kiên nhẫn một chút!",
+        "note": "Hai dạng bất quy tắc thông dụng ở ngôi 'du': 'Sei' (sein) và 'Hab' (haben)."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Fähr bitte nicht so schnell!",
+        "right": "Fahr bitte nicht so schnell!",
+        "reason": "Bê nguyên dấu Umlaut từ 'du fährst' sang câu mệnh lệnh; nhóm động từ đổi a → ä bắt buộc phải bỏ dấu Umlaut ở Imperativ ngôi 'du' ('Fahr!', 'Schlaf!')."
+      },
+      {
+        "wrong": "Nehme bitte deine Jacke mit!",
+        "right": "Nimm bitte deine Jacke mit!",
+        "reason": "Quên đổi nguyên âm e → i cho nhóm động từ mạnh ở ngôi 'du'; 'nehmen' ở Imperativ ngôi 'du' phải là 'Nimm!' ('geben' → 'Gib!', 'lesen' → 'Lies!')."
+      },
+      {
+        "wrong": "Komm du sofort hierher! / Kommt ihr rein!",
+        "right": "Komm sofort hierher! / Kommt rein!",
+        "reason": "Giữ lại đại từ 'du' hoặc 'ihr' trong câu mệnh lệnh thường ngày; ở ngôi 'du' và 'ihr' phải lược bỏ hoàn toàn đại từ chủ ngữ."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-07-ex1",
+        "question": "Chọn câu mệnh lệnh ĐÚNG dành cho một người bạn thân (ngôi „du“) với động từ „geben“ và „helfen“:",
+        "options": [
+          "Geb mir das Buch und helf mir bitte!",
+          "Gib mir das Buch und hilf mir bitte!",
+          "Gibst mir das Buch und hilfst mir bitte!",
+          "Gebe mir das Buch und helfe mir bitte!"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cả 'geben' và 'helfen' đều thuộc nhóm đổi nguyên âm e → i ở ngôi 'du', nên khi lập Imperativ phải giữ nguyên 'i' và bỏ '-st': 'Gib!' và 'hilf!'."
+      },
+      {
+        "id": "gram-a2-07-ex2",
+        "question": "Bác sĩ dặn bệnh nhân một cách trang trọng (ngôi „Sie“): „Ông hãy bình tĩnh và ngủ nhiều nhé!“:",
+        "options": [
+          "Sind Sie ruhig und schlafen viel!",
+          "Seid Sie ruhig und schlaft Sie viel!",
+          "Sei ruhig und schlaf viel!",
+          "Seien Sie ruhig und schlafen Sie viel!"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ở ngôi lịch sự 'Sie', mệnh lệnh của 'sein' là 'Seien Sie...' và mỗi động từ độc lập giữ đại từ 'Sie' đi kèm: 'schlafen Sie viel!'."
+      },
+      {
+        "id": "gram-a2-07-ex3",
+        "question": "Chúc một người bạn thân ngủ ngon (ngôi „du“, động từ „schlafen“), cách viết nào ĐÚNG?",
+        "options": [
+          "Schlaf gut!",
+          "Schläfst gut!",
+          "Schläf gut!",
+          "Schlaft gut!"
+        ],
+        "correctIndex": 0,
+        "explanation": "Động từ 'schlafen' đổi a → ä ở hiện tại ('du schläfst'), nhưng sang câu mệnh lệnh ngôi 'du' phải BỎ dấu Umlaut và bỏ '-st' thành 'Schlaf gut!'."
+      },
+      {
+        "id": "gram-a2-07-ex4",
+        "question": "Cô giáo nhắc cả lớp học sinh (ngôi „ihr“) mở sách ra (động từ tách „aufmachen“):",
+        "options": [
+          "Mach bitte jetzt eure Bücher auf!",
+          "Macht ihr bitte jetzt eure Bücher auf!",
+          "Macht bitte jetzt eure Bücher auf!",
+          "Aufmacht bitte jetzt eure Bücher!"
+        ],
+        "correctIndex": 2,
+        "explanation": "Với nhóm nhiều học sinh ('eure Bücher' = ngôi ihr), ta bỏ đại từ 'ihr', chia động từ đuôi '-t' ở đầu câu và đẩy tiền tố tách 'auf' xuống cuối câu: 'Macht ... auf!'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-08",
+    "level": "A2",
+    "order": 8,
+    "titleDe": "Nebensätze mit weil, dass, wenn",
+    "titleVi": "Liên từ phụ thuộc weil, dass, wenn",
+    "summary": "Quy tắc đẩy động từ chia xuống vị trí cuối cùng trong mệnh đề phụ (Nebensatz), dấu phẩy bắt buộc và hiện tượng 'Verb-Verb' khi mệnh đề phụ đứng đầu.",
+    "explanation": [
+      "Bước ngoặt ngữ pháp lớn nhất ở trình độ A2 chính là Mệnh đề phụ (Nebensatz)! Nếu ở câu chính (Hauptsatz), động từ chia luôn nằm ở vị trí số 2, thì ngay khi một mệnh đề bắt đầu bằng liên từ phụ thuộc (Subjunktion) như 'weil' (bởi vì), 'dass' (rằng/là) hoặc 'wenn' (nếu / mỗi khi), ĐỘNG TỪ ĐÃ CHIA BỊ ĐẨY THẲNG XUỐNG VỊ TRÍ CUỐI CÙNG CỦA MỆNH ĐỀ ĐÓ! Giữa mệnh đề chính và mệnh đề phụ trong tiếng Đức LUÔN BẮT BUỘC phải có dấu phẩy (,) ngăn cách.",
+      "Ý nghĩa của ba liên từ nền tảng nhất: (1) 'weil' dùng để giải thích nguyên nhân, trả lời cho câu hỏi 'Warum?' (cùng nghĩa với 'denn' ở A1, nhưng 'denn' giữ động từ ở vị trí 2 còn 'weil' đẩy động từ xuống cuối!). (2) 'dass' tương đương chữ 'rằng / là' trong tiếng Việt, đứng sau các động từ chỉ suy nghĩ, lời nói, cảm xúc (Ich glaube / weiß / hoffe / finde, dass...). (3) 'wenn' vừa mang nghĩa điều kiện ('nếu'), vừa mang nghĩa thời gian lặp lại ('khi / mỗi khi' ở hiện tại, tương lai hoặc thói quen quá khứ).",
+      "Điều gì xảy ra với động từ tách được, Modalverb hay thì Perfekt trong câu phụ? Rất thú vị: (a) Động từ tách được KHÔNG tách nữa mà ghép liền lại với nhau và chia ở cuối câu ('..., weil der Zug pünktlich ankommt'). (b) Với Modalverb hoặc Perfekt, phần động từ ĐÃ CHIA (muss, kann, habe, ist...) nhảy ra đứng SAU CÙNG, ngay sau cả động từ nguyên mẫu hoặc Partizip II ('..., weil ich heute arbeiten muss' / '..., weil es gestern geregnet hat')!",
+      "Bạn hoàn toàn có thể đảo cả mệnh đề phụ (Nebensatz) lên đứng TRƯỚC mệnh đề chính để nhấn mạnh! Khi đó, cả mệnh đề phụ dài được tính trọn gói là VỊ TRÍ SỐ 1 của cả câu lớn, nên ngay sau dấu phẩy bắt buộc phải là ĐỘNG TỪ CHIA của mệnh đề chính (vị trí số 2), tạo nên cấu trúc đặc trưng 'Động từ câu phụ , Động từ câu chính' sát vách nhau qua dấu phẩy ('Wenn es regnet, bleibe ich zu Hause')."
+    ],
+    "formulas": [
+      {
+        "label": "Mệnh đề chính đứng trước, Mệnh đề phụ đứng sau",
+        "pattern": "Hauptsatz (Verb ở Pos. 2), + [weil / dass / wenn] + Subjekt + ... + [Động từ đã chia ở CUỐI CÙNG].",
+        "note": "Luôn luôn đặt dấu phẩy (,) trước weil, dass, wenn!"
+      },
+      {
+        "label": "Động từ ghép (Tách được / Modalverb / Perfekt) ở cuối câu phụ",
+        "pattern": "Tách được viết liền: ..., weil ich früh aufstehe. | Modalverb/Perfekt: ..., weil ich lernen muss / gelernt habe.",
+        "note": "Thành phần nào mang đuôi chia theo chủ ngữ sẽ nằm ở vị trí chốt sổ cuối cùng của câu!"
+      },
+      {
+        "label": "Mệnh đề phụ đứng đầu câu (Quy tắc Verb , Verb)",
+        "pattern": "[Wenn / Weil + Subjekt + ... + Verb 1], [Verb 2] + Subjekt + ... (Hauptsatz).",
+        "note": "Hai động từ đã chia của 2 vế chạm mặt nhau ngay hai bên dấu phẩy!"
+      },
+      {
+        "label": "So sánh bởi vì: denn (Pos. 0 – Câu chính) vs. weil (Câu phụ – Verb cuối)",
+        "pattern": "Ich bleibe zu Hause, denn ich [bin] krank. ↔ Ich bleibe zu Hause, weil ich krank [bin].",
+        "note": "Hai câu hoàn toàn đồng nghĩa, chỉ khác vị trí của động từ 'bin'."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich lerne fleißig Deutsch, weil ich nächstes Jahr in Deutschland arbeiten möchte.",
+        "vi": "Tôi chăm chỉ học tiếng Đức bởi vì năm sau tôi muốn làm việc tại Đức.",
+        "note": "Trong vế 'weil', động từ khuyết thiếu đã chia 'möchte' nhảy xuống đứng sau động từ nguyên mẫu 'arbeiten'."
+      },
+      {
+        "de": "Lukas sagt, dass er gestern ein neues Fahrrad gekauft hat.",
+        "vi": "Lukas nói rằng hôm qua anh ấy đã mua một chiếc xe đạp mới.",
+        "note": "Thì Perfekt trong mệnh đề 'dass': Partizip II 'gekauft' đứng trước, trợ động từ chia 'hat' chốt cuối câu."
+      },
+      {
+        "de": "Wenn ich am Wochenende Zeit habe, rufe ich meine Eltern an.",
+        "vi": "Khi/Nếu cuối tuần tôi có thời gian, tôi sẽ gọi điện cho bố mẹ.",
+        "note": "Mệnh đề 'Wenn' đứng đầu câu → dấu phẩy ngăn cách hai động từ 'habe, rufe'."
+      },
+      {
+        "de": "Es tut mir leid, dass ich heute etwas später ankomme.",
+        "vi": "Tôi rất tiếc là hôm nay tôi đến nơi hơi muộn một chút.",
+        "note": "Động từ tách được 'ankommen' viết liền thành 'ankomme' ở cuối mệnh đề phụ."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Ich komme heute nicht, weil ich bin sehr müde.",
+        "right": "Ich komme heute nicht, weil ich sehr müde bin.",
+        "reason": "Lỗi phổ biến số 1 ở trình độ A2: giữ nguyên động từ 'bin' ở vị trí số 2 sau 'weil' giống tiếng Việt/Anh thay vì đẩy 'bin' xuống cuối câu."
+      },
+      {
+        "wrong": "Wenn das Wetter schön ist ich gehe spazieren.",
+        "right": "Wenn das Wetter schön ist, gehe ich spazieren.",
+        "reason": "Vừa thiếu dấu phẩy ngăn cách hai mệnh đề, vừa quên đảo động từ 'gehe' của mệnh đề chính lên ngay sau dấu phẩy (quy tắc Verb , Verb)."
+      },
+      {
+        "wrong": "Er freut sich, weil seine Freundin morgen ruft an.",
+        "right": "Er freut sich, weil seine Freundin morgen anruft.",
+        "reason": "Vẫn tách động từ 'anrufen' trong mệnh đề phụ; khi động từ bị đẩy xuống cuối câu phụ, tiền tố tách phải nhập lại viết liền thành một từ ('anruft')."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-08-ex1",
+        "question": "Nối hai câu „Anna geht heute früh ins Bett. Sie muss morgen um 5 Uhr aufstehen.“ bằng liên từ „weil“:",
+        "options": [
+          "Anna geht heute früh ins Bett, weil sie muss morgen um 5 Uhr aufstehen.",
+          "Anna geht heute früh ins Bett, weil muss sie morgen um 5 Uhr aufstehen.",
+          "Anna geht heute früh ins Bett, weil sie morgen um 5 Uhr aufstehen muss.",
+          "Anna geht heute früh ins Bett, weil sie morgen um 5 Uhr muss aufstehen."
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong mệnh đề phụ với 'weil', động từ nguyên mẫu 'aufstehen' đứng trước và động từ đã chia 'muss' nằm ở vị trí cuối cùng của câu."
+      },
+      {
+        "id": "gram-a2-08-ex2",
+        "question": "Chọn vế chính ĐÚNG để hoàn thành câu: „Wenn du Hilfe brauchst, ___“",
+        "options": [
+          "kannst du mich jederzeit anrufen.",
+          "du kannst mich jederzeit anrufen.",
+          "mich du jederzeit anrufen kannst.",
+          "anrufen kannst du mich jederzeit."
+        ],
+        "correctIndex": 0,
+        "explanation": "Cả mệnh đề 'Wenn du Hilfe brauchst' chiếm vị trí số 1, nên ngay sau dấu phẩy phải là động từ chia của câu chính 'kannst' (quy tắc Verb, Verb), rồi đến chủ ngữ 'du'."
+      },
+      {
+        "id": "gram-a2-08-ex3",
+        "question": "Điền liên từ hợp nghĩa nhất: „Ich hoffe sehr, ___ du meine Einladung bekommst.“",
+        "options": [
+          "weil",
+          "wann",
+          "denn",
+          "dass"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sau động từ chỉ hy vọng/suy nghĩ 'hoffen' (hy vọng rằng...), ta dùng liên từ phụ thuộc 'dass' đưa động từ 'bekommst' xuống cuối câu."
+      },
+      {
+        "id": "gram-a2-08-ex4",
+        "question": "Chọn câu viết ĐÚNG ở thì Perfekt với mệnh đề phụ:",
+        "options": [
+          "Paul erzählt, dass er hat in Berlin studiert.",
+          "Paul erzählt, dass er in Berlin studiert hat.",
+          "Paul erzählt, dass er in Berlin gestudiert hat.",
+          "Paul erzählt dass, er in Berlin studiert hat."
+        ],
+        "correctIndex": 1,
+        "explanation": "Dấu phẩy đặt trước 'dass', Partizip II của 'studieren' là 'studiert' (không có ge-) và trợ động từ 'hat' đứng cuối cùng."
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-09",
+    "level": "A2",
+    "order": 9,
+    "titleDe": "Nebensätze mit obwohl, als, ob, damit",
+    "titleVi": "Cấu trúc câu phụ mở rộng",
+    "summary": "Làm chủ các liên từ câu phụ nâng cao: obwohl (mặc dù), phân biệt als vs. wenn (khi), câu hỏi gián tiếp với ob (liệu có... không) và câu chỉ mục đích damit (để mà).",
+    "explanation": [
+      "Khi đã quen với cấu trúc câu phụ đẩy động từ xuống cuối câu ở bài trước, việc mở rộng sang bốn liên từ 'obwohl', 'als', 'ob' và 'damit' sẽ giúp khả năng diễn đạt tiếng Đức ở trình độ A2 của bạn trở nên mạch lạc, sâu sắc hơn hẳn. Tất cả đều giữ nguyên quy tắc: có dấu phẩy ngăn cách và động từ đã chia đứng ở cuối mệnh đề phụ!",
+      "Thứ nhất, 'obwohl' mang nghĩa nhượng bộ 'mặc dù / tuy rằng' (trái ngược với kỳ vọng). Ví dụ: 'Obwohl es stark regnet, gehen wir spazieren.' (Mặc dù trời mưa to, chúng tôi vẫn đi dạo – chú ý tiếng Đức KHÔNG thêm chữ 'nhưng/aber' ở vế sau như cấu trúc 'Mặc dù... nhưng...' của tiếng Việt!).",
+      "Thứ hai, phân biệt cặp từ vàng 'als' và 'wenn' (đều dịch sang tiếng Việt là 'khi'): Bạn BẮT BUỘC dùng 'als' cho một sự kiện hoặc giai đoạn xảy ra DUY NHẤT MỘT LẦN trong QUÁ KHỨ (ví dụ: 'Als ich ein Kind war...' – Khi tôi còn là một đứa trẻ, vì đời người chỉ có 1 thời thơ ấu; 'Als ich gestern nach Hause kam...' – Hôm qua lúc tôi về nhà). Ngược lại, dùng 'wenn' cho hiện tại, tương lai, HOẶC sự việc lặp đi lặp lại NHIỀU LẦN trong quá khứ (thường có từ 'immer / jedes Mal': 'Immer wenn ich bei Oma war...' – Mỗi khi tôi ở nhà bà).",
+      "Thứ ba và thứ tư: Liên từ 'ob' (liệu... có hay không) dùng để tường thuật lại CÂU HỎI CÓ/KHÔNG thành câu hỏi gián tiếp lịch sự (ví dụ: 'Ist der Platz frei?' → 'Können Sie mir sagen, ob der Platz frei ist?'). Còn liên từ 'damit' (để / cốt để) dùng để diễn tả MỤC ĐÍCH của hành động, đặc biệt cần thiết khi hai mệnh đề có hai chủ ngữ khác nhau ('Ich spreche langsam, damit du mich gut verstehst')."
+    ],
+    "formulas": [
+      {
+        "label": "Mệnh đề nhượng bộ với obwohl (Mặc dù...)",
+        "pattern": "Hauptsatz, obwohl + Subjekt + ... + Verb. | Obwohl + Subjekt + ... + Verb 1, Verb 2 + Subjekt...",
+        "note": "Không bao giờ dùng thêm 'aber' ở vế thứ hai sau mệnh đề 'Obwohl'!"
+      },
+      {
+        "label": "Phân biệt chuẩn xác als vs. wenn (Khi...)",
+        "pattern": "1 lần duy nhất trong Quá khứ → ALS | Hiện tại, Tương lai, hoặc Lặp lại nhiều lần trong Quá khứ (immer) → WENN",
+        "note": "Ví dụ: Als ich 18 war,... (1 lần) vs. Immer wenn ich müde war,... (nhiều lần)."
+      },
+      {
+        "label": "Câu hỏi gián tiếp với ob (Liệu... có không) vs. W-Wort",
+        "pattern": "Ja/Nein-Frage → Ich weiß nicht / Können Sie mir sagen, OB + Subjekt + ... + Verb. | W-Frage → ..., W-Wort + Subjekt + ... + Verb.",
+        "note": "Đừng nhầm 'ob' (liệu... không – chỉ dùng cho câu hỏi gián tiếp) với 'wenn' (nếu – câu điều kiện)!"
+      },
+      {
+        "label": "Mệnh đề chỉ mục đích: damit (Câu phụ có chủ ngữ) vs. um ... zu (Cùng chủ ngữ)",
+        "pattern": "Khác/Cùng chủ ngữ: ..., damit + Subjekt + ... + Verb. | Cùng chủ ngữ gọn hơn: ..., um + ... + zu + Infinitiv.",
+        "note": "Khi 2 vế KHÁC chủ ngữ (Bố làm việc chăm chỉ để các con có cuộc sống tốt), bắt buộc phải dùng 'damit'!"
+      }
+    ],
+    "examples": [
+      {
+        "de": "Paul geht heute zur Arbeit, obwohl er starke Kopfschmerzen hat.",
+        "vi": "Hôm nay Paul vẫn đi làm mặc dù anh ấy bị đau đầu dữ dội.",
+        "note": "'obwohl' diễn tả sự tương phản bất ngờ, động từ 'hat' nằm ở cuối câu."
+      },
+      {
+        "de": "Als ich das erste Mal in Berlin war, habe ich das Brandenburger Tor besucht.",
+        "vi": "Khi tôi ở Berlin lần đầu tiên, tôi đã ghé thăm Cổng Brandenburg.",
+        "note": "'das erste Mal' (lần đầu tiên) là sự kiện xảy ra 1 lần trong quá khứ nên bắt buộc dùng 'Als'."
+      },
+      {
+        "de": "Weißt du vielleicht, ob das Geschäft am Samstag bis 20 Uhr geöffnet ist?",
+        "vi": "Bạn có biết liệu cửa hàng có mở cửa đến 20 giờ vào thứ Bảy không?",
+        "note": "Chuyển câu hỏi Có/Không sang câu hỏi gián tiếp bằng 'ob' + động từ 'ist' ở cuối."
+      },
+      {
+        "de": "Die Lehrerin wiederholt den Satz noch einmal, damit alle Kursteilnehmer ihn verstehen.",
+        "vi": "Cô giáo lặp lại câu đó thêm một lần nữa để tất cả học viên đều hiểu nó.",
+        "note": "Hai vế khác chủ ngữ ('Die Lehrerin' và 'alle Kursteilnehmer') nên dùng 'damit'."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Obwohl das Hotel teuer ist, aber wir buchen ein Zimmer.",
+        "right": "Obwohl das Hotel teuer ist, buchen wir ein Zimmer.",
+        "reason": "Dịch từng chữ cấu trúc 'Mặc dù... nhưng...' từ tiếng Việt sang thành 'Obwohl ..., aber...'; trong tiếng Đức đã dùng 'obwohl' thì tuyệt đối không có 'aber' và phải đảo 'buchen' lên ngay sau dấu phẩy."
+      },
+      {
+        "wrong": "Wenn ich gestern im Supermarkt war, habe ich Maria getroffen.",
+        "right": "Als ich gestern im Supermarkt war, habe ich Maria getroffen.",
+        "reason": "Sự việc ngày hôm qua xảy ra cụ thể 1 lần trong quá khứ ('gestern'), bắt buộc phải dùng 'Als' chứ không được dùng 'Wenn'."
+      },
+      {
+        "wrong": "Ich frage ihn, wenn er morgen zur Party kommt.",
+        "right": "Ich frage ihn, ob er morgen zur Party kommt.",
+        "reason": "Trong tiếng Anh chữ 'if' mang cả hai nghĩa 'nếu' và 'liệu... không', khiến người học dùng nhầm 'wenn'; trong tiếng Đức câu hỏi gián tiếp sau 'fragen / nicht wissen' bắt buộc dùng 'ob'!"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-09-ex1",
+        "question": "Điền liên từ đúng: „___ meine Großmutter jung war, gab es noch kein Internet.“",
+        "options": [
+          "Als",
+          "Wenn",
+          "Ob",
+          "Wann"
+        ],
+        "correctIndex": 0,
+        "explanation": "Thời tuổi trẻ của bà ('jung war') là một giai đoạn một đi không trở lại trong quá khứ (1 lần duy nhất), nên bắt buộc dùng 'Als'."
+      },
+      {
+        "id": "gram-a2-09-ex2",
+        "question": "Chuyển câu hỏi trực tiếp „Kommt der Zug pünktlich an?“ thành câu hỏi gián tiếp sau „Können Sie mir sagen, ...“:",
+        "options": [
+          "Können Sie mir sagen, wenn der Zug pünktlich ankommt?",
+          "Können Sie mir sagen, dass der Zug pünktlich ankommt?",
+          "Können Sie mir sagen, ob der Zug pünktlich ankommt?",
+          "Können Sie mir sagen, ob kommt der Zug pünktlich an?"
+        ],
+        "correctIndex": 2,
+        "explanation": "Câu hỏi Có/Không khi chuyển sang câu hỏi gián tiếp dùng liên từ 'ob' và động từ tách được viết liền ở cuối câu ('ankommt')."
+      },
+      {
+        "id": "gram-a2-09-ex3",
+        "question": "Chọn câu sử dụng đúng liên từ nhượng bộ „obwohl“:",
+        "options": [
+          "Obwohl es draußen sehr kalt ist, aber die Kinder spielen im Garten.",
+          "Obwohl es draußen sehr kalt ist, spielen die Kinder im Garten.",
+          "Obwohl ist es draußen sehr kalt, spielen die Kinder im Garten.",
+          "Obwohl es draußen sehr kalt ist, die Kinder spielen im Garten."
+        ],
+        "correctIndex": 1,
+        "explanation": "Không được thêm 'aber', động từ câu phụ 'ist' đứng cuối mệnh đề 'Obwohl', và ngay sau dấu phẩy là động từ câu chính 'spielen'."
+      },
+      {
+        "id": "gram-a2-09-ex4",
+        "question": "Điền liên từ chỉ mục đích thích hợp: „Ich gebe dir meinen Schlüssel, ___ du in die Wohnung reinkommen kannst.“",
+        "options": [
+          "weil",
+          "obwohl",
+          "ob",
+          "damit"
+        ],
+        "correctIndex": 3,
+        "explanation": "Hành động đưa chìa khóa nhằm mục đích 'để bạn có thể vào căn hộ' (hai chủ ngữ 'ich' và 'du' khác nhau), do đó dùng liên từ 'damit'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-10",
+    "level": "A2",
+    "order": 10,
+    "titleDe": "Komparativ und Superlativ",
+    "titleVi": "So sánh hơn và so sánh nhất",
+    "summary": "Cách lập tính từ/trạng từ so sánh bằng (genauso ... wie), so sánh hơn (-er + als), so sánh nhất (am ...-sten) và bảng tính từ so sánh bất quy tắc (gut, gern, viel).",
+    "explanation": [
+      "Khác với tiếng Anh dùng 'more / most' cho tính từ dài và '-er / -est' cho tính từ ngắn, trong tiếng Đức MỌI TÍNH TỪ VÀ TRẠNG TỪ bất kể ngắn hay dài đều tạo dạng so sánh hơn bằng cách gắn đuôi '-er' và tạo so sánh nhất bằng cấu trúc 'am ...-(e)sten'! Ví dụ tính từ dài 4 âm tiết 'interessant' vẫn gắn đuôi trực tiếp thành 'interessanter' (thú vị hơn) và 'am interessantesten' (thú vị nhất) — tuyệt đối không bao giờ ghép 'mehr interessant'!",
+      "Đối với nhiều tính từ ngắn một âm tiết có chứa nguyên âm a, o, u (như alt, jung, groß, kalt, warm, lang, kurz, stark, klug), khi chuyển sang so sánh hơn và so sánh nhất chúng sẽ THÊM DẤU UMLAUT (ä, ö, ü): alt → älter → am ältesten; warm → wärmer → am wärmsten; groß → größer → am größten (lưu ý 'groß' kết thúc bằng -ß nên rút gọn đuôi so sánh nhất thành 'am größten', không viết 'am größesten').",
+      "Hai từ nối so sánh mà bạn phải phân biệt thật rạch ròi là 'wie' và 'als': (1) Khi SO SÁNH BẰNG (ngang nhau), dùng '(genau)so + Tính từ gốc + WIE' (ví dụ: 'Er ist genauso groß wie sein Bruder' – Anh ấy cao bằng anh trai mình). (2) Khi SO SÁNH HƠN (chênh lệch nhau), bắt buộc dùng 'Tính từ-er + ALS' (ví dụ: 'Er ist größer als sein Bruder' – Anh ấy cao hơn anh trai mình).",
+      "Cuối cùng, có bộ tứ từ bất quy tắc siêu tần suất mà đề thi và đời sống ngày nào cũng gặp, bắt buộc bạn phải học thuộc lòng như bảng cửu chương: 'gut' (tốt) → 'besser' → 'am besten'; 'gern' (thích) → 'lieber' (thích hơn) → 'am liebsten' (thích nhất); 'viel' (nhiều) → 'mehr' → 'am meisten'; và 'hoch' (cao – tòa nhà, giá cả) → 'höher' (bỏ chữ c!) → 'am höchsten'."
+    ],
+    "formulas": [
+      {
+        "label": "3 cấp độ so sánh chuẩn (Positiv – Komparativ – Superlativ)",
+        "pattern": "schnell → schneller → am schnellsten | billig → billiger → am billigsten | interessant → interessanter → am interessantesten",
+        "note": "Nếu tính từ kết thúc bằng -t, -d, -s, -ß, -z (trừ groß), thêm '-esten' ở so sánh nhất cho dễ đọc: alt → am ältesten, heiß → am heißesten."
+      },
+      {
+        "label": "Nhóm tính từ 1 âm tiết thêm Umlaut (a → ä, o → ö, u → ü)",
+        "pattern": "alt → älter → am ältesten | kalt → kälter → am kältesten | groß → größer → am größten | jung → jünger → am jüngsten",
+        "note": "Ngoại lệ một số tính từ 1 âm tiết có 'au' hoặc như 'laut, bunt, klar, voll' thì KHÔNG thêm Umlaut (lauter, klarer)."
+      },
+      {
+        "label": "Công thức câu So sánh bằng (wie) vs. So sánh hơn (als)",
+        "pattern": "So sánh bằng: A ist (genau)so + [Tính từ gốc] + WIE + B | So sánh hơn: A ist + [Tính từ-er] + ALS + B",
+        "note": "Khẩu quyết bất bại: Bằng dùng WIE – Hơn dùng ALS!"
+      },
+      {
+        "label": "Bảng 5 từ bất quy tắc quan trọng nhất A2",
+        "pattern": "gut → besser → am besten | gern → lieber → am liebsten | viel → mehr → am meisten | hoch → höher → am höchsten | nah → näher → am nächsten",
+        "note": "Ví dụ nói sở thích: Ich trinke gern Tee, lieber Kaffee, aber am liebsten frischen Orangensaft."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Mit dem ICE reist man viel schneller und bequemer als mit dem Bus.",
+        "vi": "Đi bằng tàu cao tốc ICE người ta đi nhanh hơn và thoải mái hơn nhiều so với đi xe buýt.",
+        "note": "So sánh hơn gắn đuôi '-er' ('schneller', 'bequemer') kết hợp với từ nối 'als'."
+      },
+      {
+        "de": "Meine kleine Schwester ist jetzt schon genauso groß wie meine Mutter.",
+        "vi": "Em gái tôi bây giờ đã cao đúng bằng mẹ tôi rồi.",
+        "note": "So sánh ngang bằng: 'genauso + tính từ nguyên gốc (groß) + wie'."
+      },
+      {
+        "de": "Im Juli und August ist es in Deutschland am wärmsten.",
+        "vi": "Vào tháng Bảy và tháng Tám trời ở Đức ấm áp nhất.",
+        "note": "warm (1 âm tiết) → thêm Umlaut ở so sánh nhất: 'am wärmsten'."
+      },
+      {
+        "de": "Ich spiele gern Tennis, aber Fußball spiele ich noch lieber, und am liebsten schwimme ich.",
+        "vi": "Tôi thích chơi quần vợt, nhưng tôi thích đá bóng hơn nữa, và thích nhất là bơi lội.",
+        "note": "Chuỗi 3 cấp độ của trạng từ chỉ sở thích: gern → lieber → am liebsten."
+      },
+      {
+        "de": "Die Mieten in München sind deutlich höher als in Leipzig.",
+        "vi": "Giá thuê nhà ở München cao hơn rõ rệt so với ở Leipzig.",
+        "note": "Tính từ 'hoch' khi sang so sánh hơn bỏ chữ 'c' ở giữa thành 'höher' (nhưng so sánh nhất giữ lại: 'am höchsten')."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Dieses Buch ist mehr interessant als der Film.",
+        "right": "Dieses Buch ist interessanter als der Film.",
+        "reason": "Áp dụng quy tắc 'more interesting' của tiếng Anh vào tiếng Đức; tiếng Đức luôn gắn trực tiếp đuôi '-er' vào cuối mọi tính từ dài ('interessanter', 'wichtiger')."
+      },
+      {
+        "wrong": "Mein Bruder ist älter wie ich.",
+        "right": "Mein Bruder ist älter als ich.",
+        "reason": "Nhầm lẫn giữa 'wie' và 'als'; khi đã có so sánh hơn ('älter') biểu thị sự khác biệt thì bắt buộc phải dùng 'als', còn 'wie' chỉ dành cho so sánh bằng ('so alt wie')."
+      },
+      {
+        "wrong": "Ich esse mehr gern Pizza als Pasta.",
+        "right": "Ich esse lieber Pizza als Pasta.",
+        "reason": "Ghép 'mehr + gern' theo lối dịch từ 'thích... hơn' trong tiếng Việt; dạng so sánh hơn chuẩn của 'gern' trong tiếng Đức là từ bất quy tắc 'lieber'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-10-ex1",
+        "question": "Điền dạng so sánh và từ nối đúng: „Der Winter in Berlin ist viel ___ ___ der Winter in Hanoi.“ (kalt)",
+        "options": [
+          "kalter wie",
+          "kälter wie",
+          "mehr kalt als",
+          "kälter als"
+        ],
+        "correctIndex": 3,
+        "explanation": "'kalt' là tính từ 1 âm tiết có nguyên âm 'a' nên thêm Umlaut ở so sánh hơn thành 'kälter', và đi với từ nối so sánh hơn là 'als'."
+      },
+      {
+        "id": "gram-a2-10-ex2",
+        "question": "Chọn bộ ba so sánh đúng cho câu: „Dein Deutsch ist schon ___ (tốt), aber Annas Deutsch ist ___ (tốt hơn), und Lukas spricht ___ (tốt nhất).“",
+        "options": [
+          "gut / guter / am gutesten",
+          "gut / besser / am besten",
+          "gut / mehr gut / am meisten gut",
+          "gern / lieber / am liebsten"
+        ],
+        "correctIndex": 1,
+        "explanation": "'gut' là tính từ bất quy tắc với ba cấp độ cố định: 'gut – besser – am besten'."
+      },
+      {
+        "id": "gram-a2-10-ex3",
+        "question": "Điền vào chỗ trống câu so sánh bằng: „Die rote Tasche ist genauso teuer ___ die schwarze Tasche.“",
+        "options": [
+          "als",
+          "für",
+          "wie",
+          "um"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cấu trúc so sánh ngang bằng 'genauso + tính từ nguyên gốc' luôn luôn đi với từ nối 'wie'."
+      },
+      {
+        "id": "gram-a2-10-ex4",
+        "question": "Chọn câu diễn đạt ĐÚNG ý „Tòa tháp này cao hơn ngôi nhà kia, nhưng ngọn núi kia là cao nhất“ (hoch):",
+        "options": [
+          "Der Turm ist höher als das Haus, aber der Berg ist am höchsten.",
+          "Der Turm ist hocher als das Haus, aber der Berg ist am hochsten.",
+          "Der Turm ist höcher als das Haus, aber der Berg ist am höhesten.",
+          "Der Turm ist mehr hoch als das Haus, aber der Berg ist am meisten hoch."
+        ],
+        "correctIndex": 0,
+        "explanation": "Tính từ đặc biệt 'hoch' sang so sánh hơn bỏ chữ 'c' và thêm Umlaut thành 'höher', còn ở so sánh nhất là 'am höchsten'."
+      }
+    ]
+  },
+  {
+    "id": "gram-a2-11",
+    "level": "A2",
+    "order": 11,
+    "titleDe": "Possessivartikel im Nominativ, Akkusativ und Dativ",
+    "titleVi": "Đại từ và mạo từ sở hữu ở các cách",
+    "summary": "Hệ thống mạo từ sở hữu (mein, dein, sein, ihr, unser, euer, ihr, Ihr) và quy tắc 2 bước: chọn gốc từ theo chủ sở hữu + gắn đuôi theo danh từ đứng sau ở 3 cách.",
+    "explanation": [
+      "Mạo từ sở hữu (Possessivartikel: của tôi, của bạn, của anh ấy...) giúp chỉ rõ mối quan hệ sở hữu trước danh từ. Để không bao giờ bị rối trước hàng chục biến thể của chúng ở trình độ A2, bạn chỉ cần tách rạch ròi thành QUY TẮC 2 BƯỚC độc lập: Bước 1 – Chọn GỐC TỪ dựa vào NGƯỜI SỞ HỮU; Bước 2 – Gắn ĐUÔI dựa vào GIỐNG, SỐ và CÁCH (Nominativ, Akkusativ, Dativ) của DANH TỪ ĐƯỢC SỞ HỮU đứng ngay phía sau!",
+      "Ở Bước 1 (Chọn gốc sở hữu): ich → mein (của tôi), du → dein (của bạn), er → sein (của anh ấy), es → sein (của nó), sie (cô ấy) → ihr (của cô ấy), wir → unser (của chúng tôi), ihr (các bạn) → euer (của các bạn), sie (họ) → ihr (của họ), và Sie (lịch sự) → Ihr (của Ngài – luôn viết hoa!). Rất nhiều học viên nhầm giữa 'sein' và 'ihr': hãy nhớ chủ sở hữu là NAM/TRUNG (Lukas, der Mann, das Kind) thì dùng 'sein-', còn chủ sở hữu là NỮ/SỐ NHIỀU (Anna, meine Schwester, die Eltern) thì dùng 'ihr-'!",
+      "Ở Bước 2 (Gắn đuôi theo cách): Bảng đuôi của mọi mạo từ sở hữu GIỐNG HỆT 100% bảng đuôi của mạo từ phủ định 'kein'! Cụ thể: ở Nominativ là Ø (đực), -e (cái), Ø (trung), -e (số nhiều); ở Akkusativ chỉ giống đực đổi thành '-en' (còn lại giống Nominativ); ở Dativ là '-em' (đực), '-er' (cái), '-em' (trung), '-en' (số nhiều + danh từ thêm -n). Ví dụ: 'của cô ấy' (ihr-) + 'der Bruder' ở Dativ (-em) = 'ihrem Bruder'!",
+      "Một chi tiết chính tả cực kỳ quan trọng cần nhớ nằm ở ngôi 'euer' (của các bạn): Khi 'euer' không có đuôi (đực/trung Nominativ, trung Akkusativ) thì giữ nguyên là 'euer' (euer Vater, euer Haus). Nhưng HỄ GẮN THÊM BẤT KỲ ĐUÔI NÀO (-e, -en, -em, -er), chữ '-e-' nằm trước chữ 'r' sẽ BỊ LƯỢC BỎ để dễ phát âm: 'eure Mutter' (chứ không phải euere!), 'euren Lehrer', 'mit eurem Auto'. Ngược lại, 'unser' giữ nguyên gốc: 'unsere Mutter', 'unserem Vater'."
+    ],
+    "formulas": [
+      {
+        "label": "Bước 1: Bảng gốc mạo từ sở hữu theo người sở hữu",
+        "pattern": "ich → mein | du → dein | er/es → sein | sie (cô ấy) → ihr | wir → unser | ihr (các bạn) → euer | sie/Sie → ihr/Ihr",
+        "note": "Phân biệt thật kỹ: Anh ấy (er) → sein-... (ví dụ: seine Frau = vợ của anh ấy) vs. Cô ấy (sie) → ihr-... (ihr Mann = chồng của cô ấy)."
+      },
+      {
+        "label": "Bước 2: Bộ đuôi gắn vào sau gốc sở hữu (Ví dụ với mein-)",
+        "pattern": "Nom.: mein (m), meine (f), mein (n), meine (Pl) | Akk.: meinen (m), meine, mein, meine | Dat.: meinem (m), meiner (f), meinem (n), meinen + -n (Pl)",
+        "note": "Bộ đuôi này áp dụng đồng loạt cho tất cả: mein-, dein-, sein-, ihr-, unser-, eur-, Ihr-."
+      },
+      {
+        "label": "Quy tắc lược chữ 'e' đặc biệt của euer (của các bạn)",
+        "pattern": "Không đuôi: euer Hund, euer Auto ↔ Có đuôi (bỏ e trước r): eure Tasche, euren Hund (Akk.), mit eurem Vater (Dat.)",
+        "note": "Còn 'unser' (của chúng tôi) vẫn giữ nguyên: unsere Tasche, unseren Hund, mit unserem Vater."
+      },
+      {
+        "label": "Mở rộng: Đại từ sở hữu độc lập thay thế danh từ (không có danh từ theo sau)",
+        "pattern": "Ở Nominativ thêm đuôi mạo từ der/die/das: Das ist dein Stift, und hier ist meiner (der) / meine (die) / meins (das).",
+        "note": "Giúp tránh lặp lại danh từ vừa nhắc ở vế trước (Ist das dein Auto? – Ja, das ist meins!)."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Das ist Anna. Ihr Mann arbeitet als Arzt, und sie liebt ihren Mann sehr.",
+        "vi": "Đây là Anna. Chồng của cô ấy làm bác sĩ, và cô ấy rất yêu chồng của mình.",
+        "note": "Chủ sở hữu là nữ (Anna) → gốc 'ihr-'; 'der Mann' ở Nominativ không đuôi ('Ihr Mann'), sang Akkusativ thêm '-en' ('ihren Mann')."
+      },
+      {
+        "de": "Lukas fährt am Wochenende mit seiner Schwester zu seinen Großeltern.",
+        "vi": "Cuối tuần Lukas đi cùng em gái của anh ấy tới chỗ ông bà của anh ấy.",
+        "note": "Chủ sở hữu là nam (Lukas) → gốc 'sein-'; giới từ 'mit' và 'zu' đi với Dativ: 'seiner Schwester' (die → -er), 'seinen Großeltern' (Pl. → -en)."
+      },
+      {
+        "de": "Hallo Lisa und Tom, wo ist denn euer Hund? Wir sehen eure Katze, aber euren Hund nicht!",
+        "vi": "Chào Lisa và Tom, chú chó của các bạn đâu rồi? Bọn mình thấy mèo của các bạn, nhưng không thấy chó của các bạn!",
+        "note": "Minh họa trọn vẹn 'euer': Nominativ đực 'euer Hund' (không đuôi), Akkusativ cái 'eure Katze' và Akkusativ đực 'euren Hund' (lược e)."
+      },
+      {
+        "de": "Entschuldigung, Frau Weber, ist das Ihre Tasche? Ich gebe sie Ihrem Assistenten.",
+        "vi": "Xin lỗi bà Weber, đây có phải chiếc túi của bà không ạ? Tôi đưa nó cho trợ lý của bà nhé.",
+        "note": "Xưng hô lịch sự luôn viết hoa chữ 'I': 'Ihre Tasche' (Nom. cái) và 'Ihrem Assistenten' (Dat. đực)."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Maria besucht heute seine Mutter.",
+        "right": "Maria besucht heute ihre Mutter.",
+        "reason": "Nhầm lẫn giới tính người sở hữu: Maria là nữ ('sie') nên 'của cô ấy' phải dùng gốc 'ihr-' ('ihre Mutter'); 'seine Mutter' có nghĩa là mẹ của anh ấy!"
+      },
+      {
+        "wrong": "Kinder, habt ihr euere Hausaufgaben gemacht?",
+        "right": "Kinder, habt ihr eure Hausaufgaben gemacht?",
+        "reason": "Quên lược bỏ chữ 'e' giữa của 'euer' khi gắn thêm đuôi '-e'; viết đúng chính tả phải là 'eure Hausaufgaben'."
+      },
+      {
+        "wrong": "Ich spreche gerade mit meinen Chef.",
+        "right": "Ich spreche gerade mit meinem Chef.",
+        "reason": "Giới từ 'mit' luôn đòi hỏi cách Dativ, vì vậy danh từ giống đực 'der Chef' phải đi với đuôi '-em' ('mit meinem Chef') chứ không phải Akkusativ '-en'."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "gram-a2-11-ex1",
+        "question": "Điền mạo từ sở hữu đúng: „Paul sucht ___ Schlüssel (der), und Anna sucht ___ Brille (die).“",
+        "options": [
+          "seinen / seine",
+          "seinen / ihre",
+          "sein / ihre",
+          "ihren / seine"
+        ],
+        "correctIndex": 1,
+        "explanation": "Động từ 'suchen' đi với Akkusativ: của Paul (nam → sein-) + der Schlüssel (Akk. đực -en) = 'seinen'; của Anna (nữ → ihr-) + die Brille (Akk. cái -e) = 'ihre'."
+      },
+      {
+        "id": "gram-a2-11-ex2",
+        "question": "Chọn dạng đúng của „euer“ (của các bạn): „Wohnt ihr noch bei ___ Eltern oder schon in ___ neuen Wohnung?“",
+        "options": [
+          "euren / eurer",
+          "eueren / euerer",
+          "eurem / eurer",
+          "eure / eure"
+        ],
+        "correctIndex": 0,
+        "explanation": "'bei' và 'in' (Wo? - vị trí tĩnh) đều đi với Dativ; khi gắn đuôi '-en' (số nhiều 'Eltern') và '-er' (giống cái 'Wohnung'), 'euer' lược bỏ chữ 'e' trước 'r' thành 'euren' và 'eurer'."
+      },
+      {
+        "id": "gram-a2-11-ex3",
+        "question": "Điền vào chỗ trống: „Wir fahren morgen mit ___ Auto (das) zu ___ Onkel (der).“",
+        "options": [
+          "unseren / unserem",
+          "unseres / unseren",
+          "unser / unserem",
+          "unserem / unserem"
+        ],
+        "correctIndex": 3,
+        "explanation": "Chủ ngữ 'Wir' ứng với gốc sở hữu 'unser-'. Cả giới từ 'mit' và 'zu' đều đi với cách Dativ: giống trung ('das Auto') và giống đực ('der Onkel') ở Dativ đều nhận đuôi '-em' → 'unserem'."
+      },
+      {
+        "id": "gram-a2-11-ex4",
+        "question": "Chọn câu hỏi lịch sự viết ĐÚNG khi giao tiếp với khách hàng (Herr Hoffmann):",
+        "options": [
+          "Herr Hoffmann, wie ist ihre E-Mail-Adresse?",
+          "Herr Hoffmann, wie ist Seine E-Mail-Adresse?",
+          "Herr Hoffmann, wie ist Ihre E-Mail-Adresse?",
+          "Herr Hoffmann, wie ist Ihr E-Mail-Adresse?"
+        ],
+        "correctIndex": 2,
+        "explanation": "Xưng hô trực tiếp lịch sự với Herr Hoffmann phải viết hoa chữ I ('Ihr-'), và vì 'die E-Mail-Adresse' là danh từ giống cái ở Nominativ nên thêm đuôi '-e' → 'Ihre E-Mail-Adresse'."
+      }
+    ]
+  }
+]

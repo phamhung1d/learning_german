@@ -1,0 +1,1470 @@
+[
+  {
+    "id": "quiz-vocab-a1",
+    "level": "A1",
+    "category": "vocabulary",
+    "categoryLabel": "Từ vựng",
+    "title": "Kiểm tra Từ vựng A1 – Giao tiếp & Đời sống",
+    "description": "Đánh giá vốn từ vựng nền tảng trình độ A1 về chào hỏi, gia đình, thực phẩm, thời gian, nhà cửa và di chuyển hằng ngày.",
+    "durationMinutes": 10,
+    "questions": [
+      {
+        "id": "qv-a1-01",
+        "question": "Khi tạm biệt ai đó trên điện thoại bằng tiếng Đức, người ta dùng cụm từ nào chuẩn nhất?",
+        "options": ["Auf Wiedersehen!", "Auf Wiederhören!", "Gute Nacht!", "Guten Appetit!"],
+        "correctIndex": 1,
+        "explanation": "Qua điện thoại hoặc đài phát thanh (chỉ nghe chứ không nhìn thấy nhau), người Đức nói „Auf Wiederhören!“ thay cho „Auf Wiedersehen!“."
+      },
+      {
+        "id": "qv-a1-02",
+        "question": "Danh từ nào sau đây chỉ chung cả „bố và mẹ“ (luôn ở dạng số nhiều)?",
+        "options": ["die Geschwister", "die Großeltern", "die Eltern", "die Kinder"],
+        "correctIndex": 2,
+        "explanation": "„die Eltern“ nghĩa là bố mẹ (die Geschwister = anh chị em ruột, die Großeltern = ông bà)."
+      },
+      {
+        "id": "qv-a1-03",
+        "question": "Con số „siebenundvierzig“ tương ứng với số nào sau đây?",
+        "options": ["74", "47", "17", "70"],
+        "correctIndex": 1,
+        "explanation": "Tiếng Đức đọc hàng đơn vị trước hàng chục: sieben (7) + und + vierzig (40) = 47."
+      },
+      {
+        "id": "qv-a1-04",
+        "question": "Mạo từ xác định đúng của danh từ „___ Mädchen“ (cô bé) và „___ Brötchen“ (ổ bánh mì nhỏ) là gì?",
+        "options": ["die / der", "die / das", "das / das", "der / das"],
+        "correctIndex": 2,
+        "explanation": "Tất cả các danh từ mang hậu tố giảm nhẹ „-chen“ luôn có giống trung („das“), kể cả „das Mädchen“!"
+      },
+      {
+        "id": "qv-a1-05",
+        "question": "Bạn muốn mua bánh mì nóng giòn vào buổi sáng. Bạn sẽ đi tới cửa hàng nào?",
+        "options": ["die Metzgerei", "die Bäckerei", "die Apotheke", "die Buchhandlung"],
+        "correctIndex": 1,
+        "explanation": "„die Bäckerei“ là tiệm bánh mì (Metzgerei = tiệm thịt, Apotheke = hiệu thuốc, Buchhandlung = hiệu sách)."
+      },
+      {
+        "id": "qv-a1-06",
+        "question": "Trong căn hộ, chúng ta bảo quản sữa tươi, bơ và phô mai ở thiết bị nào?",
+        "options": ["im Kleiderschrank", "in der Waschmaschine", "im Kühlschrank", "auf dem Schreibtisch"],
+        "correctIndex": 2,
+        "explanation": "„der Kühlschrank“ là tủ lạnh (Kleiderschrank = tủ quần áo, Waschmaschine = máy giặt)."
+      },
+      {
+        "id": "qv-a1-07",
+        "question": "Nếu đồng hồ chỉ 08:30 sáng, cách nói giờ đời thường (inoffiziell) chuẩn trong tiếng Đức là gì?",
+        "options": ["halb acht", "halb neun", "Viertel nach acht", "Viertel vor neun"],
+        "correctIndex": 1,
+        "explanation": "„halb + (giờ kế tiếp)“ chỉ 30 phút hướng tới giờ đó: „halb neun“ = 8 giờ 30 phút!"
+      },
+      {
+        "id": "qv-a1-08",
+        "question": "Trước khi bắt đầu bữa ăn, người Đức chúc nhau ngon miệng bằng câu nào?",
+        "options": ["Gesundheit!", "Prost!", "Guten Appetit!", "Herzlichen Glückwunsch!"],
+        "correctIndex": 2,
+        "explanation": "„Guten Appetit!“ là lời chúc ngon miệng (Gesundheit! nói khi ai hắt hơi; Prost! dùng khi cụng ly)."
+      },
+      {
+        "id": "qv-a1-09",
+        "question": "Từ nào trái nghĩa (Gegenteil) với tính từ „billig / günstig“ (rẻ, hợp túi tiền)?",
+        "options": ["schnell", "teuer", "leise", "dunkel"],
+        "correctIndex": 1,
+        "explanation": "„teuer“ nghĩa là đắt đỏ, đối lập với „billig / günstig“."
+      },
+      {
+        "id": "qv-a1-10",
+        "question": "Thứ Tư trong tuần bằng tiếng Đức được gọi là gì?",
+        "options": ["der Dienstag", "der Mittwoch", "der Donnerstag", "der Freitag"],
+        "correctIndex": 1,
+        "explanation": "„der Mittwoch“ là thứ Tư (nằm ở giữa tuần – Mitte der Woche)."
+      },
+      {
+        "id": "qv-a1-11",
+        "question": "Khi ở nhà hàng và muốn gọi nhân viên để thanh toán hóa đơn, bạn nói câu nào?",
+        "options": [
+          "Ich möchte bitte bezahlen!",
+          "Ich möchte bitte einsteigen!",
+          "Ich möchte bitte aufstehen!",
+          "Ich möchte bitte fernsehen!"
+        ],
+        "correctIndex": 0,
+        "explanation": "„bezahlen“ nghĩa là thanh toán tiền (einsteigen = lên tàu xe, aufstehen = thức dậy, fernsehen = xem tivi)."
+      },
+      {
+        "id": "qv-a1-12",
+        "question": "Động từ tách nào dùng để diễn tả hành động „thức dậy ra khỏi giường“ mỗi sáng?",
+        "options": ["anrufen", "einkaufen", "aufstehen", "mitkommen"],
+        "correctIndex": 2,
+        "explanation": "„aufstehen“ (Ich stehe um 6 Uhr auf) nghĩa là thức dậy."
+      }
+    ]
+  },
+  {
+    "id": "quiz-vocab-a2",
+    "level": "A2",
+    "category": "vocabulary",
+    "categoryLabel": "Từ vựng",
+    "title": "Kiểm tra Từ vựng A2 – Công việc, Du lịch & Y tế",
+    "description": "Kiểm tra từ vựng mở rộng trình độ A2 xoay quanh xin việc, thuê nhà, đi tàu xe, khách sạn và khám chữa bệnh.",
+    "durationMinutes": 12,
+    "questions": [
+      {
+        "id": "qv-a2-01",
+        "question": "Khi nộp hồ sơ xin việc ở Đức, văn bản tóm tắt quá trình học tập và kinh nghiệm làm việc gọi là gì?",
+        "options": ["der Mietvertrag", "der Lebenslauf", "der Fahrplan", "der Kassenbon"],
+        "correctIndex": 1,
+        "explanation": "„der Lebenslauf“ là sơ yếu lý lịch / CV cá nhân."
+      },
+      {
+        "id": "qv-a2-02",
+        "question": "Trong tin đăng cho thuê nhà tại Đức, „die Nebenkosten“ dùng để chỉ khoản tiền gì?",
+        "options": [
+          "Tiền phạt trả nhà muộn",
+          "Chi phí phụ hằng tháng (nước, sưởi chung, rác, vệ sinh tòa nhà...)",
+          "Tiền mua lại bàn ghế cũ",
+          "Thuế thu nhập cá nhân"
+        ],
+        "correctIndex": 1,
+        "explanation": "Warmmiete = Kaltmiete (tiền nhà cơ bản) + Nebenkosten (các chi phí dịch vụ, điện nước sưởi chung)."
+      },
+      {
+        "id": "qv-a2-03",
+        "question": "Chuyến tàu cao tốc của bạn không đến đúng lịch mà trễ 25 phút. Tiếng Đức diễn đạt thế nào?",
+        "options": [
+          "Der Zug hat 25 Minuten Verspätung.",
+          "Der Zug hat 25 Minuten Erfahrung.",
+          "Der Zug hat 25 Minuten Bewerbung.",
+          "Der Zug hat 25 Minuten Heizung."
+        ],
+        "correctIndex": 0,
+        "explanation": "„Verspätung haben“ nghĩa là bị trễ giờ (tàu, xe buýt, máy bay)."
+      },
+      {
+        "id": "qv-a2-04",
+        "question": "Nếu không có chuyến tàu đi thẳng đến đích, hành khách phải làm gì ở ga trung gian?",
+        "options": ["ausruhen", "umsteigen", "aufräumen", "unterschreiben"],
+        "correctIndex": 1,
+        "explanation": "„umsteigen“ nghĩa là đổi tàu / chuyển tuyến xe."
+      },
+      {
+        "id": "qv-a2-05",
+        "question": "Bác sĩ kê cho bạn một tờ giấy để mang ra hiệu thuốc mua thuốc kháng sinh. Tờ giấy đó là gì?",
+        "options": ["das Rezept", "das Gepäck", "das Gehalt", "das Gewitter"],
+        "correctIndex": 0,
+        "explanation": "„das Rezept“ trong y tế là đơn thuốc của bác sĩ (trong nấu ăn còn có nghĩa là công thức món ăn)."
+      },
+      {
+        "id": "qv-a2-06",
+        "question": "Khi nhận lương hằng tháng từ công ty chuyển vào tài khoản ngân hàng, khoản lương đó gọi là gì?",
+        "options": ["das Trinkgeld", "das Taschengeld", "das Gehalt", "das Wechselgeld"],
+        "correctIndex": 2,
+        "explanation": "„das Gehalt“ là tiền lương tháng (Trinkgeld = tiền tip, Taschengeld = tiền tiêu vặt, Wechselgeld = tiền thừa thối lại)."
+      },
+      {
+        "id": "qv-a2-07",
+        "question": "Tính từ nào miêu tả một đồng nghiệp luôn đúng hẹn, làm việc đáng tin cậy?",
+        "options": ["zuverlässig", "langweilig", "unhöflich", "gefährlich"],
+        "correctIndex": 0,
+        "explanation": "„zuverlässig“ nghĩa là đáng tin cậy, có trách nhiệm."
+      },
+      {
+        "id": "qv-a2-08",
+        "question": "Bạn đặt phòng khách sạn cho 2 người ngủ chung một phòng. Bạn cần đặt loại phòng nào?",
+        "options": ["ein Einzelzimmer", "ein Doppelzimmer", "ein Wartezimmer", "ein Klassenzimmer"],
+        "correctIndex": 1,
+        "explanation": "„das Doppelzimmer“ là phòng đôi cho 2 khách (Einzelzimmer = phòng đơn, Wartezimmer = phòng chờ khám)."
+      },
+      {
+        "id": "qv-a2-09",
+        "question": "Động từ nào mang nghĩa „dời một cuộc hẹn sang ngày khác“ (không hủy hẳn)?",
+        "options": ["einen Termin verlieren", "einen Termin verschieben", "einen Termin vergessen", "einen Termin reparieren"],
+        "correctIndex": 1,
+        "explanation": "„einen Termin verschieben“ nghĩa là hoãn/dời lịch hẹn sang thời điểm khác (hủy hẳn là „absagen“)."
+      },
+      {
+        "id": "qv-a2-10",
+        "question": "Khi mở tài khoản thanh toán cá nhân tại ngân hàng Đức để nhận lương và chuyển khoản, loại tài khoản đó là gì?",
+        "options": ["das Girokonto", "das Schaufenster", "das Fundbüro", "das Erdgeschoss"],
+        "correctIndex": 0,
+        "explanation": "„das Girokonto“ là tài khoản vãng lai / thanh toán thông dụng nhất tại Đức."
+      },
+      {
+        "id": "qv-a2-11",
+        "question": "Nếu làm rơi mất chìa khóa hoặc balo trên tàu điện, bạn nên đến cơ quan nào để hỏi tìm đồ thất lạc?",
+        "options": ["ins Reisebüro", "ins Fundbüro", "ins Standesamt", "ins Finanzamt"],
+        "correctIndex": 1,
+        "explanation": "„das Fundbüro“ là văn phòng quản lý và trả lại đồ thất lạc."
+      },
+      {
+        "id": "qv-a2-12",
+        "question": "Cụm từ „Überstunden machen“ trong môi trường công sở có nghĩa là gì?",
+        "options": [
+          "Đi nghỉ phép dài ngày",
+          "Làm thêm giờ / tăng ca",
+          "Đi làm muộn vào buổi sáng",
+          "Thay đổi công ty mới"
+        ],
+        "correctIndex": 1,
+        "explanation": "„die Überstunden“ là số giờ làm vượt quá giờ chuẩn trong hợp đồng; „Überstunden machen“ = làm tăng ca."
+      }
+    ]
+  },
+  {
+    "id": "quiz-grammar-a1",
+    "level": "A1",
+    "category": "grammar",
+    "categoryLabel": "Ngữ pháp",
+    "title": "Kiểm tra Ngữ pháp A1 Trọng tâm",
+    "description": "15 câu hỏi bao quát toàn bộ ngữ pháp cốt lõi trình độ A1: chia động từ, mạo từ Nominativ/Akkusativ, phủ định kein/nicht, Modalverben, động từ tách và giới từ thời gian.",
+    "durationMinutes": 15,
+    "questions": [
+      {
+        "id": "qg-a1-01",
+        "question": "Chọn dạng chia đúng của động từ: „Du _____ schon sehr gut Deutsch!“",
+        "options": ["spreche", "sprechtest", "sprichst", "sprecht"],
+        "correctIndex": 2,
+        "explanation": "Động từ mạnh „sprechen“ đổi nguyên âm gốc e → i ở ngôi „du“: du sprichst."
+      },
+      {
+        "id": "qg-a1-02",
+        "question": "Điền động từ đúng vào câu: „Meine Schwester und ich _____ heute im Park.“",
+        "options": ["bin", "seid", "ist", "sind"],
+        "correctIndex": 3,
+        "explanation": "„Meine Schwester und ich“ tương đương ngôi „wir“ (chúng tôi), nên „sein“ chia thành „sind“."
+      },
+      {
+        "id": "qg-a1-03",
+        "question": "Chọn mạo từ đúng ở cách Akkusativ: „Ich brauche _____ neuen Laptop für das Studium.“ (der Laptop)",
+        "options": ["ein", "eine", "einen", "einem"],
+        "correctIndex": 2,
+        "explanation": "„brauchen“ đi với tân ngữ trực tiếp cách Akkusativ; giống đực „der Laptop“ dùng „einen neuen Laptop“."
+      },
+      {
+        "id": "qg-a1-04",
+        "question": "Chọn từ phủ định đúng: „Nein, danke, ich trinke _____ Alkohol.“",
+        "options": ["nicht", "kein", "keine", "keinen"],
+        "correctIndex": 3,
+        "explanation": "„der Alkohol“ là danh từ giống đực không mạo từ làm tân ngữ Akkusativ của „trinken“ → phủ định bằng „keinen“."
+      },
+      {
+        "id": "qg-a1-05",
+        "question": "Khi nào dùng „nicht“ thay vì „kein“? Chọn câu đúng ngữ pháp:",
+        "options": [
+          "Das Zimmer ist kein groß.",
+          "Ich komme heute nicht zur Party.",
+          "Er hat nicht Auto.",
+          "Wir haben nicht Hunger."
+        ],
+        "correctIndex": 1,
+        "explanation": "„nicht“ dùng để phủ định động từ, tính từ hoặc cụm giới từ („nicht zur Party kommen“); danh từ không mạo từ như Auto, Hunger phải dùng „kein“."
+      },
+      {
+        "id": "qg-a1-06",
+        "question": "Chọn câu đúng với động từ khuyết thiếu „müssen“:",
+        "options": [
+          "Ich muss heute meine Hausaufgaben machen.",
+          "Ich muss mache heute meine Hausaufgaben.",
+          "Ich müssen heute meine Hausaufgaben machen.",
+          "Heute ich muss meine Hausaufgaben machen."
+        ],
+        "correctIndex": 0,
+        "explanation": "Ngôi „ich“ chia là „muss“ đứng vị trí 2, động từ chính giữ nguyên thể „machen“ đứng ở cuối câu."
+      },
+      {
+        "id": "qg-a1-07",
+        "question": "Hoàn thành câu có động từ tách „einkaufen“: „Frau Klein _____ jeden Samstag auf dem Markt _____.“",
+        "options": ["einkauft ... —", "kauft ... ein", "kaufe ... ein", "kaufen ... ein"],
+        "correctIndex": 1,
+        "explanation": "Ở thì hiện tại đơn trong câu chính, động từ tách „einkaufen“ tách thành „kauft“ (vị trí 2) và „ein“ (cuối câu)."
+      },
+      {
+        "id": "qg-a1-08",
+        "question": "Chọn cặp giới từ thời gian đúng: „_____ Montag beginnt der Kurs _____ 8:30 Uhr.“",
+        "options": ["Im ... um", "Am ... um", "Um ... am", "An ... in"],
+        "correctIndex": 1,
+        "explanation": "Trước các thứ trong tuần dùng „am“ (Am Montag), trước giờ giấc chính xác dùng „um“ (um 8:30 Uhr)."
+      },
+      {
+        "id": "qg-a1-09",
+        "question": "Giới từ thời gian nào đứng trước các tháng và các mùa trong năm? „_____ August fahren wir ans Meer.“",
+        "options": ["Am", "Um", "Im", "Zum"],
+        "correctIndex": 2,
+        "explanation": "Trước tên các tháng (im Januar, im August) và bốn mùa (im Sommer, im Winter) luôn dùng „im“ (in + dem)."
+      },
+      {
+        "id": "qg-a1-10",
+        "question": "Chọn quán từ sở hữu đúng: „Das ist Peter, und das ist _____ Schwester Laura.“",
+        "options": ["sein", "seine", "ihr", "ihre"],
+        "correctIndex": 1,
+        "explanation": "Chủ sở hữu là Peter (nam → gốc „sein-“), còn danh từ được sở hữu „Schwester“ mang giống cái → thêm đuôi „-e“ thành „seine Schwester“."
+      },
+      {
+        "id": "qg-a1-11",
+        "question": "Chọn từ để hỏi đúng: „_____ kommst du?“ – „Ich komme aus Hanoi.“",
+        "options": ["Wo", "Wohin", "Woher", "Wann"],
+        "correctIndex": 2,
+        "explanation": "„Woher“ hỏi nguồn gốc từ đâu tới (đi với „aus“); „Wo“ hỏi ở đâu; „Wohin“ hỏi đi về hướng nào."
+      },
+      {
+        "id": "qg-a1-12",
+        "question": "Chọn dạng mệnh lệnh thức (Imperativ) đúng khi nói lịch sự với một khách hàng („Sie“):",
+        "options": [
+          "Unterschreib bitte hier!",
+          "Unterschreibt bitte hier!",
+          "Unterschreiben Sie bitte hier!",
+          "Sie unterschreiben bitte hier?"
+        ],
+        "correctIndex": 2,
+        "explanation": "Mệnh lệnh lịch sự ngôi „Sie“ đảo động từ lên đầu câu kèm đại từ „Sie“: „Unterschreiben Sie bitte hier!“"
+      },
+      {
+        "id": "qg-a1-13",
+        "question": "Động từ „fahren“ chia với chủ ngữ „er“ ở thì hiện tại đơn là gì?",
+        "options": ["fahrt", "fährt", "fähst", "fahren"],
+        "correctIndex": 1,
+        "explanation": "Động từ „fahren“ đổi nguyên âm a → ä ở ngôi „du“ (fährst) và „er/sie/es“ (fährt)."
+      },
+      {
+        "id": "qg-a1-14",
+        "question": "Chọn đại từ nhân xưng ở cách Akkusativ: „Kennst du Herrn Braun?“ – „Ja, ich kenne _____ gut.“",
+        "options": ["er", "ihm", "ihn", "sie"],
+        "correctIndex": 2,
+        "explanation": "„Herr Braun“ là nam giới (er); làm tân ngữ trực tiếp của „kennen“ ở cách Akkusativ đổi „er“ → „ihn“."
+      },
+      {
+        "id": "qg-a1-15",
+        "question": "Khi đảo cụm thời gian lên đầu câu, trật tự nào sau đây đúng chuẩn tiếng Đức?",
+        "options": [
+          "Morgen ich spiele Fußball mit Freunden.",
+          "Morgen spiele ich mit Freunden Fußball.",
+          "Morgen Fußball spiele ich mit Freunden.",
+          "Ich morgen spiele mit Freunden Fußball."
+        ],
+        "correctIndex": 1,
+        "explanation": "Quy tắc V2 bất di bất dịch: khi „Morgen“ chiếm vị trí 1 thì động từ „spiele“ phải đứng ngay vị trí 2, đẩy chủ ngữ „ich“ sang vị trí 3."
+      }
+    ]
+  },
+  {
+    "id": "quiz-grammar-a2",
+    "level": "A2",
+    "category": "grammar",
+    "categoryLabel": "Ngữ pháp",
+    "title": "Kiểm tra Ngữ pháp A2 Trọng tâm",
+    "description": "15 câu hỏi chuyên sâu trình độ A2: thì Perfekt & Präteritum, Wechselpräpositionen, mệnh đề phụ (weil/dass/wenn/ob), đại từ phản thân, so sánh hơn/nhất và đuôi tính từ.",
+    "durationMinutes": 18,
+    "questions": [
+      {
+        "id": "qg-a2-01",
+        "question": "Chọn câu chia đúng ở thì quá khứ Perfekt:",
+        "options": [
+          "Ich habe gestern nach München gefahren.",
+          "Ich bin gestern nach München gefahren.",
+          "Ich bin gestern nach München gefahrt.",
+          "Ich habe gestern nach München gefährt."
+        ],
+        "correctIndex": 1,
+        "explanation": "„fahren“ là động từ bất quy tắc chỉ sự di chuyển nên đi với trợ động từ „sein“ và Partizip II là „gefahren“."
+      },
+      {
+        "id": "qg-a2-02",
+        "question": "Partizip II của hai động từ „telefonieren“ và „besuchen“ lần lượt là gì?",
+        "options": [
+          "getelefoniert / gebesucht",
+          "telefoniert / gebesucht",
+          "telefoniert / besucht",
+          "getelefonieren / besuchen"
+        ],
+        "correctIndex": 2,
+        "explanation": "Động từ đuôi „-ieren“ (telefoniert) và động từ có tiền tố không tách „be-“ (besucht) đều KHÔNG thêm „ge-“ ở Partizip II."
+      },
+      {
+        "id": "qg-a2-03",
+        "question": "Chọn thì quá khứ đơn (Präteritum) đúng: „Als Kind _____ ich einen kleinen Hund.“",
+        "options": ["habe", "hatte", "war", "wurde"],
+        "correctIndex": 1,
+        "explanation": "Thì quá khứ đơn Präteritum của „haben“ ở ngôi „ich“ là „ich hatte“."
+      },
+      {
+        "id": "qg-a2-04",
+        "question": "Giới từ hai cách (Wechselpräposition): „Das Buch liegt schon _____ Tisch.“ (der Tisch – trạng thái tĩnh Wo?)",
+        "options": ["auf den", "auf dem", "auf der", "auf das"],
+        "correctIndex": 1,
+        "explanation": "Động từ „liegen“ chỉ vị trí tĩnh (trả lời câu hỏi Wo?) → dùng cách Dativ: „der Tisch“ đổi thành „auf dem Tisch“."
+      },
+      {
+        "id": "qg-a2-05",
+        "question": "Giới từ hai cách: „Ich stelle die Blumen _____ Tisch.“ (der Tisch – chuyển động hướng đích Wohin?)",
+        "options": ["auf den", "auf dem", "in dem", "an dem"],
+        "correctIndex": 0,
+        "explanation": "Động từ „stellen“ chỉ hành động đặt đồ vật lên (trả lời câu hỏi Wohin?) → dùng cách Akkusativ: „auf den Tisch“."
+      },
+      {
+        "id": "qg-a2-06",
+        "question": "Chọn mệnh đề phụ đúng ngữ pháp với „weil“:",
+        "options": [
+          "Er kommt nicht, weil er hat starke Kopfschmerzen.",
+          "Er kommt nicht, weil hat er starke Kopfschmerzen.",
+          "Er kommt nicht, weil er starke Kopfschmerzen hat.",
+          "Er kommt nicht, weil starke Kopfschmerzen er hat."
+        ],
+        "correctIndex": 2,
+        "explanation": "Liên từ phụ thuộc „weil“ bắt buộc đẩy động từ đã chia („hat“) xuống cuối mệnh đề phụ."
+      },
+      {
+        "id": "qg-a2-07",
+        "question": "Trong mệnh đề phụ có động từ tách „aufstehen“, câu nào viết đúng?",
+        "options": [
+          "Ich bin müde, weil ich jeden Tag um 5 Uhr stehe auf.",
+          "Ich bin müde, weil ich jeden Tag um 5 Uhr aufstehe.",
+          "Ich bin müde, weil ich stehe jeden Tag um 5 Uhr auf.",
+          "Ich bin müde, weil aufstehe ich jeden Tag um 5 Uhr."
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong mệnh đề phụ (Nebensatz), động từ tách KHÔNG tách ra mà nối liền lại và chia ở cuối câu: „... weil ich ... aufstehe“!"
+      },
+      {
+        "id": "qg-a2-08",
+        "question": "Điền đại từ phản thân đúng: „Beeil _____, sonst verpassen wir den Zug!“ (nói với bạn thân „du“)",
+        "options": ["mir", "mich", "dich", "sich"],
+        "correctIndex": 2,
+        "explanation": "Động từ phản thân „sich beeilen“ (nhanh chân lên) đi với đại từ phản thân cách Akkusativ; ở ngôi „du“ là „dich“."
+      },
+      {
+        "id": "qg-a2-09",
+        "question": "Chọn giới từ cố định đúng của động từ „sich freuen“ khi nói về sự việc SẮP tới trong tương lai: „Ich freue mich schon sehr _____ den Urlaub!“",
+        "options": ["über", "auf", "für", "mit"],
+        "correctIndex": 1,
+        "explanation": "„sich freuen auf + Akkusativ“ = háo hức mong chờ điều sắp xảy ra; còn „sich freuen über“ dùng cho điều đã/đang diễn ra."
+      },
+      {
+        "id": "qg-a2-10",
+        "question": "Chọn dạng so sánh hơn (Komparativ) đúng: „Ich trinke _____ Tee als Kaffee.“ (từ gốc: gern)",
+        "options": ["gerner", "mehr gern", "lieber", "am liebsten"],
+        "correctIndex": 2,
+        "explanation": "Trạng từ „gern“ có bảng so sánh bất quy tắc rất quan trọng: gern – lieber – am liebsten."
+      },
+      {
+        "id": "qg-a2-11",
+        "question": "Chọn câu so sánh bằng và so sánh hơn đúng với „wie“ / „als“:",
+        "options": [
+          "Berlin ist größer wie München.",
+          "Berlin ist größer als München.",
+          "Berlin ist so groß als Hamburg.",
+          "Berlin ist am größten wie Köln."
+        ],
+        "correctIndex": 1,
+        "explanation": "So sánh hơn luôn dùng „als“ (größer als), còn so sánh ngang bằng mới dùng „so ... wie“ (so groß wie)."
+      },
+      {
+        "id": "qg-a2-12",
+        "question": "Chọn câu hỏi gián tiếp (indirekte Frage) đúng cho câu hỏi Có/Không:",
+        "options": [
+          "Wissen Sie, dass ist die Apotheke noch geöffnet?",
+          "Wissen Sie, ob die Apotheke noch geöffnet ist?",
+          "Wissen Sie, wenn die Apotheke noch geöffnet ist?",
+          "Wissen Sie, ob ist die Apotheke noch geöffnet?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Câu hỏi gián tiếp dạng Có/Không mở đầu bằng liên từ „ob“ (liệu có... không) và đưa động từ „ist“ xuống cuối câu."
+      },
+      {
+        "id": "qg-a2-13",
+        "question": "Chọn đuôi tính từ đúng: „Frau Meyer wohnt in einer _____ Wohnung.“ (die Wohnung – sau giới từ tĩnh in + Dativ)",
+        "options": ["schöne", "schöner", "schönen", "schönes"],
+        "correctIndex": 2,
+        "explanation": "Sau mạo từ bất định ở cách Dativ („in einer ...“), mọi tính từ luôn nhận đuôi „-en“: „in einer schönen Wohnung“."
+      },
+      {
+        "id": "qg-a2-14",
+        "question": "Chọn mẫu câu yêu cầu lịch sự với Konjunktiv II: „_____ Sie mir bitte kurz helfen?“",
+        "options": ["Könnten", "Konnten", "Mussten", "Wollten"],
+        "correctIndex": 0,
+        "explanation": "„Könnten Sie ... bitte ...?“ (Konjunktiv II có dấu Umlaut của können) là cách nhờ giúp đỡ lịch sự nhất trong tiếng Đức."
+      },
+      {
+        "id": "qg-a2-15",
+        "question": "Điền đại từ quan hệ đúng: „Das ist der Kollege, _____ mir gestern sehr geholfen hat.“",
+        "options": ["den", "dem", "der", "dessen"],
+        "correctIndex": 2,
+        "explanation": "Trong mệnh đề quan hệ „___ mir gestern geholfen hat“, đại từ đóng vai trò CHỦ NGỮ cho „geholfen hat“ và thay cho „der Kollege“ → dùng Nominativ giống đực „der“!"
+      }
+    ]
+  },
+  {
+    "id": "quiz-listening-a1",
+    "level": "A1",
+    "category": "listening",
+    "categoryLabel": "Luyện nghe",
+    "title": "Kiểm tra Kỹ năng Nghe A1",
+    "description": "10 câu nghe hiểu thực tế trình độ A1 (bấm nút nghe âm thanh tiếng Đức ở từng câu để chọn đáp án chính xác).",
+    "durationMinutes": 12,
+    "questions": [
+      {
+        "id": "ql-a1-01",
+        "question": "Nghe thông tin cá nhân và cho biết số phòng khách sạn của vị khách là số mấy?",
+        "audioTextDe": "Herzlich willkommen, Herr Wagner! Ihr Zimmer ist im zweiten Stock, Zimmer Nummer zweihundertvierzehn.",
+        "options": ["Phòng 240", "Phòng 214", "Phòng 204", "Phòng 124"],
+        "correctIndex": 1,
+        "explanation": "„zweihundertvierzehn“ = 200 (zweihundert) + 14 (vierzehn) = 214."
+      },
+      {
+        "id": "ql-a1-02",
+        "question": "Nghe câu nói tại tiệm bánh và cho biết khách mua bao nhiêu ổ bánh mì nhỏ?",
+        "audioTextDe": "Guten Morgen! Ich hätte gern vier Vollkornbrötchen und zwei Croissants, bitte.",
+        "options": ["2 ổ Brötchen", "3 ổ Brötchen", "4 ổ Brötchen", "6 ổ Brötchen"],
+        "correctIndex": 2,
+        "explanation": "Khách gọi: „vier Vollkornbrötchen“ (4 ổ bánh mì nguyên cám nhỏ) và 2 bánh sừng bò."
+      },
+      {
+        "id": "ql-a1-03",
+        "question": "Nghe dự báo thời tiết và chọn mô tả đúng về thời tiết ngày mai:",
+        "audioTextDe": "Morgen ist es im Norden bewölkt und es regnet leicht bei zwölf Grad.",
+        "options": [
+          "Trời nắng rực rỡ, 25 độ C",
+          "Trời nhiều mây, mưa nhẹ và 12 độ C",
+          "Tuyết rơi dày đặc, âm 2 độ C",
+          "Trời quang mây và có gió bão lớn"
+        ],
+        "correctIndex": 1,
+        "explanation": "„bewölkt und es regnet leicht bei zwölf Grad“ = nhiều mây, mưa nhẹ ở mức 12 độ."
+      },
+      {
+        "id": "ql-a1-04",
+        "question": "Nghe lời nhắn thoại của Maria. Cô ấy đang đợi bạn ở đâu?",
+        "audioTextDe": "Hallo Tom, hier ist Maria. Ich stehe schon vor der Buchhandlung neben dem Rathaus.",
+        "options": [
+          "Bên trong siêu thị",
+          "Trước hiệu sách nằm cạnh tòa thị chính",
+          "Tại bến xe buýt số 5",
+          "Ở sân bay"
+        ],
+        "correctIndex": 1,
+        "explanation": "„vor der Buchhandlung neben dem Rathaus“ = trước hiệu sách bên cạnh tòa thị chính."
+      },
+      {
+        "id": "ql-a1-05",
+        "question": "Nghe thông báo giá cả. Chiếc áo len màu xanh này có giá bao nhiêu?",
+        "audioTextDe": "Dieser blaue Pullover ist heute im Angebot und kostet nur neunundzwanzig Euro neunzig.",
+        "options": ["19,90 €", "29,90 €", "92,90 €", "29,19 €"],
+        "correctIndex": 1,
+        "explanation": "„neunundzwanzig Euro neunzig“ = 29 Euro 90 Cent (29,90 €)."
+      },
+      {
+        "id": "ql-a1-06",
+        "question": "Nghe lịch làm việc của cửa hàng hoa vào ngày thứ Bảy:",
+        "audioTextDe": "Unser Blumengeschäft ist von Montag bis Freitag bis 18 Uhr geöffnet, aber am Samstag schließen wir schon um 13 Uhr.",
+        "options": [
+          "Đóng cửa cả ngày thứ Bảy",
+          "Mở cửa đến 18:00 như ngày thường",
+          "Đóng cửa lúc 13:00 chiều",
+          "Mở cửa từ 13:00 đến 20:00"
+        ],
+        "correctIndex": 2,
+        "explanation": "„aber am Samstag schließen wir schon um 13 Uhr“ (nhưng thứ Bảy đóng cửa sớm lúc 13 giờ)."
+      },
+      {
+        "id": "ql-a1-07",
+        "question": "Nghe Ben giới thiệu và cho biết môn thể thao yêu thích của cậu ấy là gì?",
+        "audioTextDe": "Mein Bruder spielt gern Fußball, aber ich schwimme viel lieber zweimal pro Woche im Hallenbad.",
+        "options": ["Đá bóng", "Bơi lội", "Đạp xe địa hình", "Chạy marathon"],
+        "correctIndex": 1,
+        "explanation": "Anh trai thích bóng đá, còn bản thân Ben nói: „aber ich schwimme viel lieber“ (thích bơi lội hơn nhiều)."
+      },
+      {
+        "id": "ql-a1-08",
+        "question": "Nghe câu trả lời chỉ đường. Bạn cần đi theo hướng nào ở ngã tư?",
+        "audioTextDe": "Gehen Sie bis zur ersten Kreuzung und biegen Sie dort nach rechts in die Mozartstraße ab.",
+        "options": [
+          "Quay ngược lại",
+          "Đi thẳng qua ba ngã tư",
+          "Rẽ phải vào đường Mozartstraße ở ngã tư đầu tiên",
+          "Rẽ trái ở đèn đỏ thứ hai"
+        ],
+        "correctIndex": 2,
+        "explanation": "„bis zur ersten Kreuzung und biegen Sie dort nach rechts ... ab“ = đi tới ngã tư đầu tiên rồi rẽ phải."
+      },
+      {
+        "id": "ql-a1-09",
+        "question": "Nghe cuộc gọi đặt bàn ăn tối. Vị khách đặt bàn cho mấy người và vào lúc mấy giờ?",
+        "audioTextDe": "Guten Tag, ich möchte bitte für heute Abend um neunzehn Uhr dreißig einen Tisch für vier Personen reservieren.",
+        "options": [
+          "2 người lúc 19:00",
+          "4 người lúc 19:30",
+          "4 người lúc 20:30",
+          "6 người lúc 19:30"
+        ],
+        "correctIndex": 1,
+        "explanation": "„um neunzehn Uhr dreißig“ (19:30) và „einen Tisch für vier Personen“ (bàn cho 4 người)."
+      },
+      {
+        "id": "ql-a1-10",
+        "question": "Nghe thông báo ngắn trên tàu điện. Ga tiếp theo là ga nào và mở cửa phía nào?",
+        "audioTextDe": "Nächster Halt: Hauptwache. Bitte in Fahrtrichtung links aussteigen!",
+        "options": [
+          "Ga Hauptwache, xuống cửa bên trái theo chiều tàu chạy",
+          "Ga Hauptwache, xuống cửa bên phải theo chiều tàu chạy",
+          "Ga cuối cùng, tất cả hành khách ở yên trên tàu",
+          "Ga sân bay, mở cửa cả hai bên"
+        ],
+        "correctIndex": 0,
+        "explanation": "„in Fahrtrichtung links aussteigen“ = mở cửa xuống tàu ở phía bên trái theo hướng tàu chạy."
+      }
+    ]
+  },
+  {
+    "id": "quiz-listening-a2",
+    "level": "A2",
+    "category": "listening",
+    "categoryLabel": "Luyện nghe",
+    "title": "Kiểm tra Kỹ năng Nghe A2",
+    "description": "10 câu nghe hiểu trình độ A2 mô phỏng tin nhắn thoại, thông báo nhà ga, đài phát thanh và hội thoại đời sống chuẩn Goethe A2.",
+    "durationMinutes": 15,
+    "questions": [
+      {
+        "id": "ql-a2-01",
+        "question": "Nghe tin nhắn thoại của thợ sửa xe và cho biết khi nào khách có thể đến lấy ô tô?",
+        "audioTextDe": "Guten Tag Frau König, hier ist die Autowerkstatt Schulz. Wir mussten noch neue Bremsen bestellen, deshalb ist Ihr Auto nicht heute Abend, sondern erst morgen ab vierzehn Uhr abholbereit.",
+        "options": [
+          "Ngay chiều tối hôm nay lúc 18:00",
+          "Ngày mai từ 14:00 trở đi",
+          "Đầu tuần sau vào sáng thứ Hai",
+          "Xe không thể sửa được nữa"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thợ phải đặt phanh mới nên xe chưa xong tối nay mà „erst morgen ab vierzehn Uhr abholbereit“ (ngày mai từ 14h)."
+      },
+      {
+        "id": "ql-a2-02",
+        "question": "Nghe thông báo tại sân bay Frankfurt. Chuyến bay đi Madrid có thay đổi gì?",
+        "audioTextDe": "Achtung, Passagiere des Lufthansa-Fluges LH 1112 nach Madrid: Das Boarding findet jetzt am Ausgang B24 statt, nicht mehr an Ausgang B12.",
+        "options": [
+          "Chuyến bay bị hủy do sương mù",
+          "Đổi cửa ra máy bay (Gate/Ausgang) từ B12 sang B24",
+          "Đổi cửa ra máy bay từ B24 sang B12",
+          "Khởi hành sớm hơn 1 tiếng"
+        ],
+        "correctIndex": 1,
+        "explanation": "„jetzt am Ausgang B24 statt, nicht mehr an Ausgang B12“ = chuyển sang cửa B24 (không còn ở B12)."
+      },
+      {
+        "id": "ql-a2-03",
+        "question": "Nghe lời khuyên của dược sĩ tại hiệu thuốc. Bệnh nhân nên uống viên thuốc này như thế nào?",
+        "audioTextDe": "Nehmen Sie diese Tabletten bitte zweimal täglich, morgens und abends immer nach dem Essen mit einem großen Glas Wasser, niemals auf leeren Magen.",
+        "options": [
+          "Ngày 3 lần trước bữa ăn khi bụng đói",
+          "Ngày 2 lần sáng và tối sau bữa ăn kèm một cốc nước đầy",
+          "Chỉ uống 1 viên duy nhất trước khi ngủ với sữa",
+          "Hòa tan vào trà nóng mỗi trưa"
+        ],
+        "correctIndex": 1,
+        "explanation": "„zweimal täglich, morgens und abends immer nach dem Essen ... niemals auf leeren Magen“ (không bao giờ uống lúc đói)."
+      },
+      {
+        "id": "ql-a2-04",
+        "question": "Nghe tin giao thông trên đài phát thanh (Verkehrsfunk). Người lái xe trên cao tốc A8 được khuyên điều gì?",
+        "audioTextDe": "Auf der Autobahn A8 zwischen Stuttgart und Ulm gibt es nach einem Unfall zehn Kilometer Stau. Bitte umfahren Sie das Gebiet weiträumig oder nehmen Sie die Regionalbahn.",
+        "options": [
+          "Tăng tốc độ lên 130 km/h",
+          "Đường hoàn toàn thông thoáng không có xe",
+          "Đang kẹt xe 10 km do tai nạn; nên đi vòng tránh khu vực đó hoặc đi tàu vùng",
+          "Trạm xăng trên đường A8 phát cà phê miễn phí"
+        ],
+        "correctIndex": 2,
+        "explanation": "„nach einem Unfall zehn Kilometer Stau. Bitte umfahren Sie das Gebiet ... oder nehmen Sie die Regionalbahn.“"
+      },
+      {
+        "id": "ql-a2-05",
+        "question": "Nghe Jan kể về công việc mới của anh ấy. Điều gì làm anh ấy thích nhất ở công ty mới?",
+        "audioTextDe": "Seit einem Monat arbeite ich in einer neuen Softwarefirma. Das Gehalt ist ähnlich wie früher, aber am besten finde ich die flexiblen Arbeitszeiten und den kurzen Arbeitsweg.",
+        "options": [
+          "Mức lương cao gấp đôi công ty cũ",
+          "Giờ làm việc linh hoạt và quãng đường đi làm ngắn",
+          "Có căng-tin miễn phí ba bữa",
+          "Được đi công tác nước ngoài mỗi tuần"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lương tương tự chỗ cũ („ähnlich wie früher“), nhưng điểm tuyệt nhất là „die flexiblen Arbeitszeiten und den kurzen Arbeitsweg“."
+      },
+      {
+        "id": "ql-a2-06",
+        "question": "Nghe lời nhắn của bạn cùng phòng. Nhiệm vụ của bạn chiều nay là gì?",
+        "audioTextDe": "Hey Lukas, der Postbote bringt heute zwischen 16 und 18 Uhr ein wichtiges Paket für mich. Ich habe bis 19 Uhr Seminar – kannst du das Paket bitte annehmen?",
+        "options": [
+          "Mang bưu kiện ra bưu điện gửi trước 16 giờ",
+          "Nhận giúp một bưu kiện quan trọng từ người đưa thư trong khoảng 16–18 giờ",
+          "Đi chợ nấu bữa tối lúc 19 giờ",
+          "Đến trường đại học đón bạn cùng phòng"
+        ],
+        "correctIndex": 1,
+        "explanation": "„kannst du das Paket bitte annehmen?“ = cậu có thể nhận giúp kiện hàng từ nhân viên bưu tá không?"
+      },
+      {
+        "id": "ql-a2-07",
+        "question": "Nghe thông báo của bảo tàng nghệ thuật. Hôm nay khách tham quan cần lưu ý điều gì?",
+        "audioTextDe": "Liebe Besucherinnen und Besucher, wegen Umbauarbeiten bleibt die Fotoausstellung im dritten Stock heute geschlossen. Die Gemäldegalerie im ersten und zweiten Stock können Sie wie gewohnt besichtigen.",
+        "options": [
+          "Toàn bộ bảo tàng đóng cửa cả ngày",
+          "Khu triển lãm nhiếp ảnh ở tầng 3 đóng cửa sửa chữa, tầng 1 và 2 vẫn mở bình thường",
+          "Cấm chụp ảnh ở tầng trệt",
+          "Chỉ mở cửa khu triển lãm tầng 3"
+        ],
+        "correctIndex": 1,
+        "explanation": "„die Fotoausstellung im dritten Stock heute geschlossen. Die Gemäldegalerie im ersten und zweiten Stock ... wie gewohnt besichtigen.“"
+      },
+      {
+        "id": "ql-a2-08",
+        "question": "Nghe Eva nói về kế hoạch cuối tuần. Tại sao cô ấy không đi leo núi cùng nhóm bạn?",
+        "audioTextDe": "Ich würde am Sonntag wirklich gern mit euch in den Bergen wandern, aber meine Cousine aus Wien besucht mich übers Wochenende und ich möchte ihr die Stadt zeigen.",
+        "options": [
+          "Vì cô ấy bị đau đầu gối",
+          "Vì phải ôn thi tiếng Đức vào thứ Hai",
+          "Vì chị/em họ từ Viên sang thăm cuối tuần và cô ấy muốn dẫn bạn đi thăm thành phố",
+          "Vì dự báo thời tiết có bão tuyết"
+        ],
+        "correctIndex": 2,
+        "explanation": "„aber meine Cousine aus Wien besucht mich übers Wochenende und ich möchte ihr die Stadt zeigen.“"
+      },
+      {
+        "id": "ql-a2-09",
+        "question": "Nghe thông báo tại trung tâm thương mại. Đứa bé bị lạc bố mẹ đang chờ ở đâu?",
+        "audioTextDe": "Der kleine fünfjährige Matteo mit der roten Jacke sucht seine Eltern! Matteo wartet an der Kundeninformation im Erdgeschoss neben der Rolltreppe.",
+        "options": [
+          "Ở khu đồ chơi trẻ em trên tầng 4",
+          "Tại quầy thông tin khách hàng ở tầng trệt cạnh thang cuốn",
+          "Trong bãi đỗ xe ngoài trời",
+          "Tại quán kem đối diện cổng chính"
+        ],
+        "correctIndex": 1,
+        "explanation": "„an der Kundeninformation im Erdgeschoss neben der Rolltreppe“ = quầy thông tin khách hàng tầng trệt cạnh thang cuốn."
+      },
+      {
+        "id": "ql-a2-10",
+        "question": "Nghe nhân viên công ty du lịch tư vấn. Nếu đặt tour trước ngày 15 tháng 3, khách được ưu đãi gì?",
+        "audioTextDe": "Wenn Sie unsere Busreise nach Italien bis zum fünfzehnten März buchen, erhalten Sie zehn Prozent Frühbucherrabatt und eine kostenlose Stadtführung in Rom.",
+        "options": [
+          "Giảm 25% và tặng vé máy bay khứ hồi",
+          "Giảm 10% ưu đãi đặt sớm (Frühbucherrabatt) và miễn phí một tour tham quan thành phố tại Rome",
+          "Tặng thêm 2 đêm khách sạn ở Venice",
+          "Miễn phí hoàn toàn cho trẻ em dưới 16 tuổi"
+        ],
+        "correctIndex": 1,
+        "explanation": "„zehn Prozent Frühbucherrabatt und eine kostenlose Stadtführung in Rom.“"
+      }
+    ]
+  },
+  {
+    "id": "quiz-reading-a1",
+    "level": "A1",
+    "category": "reading",
+    "categoryLabel": "Đọc hiểu",
+    "title": "Kiểm tra Đọc hiểu A1",
+    "description": "10 câu đọc hiểu biển báo, tin nhắn, thông báo ngắn và quảng cáo thực tế theo chuẩn đề thi Goethe-Zertifikat A1.",
+    "durationMinutes": 15,
+    "questions": [
+      {
+        "id": "qr-a1-01",
+        "passageSnippetDe": "Bäckerei Kornblume – Öffnungszeiten: Mo–Fr 6:30–18:30 Uhr | Sa 7:00–14:00 Uhr | Sonntagvormittag (nur Brötchen & Kuchen): 8:00–11:00 Uhr.",
+        "question": "Bạn muốn mua bánh mì nhỏ (Brötchen) vào Chủ nhật. Bạn có thể đến tiệm vào lúc nào?",
+        "options": [
+          "Lúc 6:30 sáng",
+          "Trong khoảng từ 8:00 đến 11:00 sáng",
+          "Lúc 15:00 chiều",
+          "Chủ nhật tiệm đóng cửa hoàn toàn"
+        ],
+        "correctIndex": 1,
+        "explanation": "Biển hiệu ghi rõ: „Sonntagvormittag (nur Brötchen & Kuchen): 8:00–11:00 Uhr.“"
+      },
+      {
+        "id": "qr-a1-02",
+        "passageSnippetDe": "Liebe Hausbewohner, der Aufzug ist heute wegen Reparatur außer Betrieb. Bitte benutzen Sie bis 17:00 Uhr das Treppenhaus. Danke!",
+        "question": "Tấm biển dán ở sảnh chung cư thông báo điều gì?",
+        "options": [
+          "Cầu thang bộ đang sơn sửa không đi được",
+          "Thang máy đang hỏng/bảo trì, cư dân vui lòng đi cầu thang bộ đến 17:00",
+          "Tòa nhà bị cắt điện nước đến 17:00",
+          "Cửa chính tòa nhà bị khóa"
+        ],
+        "correctIndex": 1,
+        "explanation": "„der Aufzug ist ... außer Betrieb“ (thang máy ngừng hoạt động) → dùng „das Treppenhaus“ (cầu thang bộ)."
+      },
+      {
+        "id": "qr-a1-03",
+        "passageSnippetDe": "Verkaufe mein Damenfahrrad (3 Jahre alt, 7 Gänge, mit Licht und Korb). Sehr guter Zustand! Preis: 90 Euro (Festpreis). Abholung in Berlin-Mitte. Tel: 0176-998877",
+        "question": "Thông tin nào ĐÚNG về chiếc xe đạp đang rao bán?",
+        "options": [
+          "Xe đạp hoàn toàn mới chưa qua sử dụng",
+          "Người bán sẽ giao xe miễn phí tận nhà trên toàn nước Đức",
+          "Giá cố định không mặc cả là 90 Euro và người mua tự đến lấy ở Berlin-Mitte",
+          "Xe không có đèn và giỏ xe"
+        ],
+        "correctIndex": 2,
+        "explanation": "„90 Euro (Festpreis)“ = giá cố định không thương lượng; „Abholung in Berlin-Mitte“ = tự đến nhận tại Berlin-Mitte."
+      },
+      {
+        "id": "qr-a1-04",
+        "passageSnippetDe": "Hallo Schatz! Ich muss heute im Büro länger arbeiten und komme erst um 20 Uhr nach Hause. Im Kühlschrank steht Gemüsesuppe für dich – du musst sie nur warm machen! Kuss, Julia",
+        "question": "Julia nhắn cho chồng làm gì cho bữa tối?",
+        "options": [
+          "Đặt pizza giao tận nhà",
+          "Đợi cô ấy về lúc 20 giờ rồi đi nhà hàng",
+          "Chỉ cần hâm nóng món súp rau củ để sẵn trong tủ lạnh",
+          "Đi siêu thị mua thịt và rau"
+        ],
+        "correctIndex": 2,
+        "explanation": "„Im Kühlschrank steht Gemüsesuppe für dich – du musst sie nur warm machen!“"
+      },
+      {
+        "id": "qr-a1-05",
+        "passageSnippetDe": "Stadtbibliothek Bonn: Das Telefonieren mit dem Handy sowie Essen sind im Lesesaal verboten. Wasser in geschlossenen Flaschen ist erlaubt.",
+        "question": "Thứ gì ĐƯỢC PHÉP mang vào phòng đọc của thư viện?",
+        "options": [
+          "Bánh mì kẹp và cà phê cốc hở",
+          "Nước lọc đựng trong chai có nắp đậy kín",
+          "Nghe gọi điện thoại di động thoải mái",
+          "Không được mang bất cứ đồ uống nào"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Wasser in geschlossenen Flaschen ist erlaubt.“ (Nước trong chai đóng nắp kín thì được phép)."
+      },
+      {
+        "id": "qr-a1-06",
+        "passageSnippetDe": "Zoo Leipzig – Eintrittspreise: Erwachsene 22 € | Kinder (6–16 Jahre) 14 € | Kinder unter 6 Jahren: Eintritt frei! Familienkarte (2 Erwachsene + bis zu 3 Kinder): 55 €.",
+        "question": "Một em bé 4 tuổi đi sở thú Leipzig phải mua vé giá bao nhiêu?",
+        "options": ["22 €", "14 €", "7 €", "Miễn phí vé vào cửa (Eintritt frei)"],
+        "correctIndex": 3,
+        "explanation": "„Kinder unter 6 Jahren: Eintritt frei!“ (Trẻ em dưới 6 tuổi miễn phí vé vào cửa)."
+      },
+      {
+        "id": "qr-a1-07",
+        "passageSnippetDe": "Sehr geehrter Herr Pham, Ihr neuer Reisepass ist fertig. Sie können ihn ab Donnerstag im Bürgeramt am Schalter 4 abholen. Bitte bringen Sie Ihren alten Pass mit.",
+        "question": "Ông Phạm cần mang theo gì khi đến lấy hộ chiếu mới ở sở hành chính (Bürgeramt)?",
+        "options": [
+          "Ảnh thẻ mới chụp",
+          "Cuốn hộ chiếu cũ của mình (Ihren alten Pass)",
+          "Giấy khai sinh bản gốc",
+          "Hợp đồng thuê nhà"
+        ],
+        "correctIndex": 1,
+        "explanation": "Câu cuối ghi rõ: „Bitte bringen Sie Ihren alten Pass mit.“"
+      },
+      {
+        "id": "qr-a1-08",
+        "passageSnippetDe": "Kino Palast – Dienstag ist Kinotag! Alle Filme auf allen Plätzen heute nur 6,50 € (statt 11,00 €). Reservierung unter www.kino-palast.de.",
+        "question": "Ưu đãi của rạp chiếu phim Palast vào ngày thứ Ba là gì?",
+        "options": [
+          "Mua 1 vé tặng 1 bỏng ngô lớn",
+          "Tất cả các bộ phim ở mọi ghế ngồi chỉ đồng giá 6,50 €",
+          "Miễn phí vé cho sinh viên",
+          "Giảm giá vé xuống còn 11,00 €"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Dienstag ist Kinotag! Alle Filme auf allen Plätzen heute nur 6,50 €.“"
+      },
+      {
+        "id": "qr-a1-09",
+        "passageSnippetDe": "Suche Sprachpartner! Ich bin Matteo aus Italien, spreche Italienisch als Muttersprache und lerne Deutsch (A1). Wer möchte einmal pro Woche bei einem Kaffee zusammen üben?",
+        "question": "Matteo đăng mẩu tin này nhằm mục đích gì?",
+        "options": [
+          "Tìm việc làm bồi bàn tại quán cà phê Ý",
+          "Dạy tiếng Đức lấy học phí 20 Euro/giờ",
+          "Tìm bạn trao đổi ngôn ngữ tiếng Ý – tiếng Đức mỗi tuần một buổi bên ly cà phê",
+          "Bán sách giáo trình tiếng Ý"
+        ],
+        "correctIndex": 2,
+        "explanation": "„Suche Sprachpartner! ... Wer möchte einmal pro Woche bei einem Kaffee zusammen üben?“"
+      },
+      {
+        "id": "qr-a1-10",
+        "passageSnippetDe": "Achtung Fahrgäste der Linie Bus 34: Wegen des Stadtfestes hält der Bus am Wochenende nicht am Marktplatz. Bitte steigen Sie an der Haltestelle „Opernhaus“ aus.",
+        "question": "Cuối tuần này hành khách đi xe buýt số 34 muốn vào khu trung tâm cần xuống ở trạm nào?",
+        "options": [
+          "Trạm Marktplatz như mọi ngày",
+          "Trạm Opernhaus (Nhà hát Opera)",
+          "Xe buýt số 34 ngừng chạy suốt tuần",
+          "Trạm Rathaus"
+        ],
+        "correctIndex": 1,
+        "explanation": "Do lễ hội thành phố nên xe không đỗ ở Marktplatz: „Bitte steigen Sie an der Haltestelle ‚Opernhaus‘ aus.“"
+      }
+    ]
+  },
+  {
+    "id": "quiz-reading-a2",
+    "level": "A2",
+    "category": "reading",
+    "categoryLabel": "Đọc hiểu",
+    "title": "Kiểm tra Đọc hiểu A2",
+    "description": "10 câu đọc hiểu email công việc, quy định dịch vụ, bài báo ngắn và bảng hướng dẫn trình độ A2.",
+    "durationMinutes": 18,
+    "questions": [
+      {
+        "id": "qr-a2-01",
+        "passageSnippetDe": "Rückgabe & Umtausch bei ElektroMarkt: Unbenutzte Artikel in Originalverpackung können Sie innerhalb von 14 Tagen gegen Vorlage des Kassenbons umtauschen. Reduzierte Sonderangebote sind vom Umtausch ausgeschlossen.",
+        "question": "Theo quy định của cửa hàng ElektroMarkt, trường hợp nào KHÔNG được đổi trả hàng?",
+        "options": [
+          "Sản phẩm còn nguyên hộp chưa dùng và có hóa đơn trong vòng 7 ngày",
+          "Các mặt hàng khuyến mãi đã giảm giá đặc biệt (Reduzierte Sonderangebote)",
+          "Tai nghe chưa bóc hộp mua hôm qua kèm hóa đơn",
+          "Bàn phím máy tính còn nguyên tem mua cách đây 10 ngày"
+        ],
+        "correctIndex": 1,
+        "explanation": "Câu cuối quy định rõ: „Reduzierte Sonderangebote sind vom Umtausch ausgeschlossen“ (hàng giảm giá đặc biệt không áp dụng đổi trả)."
+      },
+      {
+        "id": "qr-a2-02",
+        "passageSnippetDe": "Liebe Frau Bergmann, vielen Dank für die Zusendung Ihrer Bewerbungsunterlagen. Ihr Profil hat uns sehr überzeugt! Wir möchten Sie gern nächsten Dienstag um 11:00 Uhr zu einem Kennenlerngespräch in unsere Zentrale einladen.",
+        "question": "Mục đích của email gửi cho cô Bergmann là gì?",
+        "options": [
+          "Từ chối hồ sơ xin việc của cô ấy",
+          "Yêu cầu cô ấy nộp bổ sung bằng đại học",
+          "Mời cô ấy đến trụ sở phỏng vấn làm quen vào 11:00 thứ Ba tuần tới",
+          "Thông báo cô ấy phải đi công tác ngay ngày mai"
+        ],
+        "correctIndex": 2,
+        "explanation": "„Ihr Profil hat uns sehr überzeugt! Wir möchten Sie ... zu einem Kennenlerngespräch ... einladen.“"
+      },
+      {
+        "id": "qr-a2-03",
+        "passageSnippetDe": "Flohmarkt am Rheinufer – Jeden ersten Samstag im Monat von 8 bis 15 Uhr! Private Verkäufer zahlen 12 Euro Standgebühr pro Meter. Gewerbliche Händler mit Neuware sind nicht zugelassen.",
+        "question": "Ai KHÔNG được phép thuê gian hàng bán đồ tại chợ đồ cũ (Flohmarkt) này?",
+        "options": [
+          "Sinh viên mang sách cũ và quần áo cũ ra bán",
+          "Gia đình dọn nhà bán đồ chơi trẻ em đã qua sử dụng",
+          "Thương nhân kinh doanh chuyên nghiệp bán hàng mới nguyên (Gewerbliche Händler mit Neuware)",
+          "Người dân địa phương đăng ký bàn dài 2 mét"
+        ],
+        "correctIndex": 2,
+        "explanation": "„Gewerbliche Händler mit Neuware sind nicht zugelassen.“ (Chỉ dành cho người dân bán đồ cũ cá nhân)."
+      },
+      {
+        "id": "qr-a2-04",
+        "passageSnippetDe": "Kochkurs „Italienische Pasta selbst gemacht“ an der VHS: Freitag, 18:00–21:30 Uhr. Kursgebühr: 28 € zzgl. 12 € Lebensmittelumlage (bitte in bar direkt beim Kursleiter bezahlen). Bitte eine Schürze und zwei Frischhaltedosen mitbringen!",
+        "question": "Ngoài 28 € học phí khóa nấu ăn, học viên cần lưu ý điều gì?",
+        "options": [
+          "Phải tự mua bột mì và trứng mang từ nhà đến",
+          "Đóng thêm 12 € tiền nguyên liệu bằng tiền mặt cho giảng viên, mang theo tạp dề và 2 hộp đựng thức ăn",
+          "Khóa học kéo dài suốt 3 ngày cuối tuần",
+          "Không được mang phần thức ăn thừa về nhà"
+        ],
+        "correctIndex": 1,
+        "explanation": "„zzgl. (zuzüglich) 12 € Lebensmittelumlage (bitte in bar ...)“ + mang theo „Schürze“ (tạp dề) và „Frischhaltedosen“ (hộp bảo quản)."
+      },
+      {
+        "id": "qr-a2-05",
+        "passageSnippetDe": "Paketbenachrichtigung DHL: Leider haben wir Sie heute nicht angetroffen. Ihr Paket liegt ab morgen Vormittag 10:00 Uhr für sieben Werktage in der Postfiliale Sonnenstraße 8 zur Abholung bereit. Bitte Ausweis mitbringen!",
+        "question": "Khi nào người nhận có thể ra bưu cục nhận gói hàng và cần mang theo gì?",
+        "options": [
+          "Ngay tối hôm nay lúc 19:00 mà không cần giấy tờ",
+          "Từ 10:00 sáng ngày mai (trong vòng 7 ngày làm việc) và phải mang theo giấy tờ tùy thân (Ausweis)",
+          "Bưu tá sẽ tự động quay lại giao vào Chủ nhật",
+          "Sau 14 ngày nữa tại kho ngoại thành"
+        ],
+        "correctIndex": 1,
+        "explanation": "„ab morgen Vormittag 10:00 Uhr für sieben Werktage ... Bitte Ausweis mitbringen!“"
+      },
+      {
+        "id": "qr-a2-06",
+        "passageSnippetDe": "Immer mehr Berufstätige in deutschen Großstädten verzichten auf ein eigenes Auto. Stattdessen nutzen sie Carsharing-Apps, wenn sie am Wochenende Möbel transportieren oder aufs Land fahren wollen – so sparen sie Versicherung und Parkplatzsuche.",
+        "question": "Tại sao ngày càng nhiều người đi làm ở thành phố lớn của Đức chọn dịch vụ chia sẻ xe (Carsharing) thay vì mua ô tô riêng?",
+        "options": [
+          "Vì luật pháp cấm sở hữu xe riêng trong thành phố",
+          "Vì họ chỉ thỉnh thoảng cần xe (chở đồ, đi ngoại ô) và tiết kiệm được tiền bảo hiểm lẫn công tìm chỗ đỗ xe",
+          "Vì ứng dụng Carsharing hoàn toàn miễn phí suốt đời",
+          "Vì ở Đức không có tàu điện công cộng"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bài viết nêu rõ: chỉ thuê qua app khi cần chở nội thất / về quê và „so sparen sie Versicherung und Parkplatzsuche“."
+      },
+      {
+        "id": "qr-a2-07",
+        "passageSnippetDe": "Lieber Herr Krause, vielen Dank für die schnelle Reparatur unserer Waschmaschine gestern! Leider verliert das Gerät unten immer noch ein wenig Wasser. Könnten Sie heute oder morgen noch einmal kurz vorbeikommen?",
+        "question": "Vì sao người viết lại gửi tin nhắn cho ông thợ Krause?",
+        "options": [
+          "Để đặt mua một chiếc máy rửa bát mới",
+          "Vì sau khi sửa hôm qua, chiếc máy giặt vẫn còn bị rò nước nhẹ ở phía dưới",
+          "Để hủy lịch hẹn sửa máy giặt hôm qua",
+          "Để hỏi xin hóa đơn bảo hiểm"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Leider verliert das Gerät unten immer noch ein wenig Wasser.“"
+      },
+      {
+        "id": "qr-a2-08",
+        "passageSnippetDe": "Sommerkonzert im Stadtpark am 22. Juli um 19:30 Uhr: Das Konzert findet im Freien statt. Bei leichtem Regen spielen die Musiker wie geplant (bitte Regenjacken statt Regenschirmen tragen, damit alle gut sehen!). Nur bei Sturm oder Gewitter wird das Konzert in die Stadthalle verlegt.",
+        "question": "Nếu tối hôm biểu diễn chỉ có mưa nhỏ (leichter Regen), ban tổ chức xử lý thế nào?",
+        "options": [
+          "Hủy bỏ hoàn toàn buổi hòa nhạc và hoàn tiền",
+          "Vẫn biểu diễn ngoài trời như kế hoạch và khuyên khán giả mặc áo mưa thay vì bung ô che tầm nhìn",
+          "Chuyển ngay vào hội trường Stadthalle",
+          "Dời buổi diễn sang tháng 8"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Bei leichtem Regen spielen die Musiker wie geplant (bitte Regenjacken statt Regenschirmen tragen...)“; chỉ khi bão/sấm sét mới chuyển vào Stadthalle."
+      },
+      {
+        "id": "qr-a2-09",
+        "passageSnippetDe": "Mitarbeiter-Info Kantine: Ab dem 1. September stellen wir auf bargeldlose Zahlung um. Sie können Ihr Essen dann bequem mit Ihrem Mitarbeiterausweis oder per Bankkarte bezahlen. Das Aufladen des Ausweises ist am Automaten im Foyer möglich.",
+        "question": "Từ ngày 1 tháng 9, việc thanh toán tại căng-tin công ty thay đổi như thế nào?",
+        "options": [
+          "Chỉ nhận tiền mặt mệnh giá nhỏ",
+          "Chuyển sang thanh toán không tiền mặt (bằng thẻ nhân viên hoặc thẻ ngân hàng)",
+          "Tất cả bữa trưa được miễn phí 100%",
+          "Nhân viên phải đặt món trước 1 tuần"
+        ],
+        "correctIndex": 1,
+        "explanation": "„stellen wir auf bargeldlose Zahlung um“ (chuyển sang thanh toán không dùng tiền mặt)."
+      },
+      {
+        "id": "qr-a2-10",
+        "passageSnippetDe": "Sprachcafé International im Jugendzentrum: Jeden Mittwoch von 17:30 bis 19:30 Uhr! Keine Anmeldung nötig, Teilnahme kostenlos. Egal ob A1 oder B2 – wir sitzen in kleinen Gruppen zusammen, spielen Brettspiele und sprechen locker auf Deutsch.",
+        "question": "Điều nào ĐÚNG về câu lạc bộ Sprachcafé International?",
+        "options": [
+          "Bắt buộc phải thi đầu vào trình độ B2 mới được tham gia",
+          "Phải đăng ký trước 2 tuần và đóng phí 15 Euro",
+          "Diễn ra tối thứ Tư hằng tuần, miễn phí, không cần đăng ký trước và phù hợp mọi trình độ",
+          "Chỉ dành cho học sinh dưới 14 tuổi"
+        ],
+        "correctIndex": 2,
+        "explanation": "„Jeden Mittwoch ... Keine Anmeldung nötig, Teilnahme kostenlos. Egal ob A1 oder B2...“"
+      }
+    ]
+  },
+  {
+    "id": "quiz-comp-a1",
+    "level": "A1",
+    "category": "comprehensive_a1",
+    "categoryLabel": "Tổng hợp A1",
+    "title": "Đề thi Tổng hợp Trình độ A1",
+    "description": "Bài thi tổng hợp 20 câu đánh giá toàn diện 4 mảng kiến thức A1: Từ vựng (5 câu), Ngữ pháp (5 câu), Nghe hiểu (5 câu) và Đọc hiểu (5 câu).",
+    "durationMinutes": 25,
+    "questions": [
+      {
+        "id": "qc-a1-01",
+        "question": "[Từ vựng] Khi muốn hỏi lịch sự tên đầy đủ của một người lớn tuổi lần đầu gặp, bạn nói câu nào?",
+        "options": ["Wer bist du?", "Wie heißen Sie?", "Wie alt sind Sie?", "Woher kommen Sie?"],
+        "correctIndex": 1,
+        "explanation": "„Wie heißen Sie?“ (hoặc „Wie ist Ihr Name?“) là cách hỏi tên trang trọng chuẩn mực ở trình độ A1."
+      },
+      {
+        "id": "qc-a1-02",
+        "question": "[Từ vựng] Danh từ nào sau đây mang mạo từ giống cái „die“?",
+        "options": ["Tisch", "Wohnung", "Krankenhaus", "Kühlschrank"],
+        "correctIndex": 1,
+        "explanation": "Mọi danh từ đuôi „-ung“ luôn mang mạo từ „die“: die Wohnung (der Tisch, das Krankenhaus, der Kühlschrank)."
+      },
+      {
+        "id": "qc-a1-03",
+        "question": "[Từ vựng] Cách nói giờ chính thức (offiziell) trên nhà ga cho „8 giờ 45 phút“ là gì?",
+        "options": ["acht Uhr fünfundvierzig", "neun Uhr fünfzehn", "acht Uhr vierundfünfzig", "sieben Uhr fünfundvierzig"],
+        "correctIndex": 0,
+        "explanation": "Cách đọc giờ chính thức đọc thẳng số giờ + „Uhr“ + số phút: „acht Uhr fünfundvierzig“ (8:45)."
+      },
+      {
+        "id": "qc-a1-04",
+        "question": "[Từ vựng] Bạn bị đau răng nên cần đặt lịch khám với bác sĩ chuyên khoa nào?",
+        "options": ["der Augenarzt", "der Kinderarzt", "der Zahnarzt", "der Tierarzt"],
+        "correctIndex": 2,
+        "explanation": "„der Zahn“ (cái răng) + „der Arzt“ (bác sĩ) = „der Zahnarzt“ (nha sĩ)."
+      },
+      {
+        "id": "qc-a1-05",
+        "question": "[Từ vựng] Trong thực đơn nhà hàng Đức, mục „Getränke“ bao gồm những món nào?",
+        "options": [
+          "Bít tết, xúc xích và cá hồi",
+          "Nước khoáng, nước táo ép, trà và cà phê",
+          "Kem vani và bánh ngọt",
+          "Súp khoai tây và salad"
+        ],
+        "correctIndex": 1,
+        "explanation": "„die Getränke“ (từ động từ trinken) là danh mục các loại đồ uống."
+      },
+      {
+        "id": "qc-a1-06",
+        "question": "[Ngữ pháp] Chọn dạng chia đúng của động từ „lesen“ với chủ ngữ „er“:",
+        "options": ["er lest", "er liest", "er leset", "er liesen"],
+        "correctIndex": 1,
+        "explanation": "„lesen“ là động từ mạnh đổi nguyên âm e → ie ở ngôi „du“ và „er/sie/es“: er liest."
+      },
+      {
+        "id": "qc-a1-07",
+        "question": "[Ngữ pháp] Điền mạo từ đúng: „Zum Geburtstag kauft Max _____ Buch und _____ Tasche.“ (das Buch, die Tasche)",
+        "options": ["einen ... eine", "ein ... eine", "ein ... einen", "eine ... ein"],
+        "correctIndex": 1,
+        "explanation": "Ở cách Akkusativ, giống trung giữ nguyên „ein Buch“, giống cái giữ nguyên „eine Tasche“ (chỉ giống đực mới đổi thành „einen“)."
+      },
+      {
+        "id": "qc-a1-08",
+        "question": "[Ngữ pháp] Chọn câu đúng sử dụng động từ khuyết thiếu „dürfen“ (được phép):",
+        "options": [
+          "Hier man darf nicht rauchen.",
+          "Hier darf man nicht rauchen.",
+          "Hier dürft man nicht rauchen.",
+          "Hier darf man nicht geraucht."
+        ],
+        "correctIndex": 1,
+        "explanation": "Đại từ chung „man“ chia như ngôi „er/sie/es“ → „darf“ đứng vị trí 2, nguyên thể „rauchen“ đứng cuối câu."
+      },
+      {
+        "id": "qc-a1-09",
+        "question": "[Ngữ pháp] Chọn đại từ nhân xưng ở cách Dativ sau động từ „gefallen“: „Wie gefällt _____ die neue Jacke, Anna?“ – „Sie gefällt _____ sehr gut!“",
+        "options": ["dich ... mich", "dir ... mir", "du ... ich", "Ihnen ... dich"],
+        "correctIndex": 1,
+        "explanation": "Động từ „gefallen“ (làm ai thấy thích/ưng ý) luôn đi với cách Dativ: „Wie gefällt dir ...?“ – „Sie gefällt mir sehr gut!“"
+      },
+      {
+        "id": "qc-a1-10",
+        "question": "[Ngữ pháp] Chọn liên từ nối câu chính (không làm thay đổi trật tự từ): „Ich möchte gern mitkommen, _____ ich muss heute für die Prüfung lernen.“",
+        "options": ["aber", "oder", "weil", "wann"],
+        "correctIndex": 0,
+        "explanation": "Liên từ đẳng lập nhóm ADUSO („aber“ = nhưng) thuộc vị trí 0 nên mệnh đề sau giữ nguyên „ich muss ... lernen“."
+      },
+      {
+        "id": "qc-a1-11",
+        "question": "[Nghe hiểu] Nghe lời giới thiệu của Sofia và cho biết cô ấy đến từ đâu?",
+        "audioTextDe": "Guten Tag! Ich heiße Sofia Rossi. Ich komme aus Mailand in Italien und arbeite jetzt als Köchin in München.",
+        "options": [
+          "Đến từ Tây Ban Nha, làm giáo viên",
+          "Đến từ thành phố Milan (Mailand) nước Ý, hiện làm đầu bếp ở München",
+          "Đến từ Thụy Sĩ, hiện đang học đại học",
+          "Đến từ Áo, làm việc tại Berlin"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sofia nói: „Ich komme aus Mailand in Italien und arbeite jetzt als Köchin in München.“"
+      },
+      {
+        "id": "qc-a1-12",
+        "question": "[Nghe hiểu] Nghe thông báo giờ tàu chạy. Chuyến tàu đi Berlin khởi hành lúc mấy giờ và ở đường ray nào?",
+        "audioTextDe": "Der Schnellzug nach Berlin Hauptbahnhof fährt um elf Uhr zwanzig von Gleis neun ab.",
+        "options": [
+          "11:20 tại đường ray số 9",
+          "11:02 tại đường ray số 9",
+          "12:20 tại đường ray số 19",
+          "10:40 tại đường ray số 5"
+        ],
+        "correctIndex": 0,
+        "explanation": "„um elf Uhr zwanzig“ (11:20) và „von Gleis neun“ (đường ray số 9)."
+      },
+      {
+        "id": "qc-a1-13",
+        "question": "[Nghe hiểu] Nghe nhân viên bán hàng báo giá. Hai chiếc vé xe buýt có tổng giá là bao nhiêu?",
+        "audioTextDe": "Eine Einzelfahrkarte kostet zwei Euro siebzig. Zwei Fahrkarten machen zusammen fünf Euro vierzig, bitte.",
+        "options": ["2,70 €", "4,50 €", "5,40 €", "5,14 €"],
+        "correctIndex": 2,
+        "explanation": "1 vé giá 2,70 €, 2 vé tổng cộng hết „fünf Euro vierzig“ (5,40 €)."
+      },
+      {
+        "id": "qc-a1-14",
+        "question": "[Nghe hiểu] Nghe tin nhắn thoại của Felix. Cậu ấy rủ bạn đi đâu vào chiều Chủ nhật?",
+        "audioTextDe": "Hallo Nam! Am Sonntag soll das Wetter super sonnig werden. Hast du Lust, um fünfzehn Uhr mit mir an den See zum Grillen zu fahren?",
+        "options": [
+          "Đi xem bóng đá ở sân vận động lúc 15:00",
+          "Đi ra hồ nướng đồ ăn (Grillen) lúc 15:00",
+          "Ở nhà học từ vựng cả buổi chiều",
+          "Đi bảo tàng lịch sử lúc 10:00 sáng"
+        ],
+        "correctIndex": 1,
+        "explanation": "„um fünfzehn Uhr mit mir an den See zum Grillen zu fahren?“"
+      },
+      {
+        "id": "qc-a1-15",
+        "question": "[Nghe hiểu] Nghe câu trả lời tại quầy lễ tân phòng khám. Khi nào bác sĩ Schneider có lịch trống sớm nhất?",
+        "audioTextDe": "Heute und morgen ist leider alles voll, aber am Donnerstagmorgen um acht Uhr fünfundvierzig ist noch ein Termin frei.",
+        "options": [
+          "Ngay chiều nay lúc 16:00",
+          "Sáng mai lúc 8:00",
+          "Sáng thứ Năm lúc 8:45",
+          "Thứ Sáu tuần sau"
+        ],
+        "correctIndex": 2,
+        "explanation": "„am Donnerstagmorgen um acht Uhr fünfundvierzig ist noch ein Termin frei.“ (8:45 sáng thứ Năm)."
+      },
+      {
+        "id": "qc-a1-16",
+        "passageSnippetDe": "Schwimmbad „AquaFit“: Montags wegen Reinigung geschlossen! Dienstag bis Freitag: 7:00–21:00 Uhr | Samstag & Sonntag: 9:00–19:00 Uhr.",
+        "question": "[Đọc hiểu] Vì sao bể bơi AquaFit không mở cửa vào ngày thứ Hai?",
+        "options": [
+          "Vì dành riêng cho đội tuyển thi đấu",
+          "Vì đóng cửa để dọn vệ sinh bể bơi (wegen Reinigung)",
+          "Vì thiếu nhân viên cứu hộ",
+          "Chỉ đóng cửa vào mùa đông"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Montags wegen Reinigung geschlossen!“ (Thứ Hai đóng cửa để tổng vệ sinh)."
+      },
+      {
+        "id": "qc-a1-17",
+        "passageSnippetDe": "Liebe Kursteilnehmer, morgen machen wir im Deutschkurs ein kleines internationales Frühstück! Jeder bringt bitte etwas Typisches aus seinem Heimatland mit. Kaffee und Tee kauft die Sprachschule.",
+        "question": "[Đọc hiểu] Ngày mai mỗi học viên trong lớp tiếng Đức được đề nghị mang theo thứ gì?",
+        "options": [
+          "Cà phê và trà túi lọc",
+          "Một món ăn đặc trưng từ quê hương của mình",
+          "Đĩa giấy và cốc nhựa",
+          "10 Euro tiền mặt đóng quỹ"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Jeder bringt bitte etwas Typisches aus seinem Heimatland mit.“ (Cà phê và trà do trường mua)."
+      },
+      {
+        "id": "qc-a1-18",
+        "passageSnippetDe": "Wohnungsanzeige: Möbliertes Zimmer (18 m²) in netter 3er-WG nahe der Universität frei ab 1. Oktober. Warmmiete inkl. WLAN: 410 €. Nur an Studierende!",
+        "question": "[Đọc hiểu] Ai phù hợp để thuê căn phòng trong tin đăng này?",
+        "options": [
+          "Một gia đình có hai con nhỏ",
+          "Sinh viên đại học cần phòng đã có sẵn nội thất với giá trọn gói 410 € (gồm cả Wi-Fi)",
+          "Người muốn dọn vào ở ngay từ tháng 8",
+          "Người cần căn hộ trống chưa có bàn ghế"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Möbliertes Zimmer“ (phòng có sẵn đồ đạc), „inkl. WLAN: 410 €“ và „Nur an Studierende!“ (chỉ cho sinh viên thuê)."
+      },
+      {
+        "id": "qc-a1-19",
+        "passageSnippetDe": "Hallo Papa, mein Zug aus Hamburg ist gerade pünktlich angekommen! Ich kaufe mir beim Bäcker noch schnell eine Brezel und warte dann am Ausgang Nord auf dich. Bis gleich, Mia",
+        "question": "[Đọc hiểu] Sau khi xuống tàu, Mia sẽ đợi bố ở đâu?",
+        "options": [
+          "Ngay trên sân ga đường ray số 1",
+          "Bên trong tiệm bánh mì",
+          "Tại lối ra phía Bắc (am Ausgang Nord) của nhà ga",
+          "Ở bãi đỗ taxi phía Nam"
+        ],
+        "correctIndex": 2,
+        "explanation": "Mia mua nhanh một chiếc bánh vòng Brezel rồi ra đợi bố tại „am Ausgang Nord“."
+      },
+      {
+        "id": "qc-a1-20",
+        "passageSnippetDe": "Blumenhaus Flora – Muttertags-Service: Bestellen Sie bis Freitag 16 Uhr einen Blumenstrauß, und wir liefern ihn am Sonntagvormittag frisch direkt zu Ihrer Mutter nach Hause (Liefergebühr innerhalb der Stadt: 4 €).",
+        "question": "[Đọc hiểu] Dịch vụ đặc biệt nhân Ngày của Mẹ tại tiệm hoa Flora là gì?",
+        "options": [
+          "Tặng hoa hồng miễn phí cho mọi khách đi ngang qua",
+          "Đặt trước 16 giờ thứ Sáu để tiệm giao hoa tươi tận nhà mẹ vào sáng Chủ nhật (phí giao nội thành 4 €)",
+          "Dạy cắm hoa miễn phí vào tối thứ Bảy",
+          "Giảm giá 50% cho các chậu cây văn phòng"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đặt trước 16h thứ Sáu → giao tận nhà sáng Chủ nhật với phí giao trong thành phố 4 €."
+      }
+    ]
+  },
+  {
+    "id": "quiz-comp-a2",
+    "level": "A2",
+    "category": "comprehensive_a2",
+    "categoryLabel": "Tổng hợp A2",
+    "title": "Đề thi Tổng hợp Trình độ A2",
+    "description": "Bài thi tổng hợp 20 câu chuẩn đầu ra A2 kiểm tra toàn diện: Từ vựng A2 (5 câu), Ngữ pháp A2 (5 câu), Nghe hiểu A2 (5 câu) và Đọc hiểu A2 (5 câu).",
+    "durationMinutes": 30,
+    "questions": [
+      {
+        "id": "qc-a2-01",
+        "question": "[Từ vựng] Khi ký hợp đồng thuê nhà ở Đức, khoản tiền đặt cọc (thường bằng 2–3 tháng tiền nhà cơ bản và được hoàn lại khi dọn đi) gọi là gì?",
+        "options": ["die Provision", "die Kaution", "die Gebühr", "die Steuer"],
+        "correctIndex": 1,
+        "explanation": "„die Kaution“ là tiền đặt cọc bảo đảm hợp đồng thuê nhà."
+      },
+      {
+        "id": "qc-a2-02",
+        "question": "[Từ vựng] Động từ nào đi kèm hợp lý nhất với danh từ „ein Konto bei der Bank“ (một tài khoản ngân hàng)?",
+        "options": ["ein Konto eröffnen", "ein Konto einschalten", "ein Konto anziehen", "ein Konto abholen"],
+        "correctIndex": 0,
+        "explanation": "Mở tài khoản ngân hàng trong tiếng Đức dùng cụm cố định „ein Konto eröffnen“ (không dùng öffnen hay aufmachen trang trọng)."
+      },
+      {
+        "id": "qc-a2-03",
+        "question": "[Từ vựng] Cặp từ nào dưới đây đồng nghĩa với „sofort / gleich“ khi nói về việc gửi tài liệu gấp?",
+        "options": ["ausnahmsweise", "umgehend", "rückwärts", "gegenseitig"],
+        "correctIndex": 1,
+        "explanation": "Trong email công việc A2, „umgehend“ nghĩa là ngay lập tức, sớm nhất có thể (Bitte antworten Sie umgehend)."
+      },
+      {
+        "id": "qc-a2-04",
+        "question": "[Từ vựng] Nếu chiếc máy sấy tóc mới mua bị hỏng trong thời hạn bảo hành, bạn mang hóa đơn ra cửa hàng để khiếu nại / yêu cầu bảo hành bằng động từ nào?",
+        "options": ["reservieren", "reklamieren", "renovieren", "gratulieren"],
+        "correctIndex": 1,
+        "explanation": "„etwas reklamieren“ (danh từ: die Reklamation) nghĩa là khiếu nại hàng lỗi / yêu cầu đổi bảo hành."
+      },
+      {
+        "id": "qc-a2-05",
+        "question": "[Từ vựng] Cụm từ „sich erkälten“ mang nghĩa tiếng Việt là gì?",
+        "options": [
+          "Tắm nước lạnh buổi sáng",
+          "Bị nhiễm lạnh / bị cảm lạnh",
+          "Mặc ấm vào mùa đông",
+          "Hạ sốt hoàn toàn"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Ich habe mich erkältet“ = Tôi bị cảm lạnh rồi (danh từ: die Erkältung)."
+      },
+      {
+        "id": "qc-a2-06",
+        "question": "[Ngữ pháp] Chọn liên từ đúng: „_____ ich 18 Jahre alt war, habe ich meinen Führerschein gemacht.“ (sự kiện xảy ra 1 lần trong quá khứ)",
+        "options": ["Wenn", "Als", "Ob", "Seit"],
+        "correctIndex": 1,
+        "explanation": "Với mốc thời gian hoặc sự kiện chỉ xảy ra MỘT LẦN duy nhất trong quá khứ („khi tôi 18 tuổi“), tiếng Đức bắt buộc dùng „Als“ (không dùng „Wenn“)."
+      },
+      {
+        "id": "qc-a2-07",
+        "question": "[Ngữ pháp] Chọn câu có vị trí tân ngữ Dativ và Akkusativ đúng chuẩn:",
+        "options": [
+          "Der Kellner bringt einen Tee der Dame.",
+          "Der Kellner bringt der Dame einen Tee.",
+          "Der Kellner bringt die Dame einem Tee.",
+          "Der Kellner bringt den Dame einen Tee."
+        ],
+        "correctIndex": 1,
+        "explanation": "Khi cả hai tân ngữ đều là danh từ, tân ngữ chỉ người ở Dativ („der Dame“) đứng trước tân ngữ chỉ vật ở Akkusativ („einen Tee“)."
+      },
+      {
+        "id": "qc-a2-08",
+        "question": "[Ngữ pháp] Điền giới từ và mạo từ đúng cho động từ „warten“: „Wir warten schon seit zwanzig Minuten _____ _____ Bus!“",
+        "options": ["auf dem", "auf den", "über den", "an dem"],
+        "correctIndex": 1,
+        "explanation": "Cụm động từ đi kèm giới từ cố định „warten auf + Akkusativ“ (chờ đợi ai/cái gì) → „auf den Bus“."
+      },
+      {
+        "id": "qc-a2-09",
+        "question": "[Ngữ pháp] Chọn cấu trúc chỉ mục đích đúng: „Herr Minh fährt nach Berlin, _____ seine Freunde zu besuchen.“",
+        "options": ["damit", "um", "weil", "sodass"],
+        "correctIndex": 1,
+        "explanation": "Khi hai vế có cùng chủ ngữ (Herr Minh), mục đích „để làm gì“ diễn đạt gọn bằng „um ... zu + Infinitiv“."
+      },
+      {
+        "id": "qc-a2-10",
+        "question": "[Ngữ pháp] Chọn dạng câu bị động hiện tại (Passiv Präsens) đúng: „In dieser Werkstatt _____ Fahrräder schnell _____.“",
+        "options": [
+          "haben ... repariert",
+          "sind ... reparieren",
+          "werden ... repariert",
+          "wurden ... reparieren"
+        ],
+        "correctIndex": 2,
+        "explanation": "Câu bị động quá trình (Vorgangspassiv) được tạo bởi „werden + Partizip II“ → „werden ... repariert“."
+      },
+      {
+        "id": "qc-a2-11",
+        "question": "[Nghe hiểu] Nghe lời nhắn từ phòng nhân sự. Ứng viên được nhắc làm gì trước buổi phỏng vấn trực tuyến?",
+        "audioTextDe": "Guten Tag Herr Le, wir freuen uns auf unser Online-Vorstellungsgespräch morgen um zehn Uhr. Den Zugangslink haben wir Ihnen gerade per E-Mail geschickt. Bitte testen Sie vorab kurz Ihr Mikrofon und Ihre Kamera.",
+        "options": [
+          "Đến trực tiếp văn phòng tầng 5 trước 9:30",
+          "Kiểm tra trước micro và camera (đường link họp đã gửi qua email)",
+          "Gửi lại bằng tốt nghiệp qua đường bưu điện",
+          "Gọi điện xác nhận lại mức lương mong muốn"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Den Zugangslink haben wir Ihnen gerade per E-Mail geschickt. Bitte testen Sie vorab kurz Ihr Mikrofon und Ihre Kamera.“"
+      },
+      {
+        "id": "qc-a2-12",
+        "question": "[Nghe hiểu] Nghe thông báo trên tàu vùng RE 5. Vì sao hành khách đi Bonn phải xuống tàu ở ga Köln?",
+        "audioTextDe": "Sehr geehrte Fahrgäste, wegen eines umgestürzten Baumes auf den Gleisen endet dieser Zug heute außerplanmäßig schon in Köln Hauptbahnhof. Zur Weiterfahrt nach Bonn nutzen Sie bitte die Straßenbahnlinie 16.",
+        "options": [
+          "Vì lái tàu hết ca làm việc",
+          "Vì có cây đổ chắn ngang đường ray nên tàu kết thúc sớm tại Köln; hành khách chuyển sang tàu điện tuyến 16 để đi tiếp tới Bonn",
+          "Vì ga Bonn đang tổ chức lễ hội âm nhạc",
+          "Vì hành khách lên nhầm tàu đi hướng ngược lại"
+        ],
+        "correctIndex": 1,
+        "explanation": "„wegen eines umgestürzten Baumes auf den Gleisen“ (do cây đổ lên đường ray) → đi tiếp tới Bonn bằng tuyến tàu điện số 16."
+      },
+      {
+        "id": "qc-a2-13",
+        "question": "[Nghe hiểu] Nghe đoạn đánh giá nhà hàng của Nora. Điểm trừ duy nhất mà cô ấy phàn nàn là gì?",
+        "audioTextDe": "Das neue vietnamesische Restaurant in der Altstadt hat fantastisches Essen und faire Preise. Nur mussten wir am Samstagabend leider fast eine Stunde auf unser Hauptgericht warten, weil es so voll war.",
+        "options": [
+          "Đồ ăn quá mặn và giá rất đắt",
+          "Nhân viên phục vụ thiếu lịch sự",
+          "Đồ ăn ngon, giá hợp lý nhưng tối thứ Bảy quán quá đông nên phải đợi món chính gần 1 tiếng",
+          "Quán nằm quá xa trung tâm thành phố"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đồ ăn tuyệt vời và giá hợp lý, điểm trừ duy nhất là „fast eine Stunde auf unser Hauptgericht warten“."
+      },
+      {
+        "id": "qc-a2-14",
+        "question": "[Nghe hiểu] Nghe hướng dẫn của chủ nhà khi bàn giao căn hộ. Rác giấy và bìa các-tông được bỏ vào thùng màu gì?",
+        "audioTextDe": "Hier im Hof stehen unsere Mülltonnen: In die braune Tonne kommt nur Biomüll, in die gelbe Tonne gehören Plastikverpackungen, und Altpapier sowie Kartons werfen Sie bitte immer in die blaue Tonne.",
+        "options": [
+          "Thùng màu nâu (braune Tonne)",
+          "Thùng màu vàng (gelbe Tonne)",
+          "Thùng màu xanh dương (blaue Tonne)",
+          "Thùng màu đen"
+        ],
+        "correctIndex": 2,
+        "explanation": "Quy tắc phân loại rác chuẩn ở Đức được nêu rõ: nâu = rác hữu cơ (Biomüll), vàng = bao bì nhựa, xanh dương = giấy và bìa các-tông („blaue Tonne“)."
+      },
+      {
+        "id": "qc-a2-15",
+        "question": "[Nghe hiểu] Nghe thông báo trên đài về triển lãm sách. Ngày nào mở cửa cho tất cả công chúng vào tham quan?",
+        "audioTextDe": "Die Internationale Buchmesse öffnet von Mittwoch bis Sonntag ihre Tore. Am Mittwoch und Donnerstag haben ausschließlich Fachbesucher und Journalisten Zutritt, ab Freitag sind dann alle Bücherfreunde herzlich willkommen!",
+        "options": [
+          "Chỉ mở cửa thứ Tư và thứ Năm",
+          "Tất cả 5 ngày từ thứ Tư đến Chủ nhật",
+          "Từ thứ Sáu đến Chủ nhật (thứ Tư & thứ Năm chỉ dành riêng cho khách chuyên ngành và nhà báo)",
+          "Chỉ duy nhất chiều Chủ nhật"
+        ],
+        "correctIndex": 2,
+        "explanation": "Thứ Tư và thứ Năm chỉ dành cho „Fachbesucher und Journalisten“, còn „ab Freitag“ mở cửa cho tất cả công chúng yêu sách."
+      },
+      {
+        "id": "qc-a2-16",
+        "passageSnippetDe": "Fahrradverleih „StadtRad“: Die ersten 30 Minuten jeder Fahrt sind für registrierte Nutzer kostenlos! Ab der 31. Minute kostet jede halbe Stunde 1,50 €, maximal jedoch 12,00 € für 24 Stunden.",
+        "question": "[Đọc hiểu] Một người dùng đã đăng ký mượn xe đạp StadtRad đi trong 25 phút rồi trả xe đúng trạm thì phải trả bao nhiêu tiền?",
+        "options": ["0,00 € (Miễn phí)", "1,50 €", "3,00 €", "12,00 €"],
+        "correctIndex": 0,
+        "explanation": "„Die ersten 30 Minuten jeder Fahrt sind für registrierte Nutzer kostenlos!“ (25 phút nằm trong 30 phút đầu miễn phí)."
+      },
+      {
+        "id": "qc-a2-17",
+        "passageSnippetDe": "Hausmitteilung der Stadtwerke: Wegen dringender Arbeiten an den Wasserleitungen wird das Wasser in der Mozartstraße am Donnerstag von 9:00 bis ca. 12:30 Uhr abgestellt. Bitte füllen Sie sich vorher ausreichend Trinkwasser in Töpfe oder Flaschen ab.",
+        "question": "[Đọc hiểu] Cư dân sống trên đường Mozartstraße được khuyên chuẩn bị gì trước 9:00 sáng thứ Năm?",
+        "options": [
+          "Rút hết phích cắm tivi và tủ lạnh",
+          "Đóng chặt toàn bộ cửa sổ phòng khách",
+          "Hứng dự trữ sẵn đủ nước uống vào nồi hoặc chai vì nước sẽ tạm cắt từ 9:00 đến 12:30",
+          "Chuyển ô tô sang phố bên cạnh"
+        ],
+        "correctIndex": 2,
+        "explanation": "„wird das Wasser ... abgestellt. Bitte füllen Sie sich vorher ausreichend Trinkwasser in Töpfe oder Flaschen ab.“"
+      },
+      {
+        "id": "qc-a2-18",
+        "passageSnippetDe": "Hallo zusammen im Sportverein! Unser Sommerfest am Samstag fällt wegen der schlechten Wetterprognose NICHT aus – wir feiern einfach drinnen in unserer großen Sporthalle statt auf dem Fußballplatz! Beginn bleibt bei 16 Uhr.",
+        "question": "[Đọc hiểu] Thông báo của câu lạc bộ thể thao cho biết điều gì về lễ hội mùa hè vào thứ Bảy?",
+        "options": [
+          "Lễ hội bị hủy hoàn toàn vì trời mưa",
+          "Lễ hội dời sang tháng sau",
+          "Lễ hội KHÔNG bị hủy mà chuyển vào tổ chức bên trong nhà thi đấu đa năng, vẫn bắt đầu lúc 16:00",
+          "Lễ hội đổi giờ bắt đầu sang 20:00 tối"
+        ],
+        "correctIndex": 2,
+        "explanation": "Chú ý chữ phủ định: „fällt ... NICHT aus – wir feiern einfach drinnen in unserer großen Sporthalle ... Beginn bleibt bei 16 Uhr.“"
+      },
+      {
+        "id": "qc-a2-19",
+        "passageSnippetDe": "Online-Sprachprüfung A2 – Teilnahmebedingungen: Bitte loggen Sie sich 20 Minuten vor Prüfungsbeginn ein. Auf Ihrem Schreibtisch dürfen nur ein leeres Blatt Papier, ein Stift, ein Glas Wasser und Ihr Ausweis liegen. Wörterbücher und Handys sind streng verboten.",
+        "question": "[Đọc hiểu] Trong kỳ thi trực tuyến A2, thí sinh KHÔNG được phép để vật dụng nào trên bàn?",
+        "options": [
+          "Một cốc nước và giấy tờ tùy thân (Ausweis)",
+          "Một tờ giấy trắng và một cây bút",
+          "Từ điển và điện thoại di động (Wörterbücher und Handys)",
+          "Thẻ căn cước có ảnh"
+        ],
+        "correctIndex": 2,
+        "explanation": "Câu cuối quy định rõ: „Wörterbücher und Handys sind streng verboten.“"
+      },
+      {
+        "id": "qc-a2-20",
+        "passageSnippetDe": "Kundenbewertung Hotel Waldesruh: „Wir waren drei Tage zum Wandern hier. Die Zimmer sind zwar etwas klein und einfach eingerichtet, aber blitzsauber! Besonders begeistert hat uns das regionale Frühstück mit selbstgebackenem Brot und die herzliche Gastfreundschaft der Familie Mai.“",
+        "question": "[Đọc hiểu] Vị khách nhận xét thế nào về khách sạn Waldesruh?",
+        "options": [
+          "Phòng cực kỳ sang trọng, rộng lớn nhưng bữa sáng rất tệ",
+          "Phòng hơi nhỏ và bài trí giản dị nhưng sạch bong, bữa sáng đặc sản bánh mì tự nướng tuyệt vời và chủ nhà hiếu khách",
+          "Khách sạn rất bẩn và nhân viên thiếu thân thiện",
+          "Khách sạn không phục vụ bữa sáng"
+        ],
+        "correctIndex": 1,
+        "explanation": "„zwar etwas klein und einfach eingerichtet, aber blitzsauber! Besonders begeistert hat uns das regionale Frühstück ... und die herzliche Gastfreundschaft.“"
+      }
+    ]
+  }
+]

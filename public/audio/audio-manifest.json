@@ -1,0 +1,6 @@
+{
+  "engine": "Web Speech API (de-DE) + Phonetic IPA & Transcript Fallback",
+  "locale": "de-DE",
+  "supportedRates": [0.75, 0.95, 1.15],
+  "note": "DeutschStart kiểm tra trực tiếp gói giọng de-DE trên trình duyệt và cung cấp chế độ phụ đề/phiên âm dự phòng minh bạch nếu thiết bị chưa cài giọng tiếng Đức."
+}

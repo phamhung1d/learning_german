@@ -1,0 +1,308 @@
+[
+  {
+    "id": "a1-begruessung",
+    "level": "A1",
+    "order": 1,
+    "nameDe": "Begrüßung",
+    "nameVi": "Chào hỏi",
+    "description": "Các mẫu câu chào hỏi, tạm biệt, cảm ơn và lịch sự cơ bản hằng ngày.",
+    "icon": "Hand"
+  },
+  {
+    "id": "a1-vorstellung",
+    "level": "A1",
+    "order": 2,
+    "nameDe": "Vorstellung",
+    "nameVi": "Giới thiệu bản thân",
+    "description": "Tên tuổi, nơi ở, tình trạng hôn nhân và thông tin cá nhân cơ bản.",
+    "icon": "UserCheck"
+  },
+  {
+    "id": "a1-zahlen",
+    "level": "A1",
+    "order": 3,
+    "nameDe": "Zahlen",
+    "nameVi": "Số đếm",
+    "description": "Số đếm, số thứ tự, số lượng và cách đọc con số trong tiếng Đức.",
+    "icon": "Hash"
+  },
+  {
+    "id": "a1-familie",
+    "level": "A1",
+    "order": 4,
+    "nameDe": "Familie",
+    "nameVi": "Gia đình",
+    "description": "Các thành viên trong gia đình, họ hàng và mối quan hệ thân thiết.",
+    "icon": "Users"
+  },
+  {
+    "id": "a1-laender",
+    "level": "A1",
+    "order": 5,
+    "nameDe": "Länder und Sprachen",
+    "nameVi": "Quốc gia và ngôn ngữ",
+    "description": "Tên các quốc gia, quốc tịch, châu lục và ngôn ngữ phổ biến.",
+    "icon": "Globe"
+  },
+  {
+    "id": "a1-berufe",
+    "level": "A1",
+    "order": 6,
+    "nameDe": "Berufe",
+    "nameVi": "Nghề nghiệp",
+    "description": "Tên nghề nghiệp, nơi làm việc và công việc chuyên môn.",
+    "icon": "Briefcase"
+  },
+  {
+    "id": "a1-schule",
+    "level": "A1",
+    "order": 7,
+    "nameDe": "Schule",
+    "nameVi": "Trường học",
+    "description": "Đồ dùng học tập, lớp học, môn học và hoạt động ở trường.",
+    "icon": "GraduationCap"
+  },
+  {
+    "id": "a1-wohnen",
+    "level": "A1",
+    "order": 8,
+    "nameDe": "Wohnen",
+    "nameVi": "Nhà cửa",
+    "description": "Các phòng trong nhà, đồ nội thất và không gian sinh hoạt.",
+    "icon": "Home"
+  },
+  {
+    "id": "a1-essen",
+    "level": "A1",
+    "order": 9,
+    "nameDe": "Essen und Trinken",
+    "nameVi": "Đồ ăn và thức uống",
+    "description": "Thực phẩm, rau củ, trái cây, món ăn và đồ uống quen thuộc.",
+    "icon": "Utensils"
+  },
+  {
+    "id": "a1-einkaufen",
+    "level": "A1",
+    "order": 10,
+    "nameDe": "Einkaufen",
+    "nameVi": "Mua sắm",
+    "description": "Siêu thị, cửa hàng, giá cả, thanh toán và đơn vị đo lường.",
+    "icon": "ShoppingBag"
+  },
+  {
+    "id": "a1-kleidung",
+    "level": "A1",
+    "order": 11,
+    "nameDe": "Kleidung",
+    "nameVi": "Quần áo",
+    "description": "Trang phục, giày dép, phụ kiện và màu sắc, kích cỡ.",
+    "icon": "Shirt"
+  },
+  {
+    "id": "a1-tagesablauf",
+    "level": "A1",
+    "order": 12,
+    "nameDe": "Tagesablauf",
+    "nameVi": "Hoạt động hằng ngày",
+    "description": "Thói quen sinh hoạt từ sáng đến tối và các động từ tách được.",
+    "icon": "Sun"
+  },
+  {
+    "id": "a1-freizeit",
+    "level": "A1",
+    "order": 13,
+    "nameDe": "Freizeit",
+    "nameVi": "Thời gian rảnh",
+    "description": "Sở thích, thể thao, âm nhạc, đọc sách và giải trí cuối tuần.",
+    "icon": "Music"
+  },
+  {
+    "id": "a1-wetter",
+    "level": "A1",
+    "order": 14,
+    "nameDe": "Wetter",
+    "nameVi": "Thời tiết",
+    "description": "Các hiện tượng thời tiết, nhiệt độ và bốn mùa trong năm.",
+    "icon": "CloudSun"
+  },
+  {
+    "id": "a1-verkehr",
+    "level": "A1",
+    "order": 15,
+    "nameDe": "Verkehrsmittel",
+    "nameVi": "Phương tiện giao thông",
+    "description": "Tàu điện, xe buýt, máy bay, vé tàu và di chuyển công cộng.",
+    "icon": "Train"
+  },
+  {
+    "id": "a1-stadt",
+    "level": "A1",
+    "order": 16,
+    "nameDe": "Stadt",
+    "nameVi": "Thành phố",
+    "description": "Địa điểm công cộng, hỏi đường và chỉ dẫn phương hướng trong thành phố.",
+    "icon": "Building2"
+  },
+  {
+    "id": "a1-restaurant",
+    "level": "A1",
+    "order": 17,
+    "nameDe": "Restaurant",
+    "nameVi": "Nhà hàng",
+    "description": "Gọi món, thực đơn, thanh toán hóa đơn và giao tiếp tại quán ăn.",
+    "icon": "Coffee"
+  },
+  {
+    "id": "a1-uhrzeit",
+    "level": "A1",
+    "order": 18,
+    "nameDe": "Uhrzeit und Datum",
+    "nameVi": "Thời gian và ngày tháng",
+    "description": "Cách nói giờ giấc, các thứ trong tuần, tháng và ngày tháng năm.",
+    "icon": "Clock"
+  },
+  {
+    "id": "a2-reisen",
+    "level": "A2",
+    "order": 1,
+    "nameDe": "Reisen",
+    "nameVi": "Du lịch",
+    "description": "Hành lý, sân bay, hộ chiếu, đặt vé và trải nghiệm chuyến đi.",
+    "icon": "Plane"
+  },
+  {
+    "id": "a2-gesundheit",
+    "level": "A2",
+    "order": 2,
+    "nameDe": "Gesundheit",
+    "nameVi": "Sức khỏe",
+    "description": "Lối sống lành mạnh, dinh dưỡng, bảo hiểm y tế và chăm sóc sức khỏe.",
+    "icon": "HeartPulse"
+  },
+  {
+    "id": "a2-koerper",
+    "level": "A2",
+    "order": 3,
+    "nameDe": "Körper",
+    "nameVi": "Cơ thể",
+    "description": "Các bộ phận cơ thể con người và giác quan.",
+    "icon": "Activity"
+  },
+  {
+    "id": "a2-arztbesuch",
+    "level": "A2",
+    "order": 4,
+    "nameDe": "Arztbesuch",
+    "nameVi": "Khám bệnh",
+    "description": "Triệu chứng bệnh, hiệu thuốc, đơn thuốc và giao tiếp với bác sĩ.",
+    "icon": "Stethoscope"
+  },
+  {
+    "id": "a2-arbeit",
+    "level": "A2",
+    "order": 5,
+    "nameDe": "Arbeit",
+    "nameVi": "Công việc",
+    "description": "Môi trường văn phòng, đồng nghiệp, lương thưởng và nhiệm vụ công việc.",
+    "icon": "Laptop"
+  },
+  {
+    "id": "a2-bewerbung",
+    "level": "A2",
+    "order": 6,
+    "nameDe": "Bewerbung",
+    "nameVi": "Xin việc",
+    "description": "Hồ sơ xin việc, sơ yếu lý lịch (Lebenslauf), phỏng vấn và kỹ năng.",
+    "icon": "FileCheck"
+  },
+  {
+    "id": "a2-wohnungssuche",
+    "level": "A2",
+    "order": 7,
+    "nameDe": "Wohnungssuche",
+    "nameVi": "Tìm nhà",
+    "description": "Thuê căn hộ, tiền đặt cọc, chi phí phụ (Nebenkosten) và hợp đồng thuê.",
+    "icon": "KeyRound"
+  },
+  {
+    "id": "a2-bank-post",
+    "level": "A2",
+    "order": 8,
+    "nameDe": "Bank und Post",
+    "nameVi": "Ngân hàng và bưu điện",
+    "description": "Tài khoản ngân hàng, chuyển khoản, thẻ EC và gửi bưu kiện.",
+    "icon": "Landmark"
+  },
+  {
+    "id": "a2-termine",
+    "level": "A2",
+    "order": 9,
+    "nameDe": "Termine",
+    "nameVi": "Cuộc hẹn",
+    "description": "Đặt lịch hẹn, dời lịch, hủy hẹn lịch sự trong công việc và đời sống.",
+    "icon": "CalendarCheck"
+  },
+  {
+    "id": "a2-persoenlichkeit",
+    "level": "A2",
+    "order": 10,
+    "nameDe": "Persönlichkeit",
+    "nameVi": "Tính cách",
+    "description": "Tính từ miêu tả phẩm chất, tính cách con người và đối lập nghĩa.",
+    "icon": "Sparkles"
+  },
+  {
+    "id": "a2-gefuehle",
+    "level": "A2",
+    "order": 11,
+    "nameDe": "Gefühle",
+    "nameVi": "Cảm xúc",
+    "description": "Diễn đạt niềm vui, nỗi buồn, lo lắng, ngạc nhiên và đồng cảm.",
+    "icon": "Smile"
+  },
+  {
+    "id": "a2-urlaub",
+    "level": "A2",
+    "order": 12,
+    "nameDe": "Urlaub",
+    "nameVi": "Kỳ nghỉ",
+    "description": "Khách sạn, bãi biển, cắm trại, tham quan và nghỉ dưỡng.",
+    "icon": "Palmtree"
+  },
+  {
+    "id": "a2-vergangenheit",
+    "level": "A2",
+    "order": 13,
+    "nameDe": "Vergangenheit",
+    "nameVi": "Những sự kiện đã xảy ra",
+    "description": "Kể lại kỷ niệm, sự kiện trong quá khứ và các mốc thời gian đã qua.",
+    "icon": "History"
+  },
+  {
+    "id": "a2-zukunft",
+    "level": "A2",
+    "order": 14,
+    "nameDe": "Zukunftspläne",
+    "nameVi": "Kế hoạch tương lai",
+    "description": "Mục tiêu học tập, dự định nghề nghiệp, ước mơ và lời hứa.",
+    "icon": "Compass"
+  },
+  {
+    "id": "a2-dienstleistungen",
+    "level": "A2",
+    "order": 15,
+    "nameDe": "Dienstleistungen",
+    "nameVi": "Dịch vụ",
+    "description": "Tiệm cắt tóc, tiệm sửa chữa, giặt ủi, dịch vụ khách hàng.",
+    "icon": "Wrench"
+  },
+  {
+    "id": "a2-probleme",
+    "level": "A2",
+    "order": 16,
+    "nameDe": "Probleme im Alltag",
+    "nameVi": "Các vấn đề thường gặp",
+    "description": "Hỏng hóc thiết bị, thất lạc đồ đạc, trễ tàu, khiếu nại và nhờ giúp đỡ.",
+    "icon": "AlertTriangle"
+  }
+]

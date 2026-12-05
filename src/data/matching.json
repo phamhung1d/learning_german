@@ -1,0 +1,788 @@
+[
+  {
+    "id": "match-a1-01",
+    "level": "A1",
+    "category": "word_meaning",
+    "categoryLabel": "Từ Đức – Nghĩa Việt",
+    "title": "Gia đình và người thân",
+    "instruction": "Nối từ vựng chỉ thành viên gia đình bằng tiếng Đức với nghĩa tiếng Việt tương ứng.",
+    "pairs": [
+      {
+        "id": "match-a1-01-p1",
+        "left": "die Eltern",
+        "leftSub": "Danh từ số nhiều",
+        "right": "Bố mẹ",
+        "explanation": "„die Eltern“ luôn ở dạng số nhiều, chỉ chung cả bố (der Vater) và mẹ (die Mutter)."
+      },
+      {
+        "id": "match-a1-01-p2",
+        "left": "die Geschwister",
+        "leftSub": "Danh từ số nhiều",
+        "right": "Anh chị em ruột",
+        "explanation": "„die Geschwister“ là danh từ tập hợp số nhiều chỉ anh chị em ruột trong nhà."
+      },
+      {
+        "id": "match-a1-01-p3",
+        "left": "der Großvater",
+        "leftSub": "Thân mật: der Opa",
+        "right": "Ông (nội / ngoại)",
+        "explanation": "„der Großvater“ (gọi thân mật là „der Opa“) nghĩa là ông nội hoặc ông ngoại."
+      },
+      {
+        "id": "match-a1-01-p4",
+        "left": "die Tochter",
+        "leftSub": "Số nhiều: die Töchter",
+        "right": "Con gái",
+        "explanation": "„die Tochter“ là con gái của bố mẹ (phân biệt với „das Mädchen“ là cô bé nói chung)."
+      },
+      {
+        "id": "match-a1-01-p5",
+        "left": "der Ehemann",
+        "leftSub": "Số nhiều: die Ehemänner",
+        "right": "Người chồng",
+        "explanation": "„der Ehemann“ (hoặc ngắn gọn „mein Mann“) nghĩa là người chồng."
+      },
+      {
+        "id": "match-a1-01-p6",
+        "left": "die Tante",
+        "leftSub": "Số nhiều: die Tanten",
+        "right": "Cô / Dì / Bác gái",
+        "explanation": "„die Tante“ dùng chung cho chị hoặc em gái của bố/mẹ."
+      }
+    ]
+  },
+  {
+    "id": "match-a1-02",
+    "level": "A1",
+    "category": "word_meaning",
+    "categoryLabel": "Từ Đức – Nghĩa Việt",
+    "title": "Đồ đạc và các phòng trong nhà",
+    "instruction": "Ghép danh từ chỉ không gian và nội thất trong ngôi nhà với nghĩa tiếng Việt chính xác.",
+    "pairs": [
+      {
+        "id": "match-a1-02-p1",
+        "left": "das Wohnzimmer",
+        "leftSub": "wohnen + das Zimmer",
+        "right": "Phòng khách",
+        "explanation": "„das Wohnzimmer“ là phòng sinh hoạt chung / phòng khách của gia đình."
+      },
+      {
+        "id": "match-a1-02-p2",
+        "left": "die Küche",
+        "leftSub": "Số nhiều: die Küchen",
+        "right": "Phòng bếp",
+        "explanation": "„die Küche“ là nhà bếp, nơi nấu nướng hằng ngày."
+      },
+      {
+        "id": "match-a1-02-p3",
+        "left": "der Kühlschrank",
+        "leftSub": "kühl + der Schrank",
+        "right": "Tủ lạnh",
+        "explanation": "Ghép từ „kühl“ (mát lạnh) + „der Schrank“ (cái tủ) = „der Kühlschrank“ (tủ lạnh)."
+      },
+      {
+        "id": "match-a1-02-p4",
+        "left": "das Badezimmer",
+        "leftSub": "Ngắn gọn: das Bad",
+        "right": "Phòng tắm",
+        "explanation": "„das Badezimmer“ (hoặc „das Bad“) là phòng tắm."
+      },
+      {
+        "id": "match-a1-02-p5",
+        "left": "die Waschmaschine",
+        "leftSub": "waschen + die Maschine",
+        "right": "Máy giặt",
+        "explanation": "„waschen“ (giặt) + „die Maschine“ (cỗ máy) tạo thành „die Waschmaschine“ (máy giặt)."
+      },
+      {
+        "id": "match-a1-02-p6",
+        "left": "der Schreibtisch",
+        "leftSub": "schreiben + der Tisch",
+        "right": "Bàn làm việc / bàn học",
+        "explanation": "„schreiben“ (viết) + „der Tisch“ (cái bàn) = „der Schreibtisch“ (bàn viết / bàn làm việc)."
+      }
+    ]
+  },
+  {
+    "id": "match-a2-01",
+    "level": "A2",
+    "category": "word_meaning",
+    "categoryLabel": "Từ Đức – Nghĩa Việt",
+    "title": "Công việc, hồ sơ xin việc và văn phòng",
+    "instruction": "Nối các thuật ngữ tiếng Đức trình độ A2 về công sở và tuyển dụng với nghĩa tiếng Việt.",
+    "pairs": [
+      {
+        "id": "match-a2-01-p1",
+        "left": "die Bewerbung",
+        "leftSub": "Động từ: sich bewerben",
+        "right": "Đơn / Hồ sơ xin việc",
+        "explanation": "„die Bewerbung“ là bộ hồ sơ ứng tuyển gửi đến nhà tuyển dụng."
+      },
+      {
+        "id": "match-a2-01-p2",
+        "left": "der Lebenslauf",
+        "leftSub": "CV cá nhân",
+        "right": "Sơ yếu lý lịch (CV)",
+        "explanation": "„der Lebenslauf“ liệt kê quá trình học tập và kinh nghiệm làm việc của ứng viên."
+      },
+      {
+        "id": "match-a2-01-p3",
+        "left": "das Vorstellungsgespräch",
+        "leftSub": "Phỏng vấn tuyển dụng",
+        "right": "Buổi phỏng vấn xin việc",
+        "explanation": "„das Vorstellungsgespräch“ là buổi gặp mặt phỏng vấn trực tiếp hoặc online khi xin việc."
+      },
+      {
+        "id": "match-a2-01-p4",
+        "left": "das Gehalt",
+        "leftSub": "Số nhiều: die Gehälter",
+        "right": "Tiền lương hằng tháng",
+        "explanation": "„das Gehalt“ là mức lương cố định trả theo tháng cho nhân viên."
+      },
+      {
+        "id": "match-a2-01-p5",
+        "left": "die Überstunden",
+        "leftSub": "Überstunden machen",
+        "right": "Giờ làm thêm / tăng ca",
+        "explanation": "„Überstunden machen“ nghĩa là làm thêm ngoài giờ quy định."
+      },
+      {
+        "id": "match-a2-01-p6",
+        "left": "der Arbeitsvertrag",
+        "leftSub": "den Vertrag unterschreiben",
+        "right": "Hợp đồng lao động",
+        "explanation": "„der Arbeitsvertrag“ là bản hợp đồng lao động ký kết giữa công ty và người lao động."
+      }
+    ]
+  },
+  {
+    "id": "match-a1-03",
+    "level": "A1",
+    "category": "word_image",
+    "categoryLabel": "Từ Đức – Hình ảnh minh họa",
+    "title": "Phương tiện giao thông công cộng & cá nhân",
+    "instruction": "Ghép tên phương tiện giao thông tiếng Đức với biểu tượng và tên gọi tương ứng.",
+    "pairs": [
+      {
+        "id": "match-a1-03-p1",
+        "left": "der Zug",
+        "leftSub": "mit dem Zug fahren",
+        "right": "Tàu hỏa",
+        "rightVisual": "🚂",
+        "explanation": "„der Zug“ (số nhiều: „die Züge“) là tàu hỏa chạy đường sắt."
+      },
+      {
+        "id": "match-a1-03-p2",
+        "left": "das Fahrrad",
+        "leftSub": "mit dem Fahrrad fahren",
+        "right": "Xe đạp",
+        "rightVisual": "🚲",
+        "explanation": "„das Fahrrad“ (nói ngắn gọn: „das Rad“) là phương tiện rất được ưa chuộng tại Đức."
+      },
+      {
+        "id": "match-a1-03-p3",
+        "left": "das Flugzeug",
+        "leftSub": "mit dem Flugzeug fliegen",
+        "right": "Máy bay",
+        "rightVisual": "✈️",
+        "explanation": "„das Flugzeug“ là máy bay, dùng với động từ „fliegen“ (bay)."
+      },
+      {
+        "id": "match-a1-03-p4",
+        "left": "der Bus",
+        "leftSub": "an der Bushaltestelle",
+        "right": "Xe buýt",
+        "rightVisual": "🚌",
+        "explanation": "„der Bus“ là xe buýt công cộng, đón tại „die Bushaltestelle“ (trạm xe buýt)."
+      },
+      {
+        "id": "match-a1-03-p5",
+        "left": "das Schiff",
+        "leftSub": "auf dem Meer / Fluss",
+        "right": "Tàu thủy",
+        "rightVisual": "🚢",
+        "explanation": "„das Schiff“ là tàu thủy di chuyển trên sông hoặc biển."
+      },
+      {
+        "id": "match-a1-03-p6",
+        "left": "das Taxi",
+        "leftSub": "ein Taxi rufen",
+        "right": "Xe taxi",
+        "rightVisual": "🚕",
+        "explanation": "„das Taxi“ mang giống trung; gọi xe taxi là „ein Taxi rufen“ hoặc „ein Taxi nehmen“."
+      }
+    ]
+  },
+  {
+    "id": "match-a1-04",
+    "level": "A1",
+    "category": "word_image",
+    "categoryLabel": "Từ Đức – Hình ảnh minh họa",
+    "title": "Bữa ăn và tiệm bánh Đức",
+    "instruction": "Nối tên món ăn, thức uống quen thuộc tại Đức với hình minh họa phù hợp.",
+    "pairs": [
+      {
+        "id": "match-a1-04-p1",
+        "left": "das Brötchen",
+        "leftSub": "Bánh mì nhỏ giòn ăn sáng",
+        "right": "Bánh mì ổ nhỏ",
+        "rightVisual": "🥖",
+        "explanation": "„das Brötchen“ là ổ bánh mì nhỏ nướng giòn đặc trưng cho bữa sáng của người Đức."
+      },
+      {
+        "id": "match-a1-04-p2",
+        "left": "das Croissant",
+        "leftSub": "zum Kaffee essen",
+        "right": "Bánh sừng bò",
+        "rightVisual": "🥐",
+        "explanation": "„das Croissant“ là bánh sừng bò bơ ngàn lớp thường bán ở mọi Bäckerei."
+      },
+      {
+        "id": "match-a1-04-p3",
+        "left": "der Apfel",
+        "leftSub": "Số nhiều: die Äpfel",
+        "right": "Quả táo",
+        "rightVisual": "🍎",
+        "explanation": "„der Apfel“ là loại trái cây phổ biến nhất ở Đức (dùng làm Apfelsaft, Apfelkuchen)."
+      },
+      {
+        "id": "match-a1-04-p4",
+        "left": "das Ei",
+        "leftSub": "Số nhiều: die Eier",
+        "right": "Quả trứng",
+        "rightVisual": "🥚",
+        "explanation": "„das Frühstücksei“ là trứng luộc dùng vào bữa sáng."
+      },
+      {
+        "id": "match-a1-04-p5",
+        "left": "der Kaffee",
+        "leftSub": "eine Tasse Kaffee",
+        "right": "Cà phê nóng",
+        "rightVisual": "☕",
+        "explanation": "„der Kaffee“ mang giống đực; người Đức thường uống kèm sữa („mit Milch“)."
+      },
+      {
+        "id": "match-a1-04-p6",
+        "left": "die Erdbeere",
+        "leftSub": "Số nhiều: die Erdbeeren",
+        "right": "Quả dâu tây",
+        "rightVisual": "🍓",
+        "explanation": "„die Erdbeere“ là quả dâu tây tươi, nở rộ vào đầu mùa hè tại Đức."
+      }
+    ]
+  },
+  {
+    "id": "match-a2-02",
+    "level": "A2",
+    "category": "word_image",
+    "categoryLabel": "Từ Đức – Hình ảnh minh họa",
+    "title": "Địa điểm công cộng và dịch vụ trong thành phố",
+    "instruction": "Ghép tên các cơ quan, dịch vụ thiết yếu trong đô thị Đức với biểu tượng tương ứng.",
+    "pairs": [
+      {
+        "id": "match-a2-02-p1",
+        "left": "das Krankenhaus",
+        "leftSub": "Notaufnahme & Ärzte",
+        "right": "Bệnh viện",
+        "rightVisual": "🏥",
+        "explanation": "„das Krankenhaus“ là bệnh viện đa khoa điều trị nội trú và cấp cứu."
+      },
+      {
+        "id": "match-a2-02-p2",
+        "left": "die Post",
+        "leftSub": "Pakete & Briefe schicken",
+        "right": "Bưu điện",
+        "rightVisual": "🏣",
+        "explanation": "Tại „die Post“, bạn có thể mua tem (Briefmarken) và gửi thư hoặc bưu kiện (Pakete)."
+      },
+      {
+        "id": "match-a2-02-p3",
+        "left": "die Bank",
+        "leftSub": "Konto & Geldautomat",
+        "right": "Ngân hàng",
+        "rightVisual": "🏦",
+        "explanation": "„die Bank“ (số nhiều: „die Banken“) là nơi mở tài khoản (Girokonto) và rút tiền mặt."
+      },
+      {
+        "id": "match-a2-02-p4",
+        "left": "das Hotel",
+        "leftSub": "übernachten im Urlaub",
+        "right": "Khách sạn",
+        "rightVisual": "🏨",
+        "explanation": "„das Hotel“ là nơi lưu trú qua đêm khi đi du lịch hoặc công tác."
+      },
+      {
+        "id": "match-a2-02-p5",
+        "left": "die Bibliothek",
+        "leftSub": "Bücher ausleihen",
+        "right": "Thư viện",
+        "rightVisual": "📚",
+        "explanation": "„die Bibliothek“ (hoặc „die Bücherei“) là thư viện để đọc và mượn sách (phân biệt với „Buchhandlung“ là hiệu sách!)."
+      },
+      {
+        "id": "match-a2-02-p6",
+        "left": "die Apotheke",
+        "leftSub": "Medikamente kaufen",
+        "right": "Hiệu thuốc tây",
+        "rightVisual": "💊",
+        "explanation": "„die Apotheke“ có biểu tượng chữ A màu đỏ đặc trưng ở Đức, chuyên bán thuốc theo đơn và không kê đơn."
+      }
+    ]
+  },
+  {
+    "id": "match-a1-05",
+    "level": "A1",
+    "category": "noun_article",
+    "categoryLabel": "Danh từ – Mạo từ",
+    "title": "Quy tắc vàng nhận biết giống der – die – das (A1)",
+    "instruction": "Ghép từng danh từ có dấu hiệu nhận biết với đúng mạo từ và quy tắc ngữ pháp tương ứng.",
+    "pairs": [
+      {
+        "id": "match-a1-05-p1",
+        "left": "___ Mädchen",
+        "leftSub": "Cô bé (hậu tố giảm nhẹ -chen)",
+        "right": "das (mọi danh từ đuôi -chen luôn giống trung)",
+        "explanation": "Dù mang nghĩa „cô bé“, mọi danh từ có hậu tố giảm nhẹ „-chen“ hoặc „-lein“ luôn mang giống trung: das Mädchen, das Brötchen."
+      },
+      {
+        "id": "match-a1-05-p2",
+        "left": "___ Zeitung",
+        "leftSub": "Tờ báo (hậu tố -ung)",
+        "right": "die (mọi danh từ đuôi -ung luôn giống cái)",
+        "explanation": "100% danh từ tận cùng bằng „-ung“ mang giống cái (die Zeitung, die Wohnung, die Übung)."
+      },
+      {
+        "id": "match-a1-05-p3",
+        "left": "___ Lehrer",
+        "leftSub": "Thầy giáo (chỉ người nam đuôi -er)",
+        "right": "der (nghề nghiệp nam giới đuôi -er giống đực)",
+        "explanation": "Danh từ chỉ nghề nghiệp/người nam giới đuôi „-er“ mang giống đực: der Lehrer (nữ giới thêm -in: die Lehrerin)."
+      },
+      {
+        "id": "match-a1-05-p4",
+        "left": "___ Sommer",
+        "leftSub": "Mùa hè (tên mùa trong năm)",
+        "right": "der (các thứ, tháng và mùa trong năm giống đực)",
+        "explanation": "Các ngày trong tuần (der Montag), các tháng (der Mai) và bốn mùa (der Frühling, Sommer, Herbst, Winter) đều dùng mạo từ „der“."
+      },
+      {
+        "id": "match-a1-05-p5",
+        "left": "___ Essen",
+        "leftSub": "Việc ăn / Món ăn (từ động từ essen)",
+        "right": "das (động từ nguyên thể viết hoa làm danh từ)",
+        "explanation": "Khi động từ nguyên thể được danh từ hóa (essen -> das Essen, lesen -> das Lesen), từ đó luôn mang mạo từ „das“."
+      },
+      {
+        "id": "match-a1-05-p6",
+        "left": "___ Kinder",
+        "leftSub": "Những đứa trẻ (số nhiều của das Kind)",
+        "right": "die (mọi danh từ ở số nhiều Nominativ đều dùng die)",
+        "explanation": "Ở cách Nominativ và Akkusativ, bất kể số ít là der/die/das, khi chuyển sang số nhiều mạo từ xác định luôn là „die“."
+      }
+    ]
+  },
+  {
+    "id": "match-a2-03",
+    "level": "A2",
+    "category": "noun_article",
+    "categoryLabel": "Danh từ – Mạo từ",
+    "title": "Mạo từ của danh từ ghép và hậu tố nâng cao (A2)",
+    "instruction": "Xác định đúng mạo từ dựa trên hậu tố danh từ hoặc từ gốc đứng cuối trong danh từ ghép tiếng Đức.",
+    "pairs": [
+      {
+        "id": "match-a2-03-p1",
+        "left": "___ Gesundheit",
+        "leftSub": "Sức khỏe (hậu tố -heit)",
+        "right": "die (danh từ trừu tượng đuôi -heit / -keit giống cái)",
+        "explanation": "Mọi danh từ kết thúc bằng „-heit“ hoặc „-keit“ luôn mang giống cái: die Gesundheit, die Möglichkeit, die Freiheit."
+      },
+      {
+        "id": "match-a2-03-p2",
+        "left": "___ Hauptbahnhof",
+        "leftSub": "die Bahn + der Hof (từ cuối quyết định)",
+        "right": "der (danh từ ghép ăn theo từ cuối der Hof)",
+        "explanation": "Trong danh từ ghép tiếng Đức, từ thành phần đứng CUỐI CÙNG quyết định mạo từ: der Hof -> der Bahnhof -> der Hauptbahnhof."
+      },
+      {
+        "id": "match-a2-03-p3",
+        "left": "___ Zentrum",
+        "leftSub": "Trung tâm (từ mượn đuôi -um)",
+        "right": "das (danh từ gốc ngoại đuôi -um thường giống trung)",
+        "explanation": "Các danh từ đuôi „-um“ như das Zentrum, das Museum, das Studium, das Datum mang giống trung."
+      },
+      {
+        "id": "match-a2-03-p4",
+        "left": "___ Freundschaft",
+        "leftSub": "Tình bạn (hậu tố -schaft)",
+        "right": "die (mọi danh từ đuôi -schaft luôn giống cái)",
+        "explanation": "Hậu tố „-schaft“ luôn đi với mạo từ giống cái „die“: die Freundschaft, die Mannschaft, die Wissenschaft."
+      },
+      {
+        "id": "match-a2-03-p5",
+        "left": "___ Kühlschrank",
+        "leftSub": "kühl + der Schrank",
+        "right": "der (danh từ ghép ăn theo từ cuối der Schrank)",
+        "explanation": "Vì „der Schrank“ (cái tủ) là giống đực nên mọi loại tủ ghép với nó đều là giống đực: der Kühlschrank, der Kleiderschrank."
+      },
+      {
+        "id": "match-a2-03-p6",
+        "left": "___ Schlafzimmer",
+        "leftSub": "schlafen + das Zimmer",
+        "right": "das (danh từ ghép ăn theo từ cuối das Zimmer)",
+        "explanation": "Vì „das Zimmer“ (căn phòng) là giống trung nên das Schlafzimmer, das Wohnzimmer, das Badezimmer đều mang giống trung."
+      }
+    ]
+  },
+  {
+    "id": "match-a1-06",
+    "level": "A1",
+    "category": "qa_pair",
+    "categoryLabel": "Câu hỏi – Câu trả lời",
+    "title": "Hỏi đáp làm quen lần đầu gặp mặt",
+    "instruction": "Nối mỗi câu hỏi W-Frage / Ja-Nein-Frage ở cột trái với câu trả lời tự nhiên nhất ở cột phải.",
+    "pairs": [
+      {
+        "id": "match-a1-06-p1",
+        "left": "Wie heißen Sie?",
+        "leftSub": "Hỏi tên lịch sự",
+        "right": "Mein Name ist Anna Müller.",
+        "explanation": "„Wie heißen Sie?“ hỏi họ tên trang trọng; trả lời bằng „Ich heiße...“ hoặc „Mein Name ist...“."
+      },
+      {
+        "id": "match-a1-06-p2",
+        "left": "Woher kommst du?",
+        "leftSub": "Hỏi quê quán / xuất xứ",
+        "right": "Ich komme aus Vietnam.",
+        "explanation": "Từ để hỏi „Woher“ (từ đâu tới) luôn đi đôi với giới từ „aus“ trong câu trả lời."
+      },
+      {
+        "id": "match-a1-06-p3",
+        "left": "Wo wohnen Sie jetzt?",
+        "leftSub": "Hỏi nơi cư trú hiện tại",
+        "right": "Ich wohne in Frankfurt am Main.",
+        "explanation": "„Wo“ hỏi địa điểm tĩnh đang sống/làm việc, trả lời bằng giới từ „in“ + tên thành phố."
+      },
+      {
+        "id": "match-a1-06-p4",
+        "left": "Was machst du beruflich?",
+        "leftSub": "Hỏi nghề nghiệp",
+        "right": "Ich arbeite als Krankenpfleger.",
+        "explanation": "Khi nói làm nghề gì, tiếng Đức dùng „Ich bin + nghề“ hoặc „Ich arbeite als + nghề“ (không có mạo từ)."
+      },
+      {
+        "id": "match-a1-06-p5",
+        "left": "Wie geht es Ihnen heute?",
+        "leftSub": "Hỏi thăm sức khỏe trang trọng",
+        "right": "Danke, sehr gut! Und Ihnen?",
+        "explanation": "Với câu hỏi trang trọng „Wie geht es Ihnen?“, đáp lại lịch sự là „Danke, gut! Und Ihnen?“."
+      },
+      {
+        "id": "match-a1-06-p6",
+        "left": "Sprichst du auch Englisch?",
+        "leftSub": "Câu hỏi Có/Không",
+        "right": "Ja, fließend Englisch und ein bisschen Deutsch.",
+        "explanation": "Câu hỏi đảo động từ lên đầu (Ja/Nein-Frage) được trả lời bằng „Ja“ hoặc „Nein“."
+      }
+    ]
+  },
+  {
+    "id": "match-a2-04",
+    "level": "A2",
+    "category": "qa_pair",
+    "categoryLabel": "Câu hỏi – Câu trả lời",
+    "title": "Giao tiếp tại nhà ga, quầy vé và khách sạn",
+    "instruction": "Ghép câu hỏi của hành khách / lễ tân với câu trả lời phù hợp trong tình huống du lịch ở Đức.",
+    "pairs": [
+      {
+        "id": "match-a2-04-p1",
+        "left": "Wann fährt der nächste Zug nach Köln ab?",
+        "leftSub": "Hỏi giờ tàu chạy",
+        "right": "Um 14 Uhr 12 von Gleis 4.",
+        "explanation": "„Wann fährt ... ab?“ hỏi thời gian khởi hành và đường ray (Gleis)."
+      },
+      {
+        "id": "match-a2-04-p2",
+        "left": "Muss ich unterwegs umsteigen?",
+        "leftSub": "Hỏi về việc đổi tàu",
+        "right": "Nein, das ist eine Direktverbindung.",
+        "explanation": "„umsteigen“ là chuyển tàu/xe; „Direktverbindung“ nghĩa là chuyến đi thẳng không cần đổi tàu."
+      },
+      {
+        "id": "match-a2-04-p3",
+        "left": "Möchten Sie einfache Fahrt oder Hin- und Rückfahrt?",
+        "leftSub": "Vé một chiều hay khứ hồi",
+        "right": "Bitte einmal Hin- und Rückfahrt zweiter Klasse.",
+        "explanation": "„einfache Fahrt“ là vé một chiều, còn „Hin- und Rückfahrt“ là vé khứ hồi hai chiều."
+      },
+      {
+        "id": "match-a2-04-p4",
+        "left": "Wie lange bleiben Sie in unserem Hotel?",
+        "leftSub": "Hỏi thời lượng lưu trú",
+        "right": "Drei Nächte, bis zum Sonntagmorgen.",
+        "explanation": "„Wie lange“ hỏi khoảng thời gian kéo dài bao lâu."
+      },
+      {
+        "id": "match-a2-04-p5",
+        "left": "Ist das Frühstück im Zimmerpreis inbegriffen?",
+        "leftSub": "Hỏi về bữa sáng kèm theo",
+        "right": "Ja, das Frühstücksbuffet ist inklusive.",
+        "explanation": "„inbegriffen“ hoặc „inklusive“ đều có nghĩa là đã bao gồm trong giá phòng."
+      },
+      {
+        "id": "match-a2-04-p6",
+        "left": "Wie lautet das WLAN-Passwort im Zimmer?",
+        "leftSub": "Hỏi mật khẩu Wi-Fi",
+        "right": "Es steht hier unten auf Ihrer Zimmerkarte.",
+        "explanation": "Ở Đức, Wi-Fi được gọi là „das WLAN“ (đọc là [ve-lan])."
+      }
+    ]
+  },
+  {
+    "id": "match-a2-05",
+    "level": "A2",
+    "category": "qa_pair",
+    "categoryLabel": "Câu hỏi – Câu trả lời",
+    "title": "Khám bệnh và lời khuyên của bác sĩ",
+    "instruction": "Nối câu hỏi của bác sĩ hoặc dược sĩ với câu trả lời đúng của bệnh nhân.",
+    "pairs": [
+      {
+        "id": "match-a2-05-p1",
+        "left": "Was fehlt Ihnen denn?",
+        "leftSub": "Bác sĩ hỏi triệu chứng",
+        "right": "Mir tut der Kopf weh und ich habe Fieber.",
+        "explanation": "„Was fehlt Ihnen?“ là câu hỏi kinh điển của bác sĩ Đức (= Anh/chị bị đau hay khó chịu ở đâu?)."
+      },
+      {
+        "id": "match-a2-05-p2",
+        "left": "Seit wann haben Sie diese Beschwerden?",
+        "leftSub": "Hỏi triệu chứng bắt đầu từ bao giờ",
+        "right": "Schon seit vorgestern Abend.",
+        "explanation": "Câu hỏi bắt đầu bằng „Seit wann“ (từ bao giờ) luôn được trả lời với giới từ „seit“."
+      },
+      {
+        "id": "match-a2-05-p3",
+        "left": "Wie oft soll ich den Hustensaft nehmen?",
+        "leftSub": "Hỏi liều dùng thuốc ho",
+        "right": "Dreimal täglich einen Löffel nach dem Essen.",
+        "explanation": "„Wie oft“ hỏi tần suất; „dreimal täglich nach dem Essen“ = ngày 3 lần sau bữa ăn."
+      },
+      {
+        "id": "match-a2-05-p4",
+        "left": "Sind Sie gegen bestimmte Medikamente allergisch?",
+        "leftSub": "Hỏi tiền sử dị ứng thuốc",
+        "right": "Nein, ich habe zum Glück keine Allergien.",
+        "explanation": "„allergisch gegen + Akkusativ“ nghĩa là bị dị ứng với chất/thuốc gì."
+      },
+      {
+        "id": "match-a2-05-p5",
+        "left": "Darf ich morgen wieder Sport treiben?",
+        "leftSub": "Xin phép vận động thể thao",
+        "right": "Nein, Sie sollten sich mindestens drei Tage ausruhen.",
+        "explanation": "„sich ausruhen“ nghĩa là nghỉ ngơi tĩnh dưỡng; „sollten“ diễn tả lời khuyên của bác sĩ."
+      },
+      {
+        "id": "match-a2-05-p6",
+        "left": "Brauchen Sie eine Bescheinigung für den Arbeitgeber?",
+        "leftSub": "Hỏi về giấy nghỉ ốm nộp công ty",
+        "right": "Ja, bitte schreiben Sie mich bis Freitag krank.",
+        "explanation": "„jemanden krankschreiben“ nghĩa là bác sĩ cấp giấy chứng nhận nghỉ ốm cho ai."
+      }
+    ]
+  },
+  {
+    "id": "match-a1-07",
+    "level": "A1",
+    "category": "verb_conjugation",
+    "categoryLabel": "Động từ – Chia ngôi",
+    "title": "Chia động từ bất quy tắc và đổi nguyên âm ở Präsens (A1)",
+    "instruction": "Ghép cặp Chủ ngữ + Động từ nguyên thể với dạng chia đúng ở thì hiện tại đơn (Präsens).",
+    "pairs": [
+      {
+        "id": "match-a1-07-p1",
+        "left": "du + sprechen",
+        "leftSub": "Đổi nguyên âm e -> i",
+        "right": "sprichst",
+        "explanation": "Động từ mạnh „sprechen“ đổi nguyên âm gốc e -> i ở ngôi „du“ (du sprichst) và „er/sie/es“ (spricht)."
+      },
+      {
+        "id": "match-a1-07-p2",
+        "left": "er + fahren",
+        "leftSub": "Đổi nguyên âm a -> ä",
+        "right": "fährt",
+        "explanation": "Động từ „fahren“ thêm Umlaut a -> ä ở ngôi thứ 2 và thứ 3 số ít: du fährst, er/sie/es fährt."
+      },
+      {
+        "id": "match-a1-07-p3",
+        "left": "ihr + sein",
+        "leftSub": "Động từ bất quy tắc đặc biệt",
+        "right": "seid",
+        "explanation": "Bảng chia „sein“ cần thuộc lòng: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind."
+      },
+      {
+        "id": "match-a1-07-p4",
+        "left": "du + lesen",
+        "leftSub": "Đổi nguyên âm e -> ie",
+        "right": "liest",
+        "explanation": "„lesen“ đổi e -> ie; vì gốc đã có -s nên ngôi „du“ chỉ thêm -t (du liest, giống hệt er liest!)."
+      },
+      {
+        "id": "match-a1-07-p5",
+        "left": "ich + möchten",
+        "leftSub": "Thức giả định lịch sự của mögen",
+        "right": "möchte",
+        "explanation": "Ở ngôi „ich“ và „er/sie/es“, „möchte“ giữ nguyên đuôi -e: ich möchte, er möchte."
+      },
+      {
+        "id": "match-a1-07-p6",
+        "left": "er + haben",
+        "leftSub": "Bỏ -b ở ngôi du và er/sie/es",
+        "right": "hat",
+        "explanation": "Động từ „haben“ lược bỏ phụ âm b ở ngôi số ít: du hast, er/sie/es hat."
+      }
+    ]
+  },
+  {
+    "id": "match-a2-06",
+    "level": "A2",
+    "category": "verb_conjugation",
+    "categoryLabel": "Động từ – Chia ngôi",
+    "title": "Quá khứ phân từ II (Partizip II) & trợ động từ Perfekt (A2)",
+    "instruction": "Ghép cụm Chủ ngữ + Động từ nguyên thể với dạng chia hoàn chỉnh ở thì quá khứ Perfekt.",
+    "pairs": [
+      {
+        "id": "match-a2-06-p1",
+        "left": "ich + nach Berlin fahren",
+        "leftSub": "Động từ di chuyển -> trợ động từ sein",
+        "right": "bin ... gefahren",
+        "explanation": "„fahren“ chỉ sự di chuyển thay đổi vị trí nên dùng trợ động từ „sein“ + bất quy tắc „gefahren“."
+      },
+      {
+        "id": "match-a2-06-p2",
+        "left": "wir + früh aufstehen",
+        "leftSub": "Thay đổi trạng thái + động từ tách",
+        "right": "sind ... aufgestanden",
+        "explanation": "„aufstehen“ vừa là động từ tách (ge chen giữa: auf-ge-standen), vừa chỉ chuyển đổi trạng thái nên đi với „sein“."
+      },
+      {
+        "id": "match-a2-06-p3",
+        "left": "du + einen Brief schreiben",
+        "leftSub": "Ngoại động từ bất quy tắc -> haben",
+        "right": "hast ... geschrieben",
+        "explanation": "„schreiben“ có tân ngữ trực tiếp nên đi với „haben“, biến đổi nguyên âm ei -> ie: „geschrieben“."
+      },
+      {
+        "id": "match-a2-06-p4",
+        "left": "er + im Hotel übernachten",
+        "leftSub": "Tiền tố không tách über- (không thêm ge-)",
+        "right": "hat ... übernachtet",
+        "explanation": "Động từ mang tiền tố không tách (be-, emp-, ent-, er-, ge-, ver-, zer-, über-) KHÔNG thêm „ge-“ ở Partizip II."
+      },
+      {
+        "id": "match-a2-06-p5",
+        "left": "sie (cô ấy) + Medizin studieren",
+        "leftSub": "Động từ đuôi -ieren (không thêm ge-)",
+        "right": "hat ... studiert",
+        "explanation": "Mọi động từ tận cùng bằng „-ieren“ tạo Partizip II bằng đuôi „-iert“ và không bao giờ có „ge-“."
+      },
+      {
+        "id": "match-a2-06-p6",
+        "left": "ihr + zu Hause bleiben",
+        "leftSub": "Ngoại lệ đặc biệt luôn đi với sein",
+        "right": "seid ... geblieben",
+        "explanation": "Dù mang nghĩa „ở lại“, hai động từ „sein“ và „bleiben“ luôn dùng trợ động từ „sein“ ở thì Perfekt!"
+      }
+    ]
+  },
+  {
+    "id": "match-a1-08",
+    "level": "A1",
+    "category": "antonym",
+    "categoryLabel": "Từ trái nghĩa (Gegenteile)",
+    "title": "Cặp tính từ đối lập cơ bản trong đời sống (A1)",
+    "instruction": "Ghép mỗi tính từ tiếng Đức ở cột trái với từ trái nghĩa (Gegenteil) của nó ở cột phải.",
+    "pairs": [
+      {
+        "id": "match-a1-08-p1",
+        "left": "groß (to, lớn, cao)",
+        "right": "klein (nhỏ, thấp)",
+        "explanation": "„groß“ ↔ „klein“ dùng để miêu tả kích thước đồ vật hoặc chiều cao con người."
+      },
+      {
+        "id": "match-a1-08-p2",
+        "left": "teuer (đắt đỏ)",
+        "right": "billig / günstig (rẻ, phải chăng)",
+        "explanation": "Khi mua sắm, trái nghĩa với „teuer“ (đắt) là „günstig“ (giá tốt/phải chăng) hoặc „billig“ (rẻ)."
+      },
+      {
+        "id": "match-a1-08-p3",
+        "left": "schnell (nhanh)",
+        "right": "langsam (chậm)",
+        "explanation": "Ví dụ: „Der ICE fährt schnell, aber der Regionalbus fährt langsam.“"
+      },
+      {
+        "id": "match-a1-08-p4",
+        "left": "hell (sáng sủa)",
+        "right": "dunkel (tối)",
+        "explanation": "Thường dùng để miêu tả căn phòng („ein helles Zimmer“) hoặc trời tối („es wird dunkel“)."
+      },
+      {
+        "id": "match-a1-08-p5",
+        "left": "laut (ồn ào, to tiếng)",
+        "right": "leise (yên tĩnh, khẽ)",
+        "explanation": "„Bitte seien Sie leise!“ = Xin vui lòng giữ trật tự / nói nhỏ!"
+      },
+      {
+        "id": "match-a1-08-p6",
+        "left": "voll (đầy, đông kín)",
+        "right": "leer (trống rỗng, vắng)",
+        "explanation": "„Der Bus ist voll“ (xe buýt đông kín) ↔ „Die Flasche ist leer“ (cái chai rỗng không)."
+      }
+    ]
+  },
+  {
+    "id": "match-a2-07",
+    "level": "A2",
+    "category": "antonym",
+    "categoryLabel": "Từ trái nghĩa (Gegenteile)",
+    "title": "Tính cách, cảm xúc và trạng thái trái ngược (A2)",
+    "instruction": "Nối các từ vựng trình độ A2 về tính cách và trạng thái với từ mang nghĩa trái ngược.",
+    "pairs": [
+      {
+        "id": "match-a2-07-p1",
+        "left": "fleißig (chăm chỉ, siêng năng)",
+        "right": "faul (lười biếng)",
+        "explanation": "Cặp tính từ miêu tả thái độ học tập và làm việc: „fleißig“ ↔ „faul“."
+      },
+      {
+        "id": "match-a2-07-p2",
+        "left": "höflich (lịch sự, lễ phép)",
+        "right": "unhöflich (bất lịch sự)",
+        "explanation": "Nhiều tính từ tiếng Đức tạo nghĩa đối lập bằng tiền tố phủ định „un-“: höflich ↔ unhöflich."
+      },
+      {
+        "id": "match-a2-07-p3",
+        "left": "spannend (hấp dẫn, kịch tính)",
+        "right": "langweilig (nhàm chán)",
+        "explanation": "Dùng khi nhận xét sách, phim hoặc chuyến đi: „ein spannender Film“ ↔ „ein langweiliger Film“."
+      },
+      {
+        "id": "match-a2-07-p4",
+        "left": "zufrieden (hài lòng)",
+        "right": "unzufrieden (không hài lòng)",
+        "explanation": "Đi với giới từ „mit“: „Ich bin mit der neuen Wohnung sehr zufrieden.“"
+      },
+      {
+        "id": "match-a2-07-p5",
+        "left": "mutig (dũng cảm, mạnh dạn)",
+        "right": "ängstlich (nhút nhát, hay lo sợ)",
+        "explanation": "„mutig“ (từ danh từ der Mut) trái nghĩa với „ängstlich“ (từ danh từ die Angst)."
+      },
+      {
+        "id": "match-a2-07-p6",
+        "left": "erlaubt (được phép)",
+        "right": "verboten (bị cấm)",
+        "explanation": "Rất hay xuất hiện trên biển báo ở Đức: „Rauchen verboten!“ ↔ „Parken erlaubt!“"
+      }
+    ]
+  }
+]

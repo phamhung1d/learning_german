@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "read-a1-01",
+    "level": "A1",
+    "theme": "Giới thiệu bản thân",
+    "format": "story",
+    "titleDe": "Hallo! Ich bin Mai aus Vietnam",
+    "titleVi": "Xin chào! Mình là Mai đến từ Việt Nam",
+    "contentDe": [
+      "Hallo! Mein Name ist Mai Tran und ich bin 22 Jahre alt. Ich komme aus Ho-Chi-Minh-Stadt in Vietnam.",
+      "Seit drei Monaten lebe ich in Leipzig und besuche jeden Vormittag einen Deutschkurs an der Volkshochschule.",
+      "Ich wohne in einer kleinen Wohngemeinschaft (WG) mit zwei netten Studentinnen aus Spanien und Deutschland.",
+      "In meiner Freizeit koche ich gern vietnamesische Suppe, höre Musik und fahre mit dem Fahrrad durch den Park."
+    ],
+    "translationVi": [
+      "Xin chào! Tên mình là Trần Mai và mình 22 tuổi. Mình đến từ Thành phố Hồ Chí Minh ở Việt Nam.",
+      "Từ ba tháng nay mình sống ở Leipzig và mỗi buổi sáng đều tham gia một khóa học tiếng Đức tại trường đại học dân lập (Volkshochschule).",
+      "Mình sống trong một căn hộ ở ghép nhỏ (WG) cùng hai nữ sinh viên thân thiện đến từ Tây Ban Nha và Đức.",
+      "Vào thời gian rảnh, mình thích nấu phở/súp Việt Nam, nghe nhạc và đạp xe dạo quanh công viên."
+    ],
+    "newWords": [
+      {
+        "word": "seit + Dativ",
+        "meaning": "kể từ (mốc/khoảng thời gian kéo dài đến hiện tại)",
+        "note": "seit drei Monaten = từ 3 tháng nay"
+      },
+      {
+        "word": "der Vormittag",
+        "meaning": "buổi sáng (khoảng 9h–12h trưa)"
+      },
+      {
+        "word": "die Volkshochschule (VHS)",
+        "meaning": "trung tâm giáo dục thường xuyên / đại học dân lập ở Đức"
+      },
+      {
+        "word": "die Wohngemeinschaft (WG)",
+        "meaning": "nhà / căn hộ ở ghép của sinh viên",
+        "note": "Viết tắt cực kỳ phổ biến là die WG"
+      },
+      {
+        "word": "die Freizeit",
+        "meaning": "thời gian rảnh rỗi",
+        "note": "in meiner Freizeit = vào lúc rảnh của tôi"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a1-01-q1",
+        "question": "Mai đã sống ở thành phố Leipzig được bao lâu?",
+        "options": [
+          "Ba tuần",
+          "Ba tháng",
+          "Hai năm",
+          "Mười hai tháng"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 2 viết rõ: „Seit drei Monaten lebe ich in Leipzig“ (Từ 3 tháng nay mình sống ở Leipzig)."
+      },
+      {
+        "id": "read-a1-01-q2",
+        "question": "Mai đi học tiếng Đức vào thời điểm nào trong ngày?",
+        "options": [
+          "Mỗi buổi tối",
+          "Chỉ vào cuối tuần",
+          "Mỗi buổi sáng (jeden Vormittag)",
+          "Chiều thứ Ba và thứ Năm"
+        ],
+        "correctIndex": 2,
+        "explanation": "Mai viết: „besuche jeden Vormittag einen Deutschkurs“ (học tiếng Đức mỗi buổi sáng)."
+      },
+      {
+        "id": "read-a1-01-q3",
+        "question": "Mai đang sống cùng với ai ở Leipzig?",
+        "options": [
+          "Sống một mình trong ký túc xá",
+          "Sống cùng bố mẹ và em trai",
+          "Ở ghép cùng hai nữ sinh viên người Tây Ban Nha và Đức",
+          "Ở nhà của một gia đình bản xứ người Áo"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đoạn 3 nêu: „in einer kleinen Wohngemeinschaft (WG) mit zwei netten Studentinnen aus Spanien und Deutschland.“"
+      },
+      {
+        "id": "read-a1-01-q4",
+        "question": "Hoạt động nào KHÔNG được Mai nhắc đến trong thời gian rảnh?",
+        "options": [
+          "Nấu món súp Việt Nam",
+          "Nghe nhạc",
+          "Đạp xe qua công viên",
+          "Chơi quần vợt ở câu lạc bộ"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mai thích nấu súp Việt, nghe nhạc và đạp xe qua công viên; không nhắc đến chơi quần vợt."
+      }
+    ]
+  },
+  {
+    "id": "read-a1-02",
+    "level": "A1",
+    "theme": "Gia đình",
+    "format": "article",
+    "titleDe": "Meine große Familie in Hamburg",
+    "titleVi": "Đại gia đình của tôi ở Hamburg",
+    "contentDe": [
+      "Ich heiße Markus Schneider und bin verheiratet. Meine Frau heißt Julia und arbeitet als Architektin in einem Büro.",
+      "Wir haben zwei Kinder: Unser Sohn Paul ist acht Jahre alt und geht in die Grundschule. Unsere Tochter Mia ist vier Jahre alt und geht in den Kindergarten.",
+      "Meine Eltern wohnen zum Glück nicht weit von uns. Mein Vater ist schon Rentner und kocht sehr gut.",
+      "Am Sonntagmittag kommen Oma und Opa oft zu uns, und wir essen alle zusammen Kuchen im Garten."
+    ],
+    "translationVi": [
+      "Tôi tên là Markus Schneider và đã kết hôn. Vợ tôi tên là Julia và làm kiến trúc sư tại một văn phòng.",
+      "Chúng tôi có hai người con: Con trai Paul tám tuổi, đang học tiểu học. Con gái Mia bốn tuổi, đang đi mẫu giáo.",
+      "Bố mẹ tôi may mắn sống không xa chúng tôi. Bố tôi đã nghỉ hưu và nấu ăn rất ngon.",
+      "Vào trưa Chủ nhật, ông bà thường sang nhà chúng tôi và cả nhà cùng nhau ăn bánh ngọt ngoài vườn."
+    ],
+    "newWords": [
+      {
+        "word": "verheiratet",
+        "meaning": "đã kết hôn",
+        "note": "Trái nghĩa: ledig (độc thân)"
+      },
+      {
+        "word": "die Architektin",
+        "meaning": "nữ kiến trúc sư"
+      },
+      {
+        "word": "die Grundschule",
+        "meaning": "trường tiểu học (từ lớp 1 đến lớp 4 ở Đức)"
+      },
+      {
+        "word": "der Kindergarten",
+        "meaning": "trường mẫu giáo"
+      },
+      {
+        "word": "der Rentner",
+        "meaning": "người nghỉ hưu (nam)",
+        "note": "Nữ nghỉ hưu: die Rentnerin"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a1-02-q1",
+        "question": "Nghề nghiệp của Julia – vợ anh Markus – là gì?",
+        "options": [
+          "Giáo viên tiểu học",
+          "Nữ kiến trúc sư",
+          "Y tá bệnh viện",
+          "Đầu bếp nhà hàng"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 1 viết: „Meine Frau heißt Julia und arbeitet als Architektin.“"
+      },
+      {
+        "id": "read-a1-02-q2",
+        "question": "Bé Mia năm nay mấy tuổi và đang học ở đâu?",
+        "options": [
+          "8 tuổi, học trường tiểu học",
+          "6 tuổi, học lớp một",
+          "4 tuổi, đi học mẫu giáo",
+          "2 tuổi, ở nhà với ông bà"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đoạn 2 viết: „Unsere Tochter Mia ist vier Jahre alt und geht in den Kindergarten.“"
+      },
+      {
+        "id": "read-a1-02-q3",
+        "question": "Thông tin nào đúng về bố của Markus?",
+        "options": [
+          "Ông vẫn đang làm việc ở văn phòng",
+          "Ông sống ở một đất nước khác rất xa",
+          "Ông đã nghỉ hưu và nấu ăn rất ngon",
+          "Ông không biết nấu ăn"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đoạn 3 nêu rõ: „Mein Vater ist schon Rentner und kocht sehr gut.“"
+      },
+      {
+        "id": "read-a1-02-q4",
+        "question": "Cả gia đình thường làm gì vào trưa Chủ nhật?",
+        "options": [
+          "Đi xem phim ở rạp",
+          "Ông bà sang chơi và cả nhà ăn bánh ngọt trong vườn",
+          "Lái xe đi biển",
+          "Đi ăn tối tại nhà hàng Ý"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 4 viết: „Am Sonntagmittag kommen Oma und Opa oft zu uns, und wir essen alle zusammen Kuchen im Garten.“"
+      }
+    ]
+  },
+  {
+    "id": "read-a1-03",
+    "level": "A1",
+    "theme": "Một ngày của tôi",
+    "format": "story",
+    "titleDe": "Ein normaler Arbeitstag von Elena",
+    "titleVi": "Một ngày làm việc bình thường của Elena",
+    "contentDe": [
+      "Mein Wecker klingelt jeden Morgen um sechs Uhr. Ich stehe schnell auf, dusche und frühstücke ein Müsli mit Joghurt und Obst.",
+      "Um Viertel nach sieben gehe ich aus dem Haus und nehme die Straßenbahn ins Krankenhaus. Ich arbeite dort als Krankenschwester.",
+      "Mittags um zwölf Uhr mache ich dreißig Minuten Pause in der Kantine mit meinen Kolleginnen.",
+      "Um sechzehn Uhr habe ich Feierabend. Auf dem Heimweg kaufe ich im Supermarkt ein, und um zweiundzwanzig Uhr gehe ich schlafen."
+    ],
+    "translationVi": [
+      "Đồng hồ báo thức của tôi reo vào 6 giờ mỗi sáng. Tôi dậy nhanh, tắm vòi sen và ăn sáng với ngũ cốc, sữa chua và trái cây.",
+      "Lúc 7 giờ 15 phút tôi ra khỏi nhà và bắt tàu điện mặt đất đến bệnh viện. Tôi làm y tá ở đó.",
+      "Buổi trưa lúc 12 giờ tôi nghỉ giải lao 30 phút tại căng-tin cùng các nữ đồng nghiệp.",
+      "Lúc 16 giờ tôi tan ca. Trên đường về nhà tôi ghé siêu thị mua đồ, và lúc 22 giờ tôi đi ngủ."
+    ],
+    "newWords": [
+      {
+        "word": "der Wecker klingelt",
+        "meaning": "đồng hồ báo thức reo"
+      },
+      {
+        "word": "die Straßenbahn",
+        "meaning": "tàu điện mặt đất (Tram)"
+      },
+      {
+        "word": "die Krankenschwester",
+        "meaning": "nữ y tá / điều dưỡng"
+      },
+      {
+        "word": "der Feierabend",
+        "meaning": "giờ tan làm / thời gian nghỉ ngơi sau giờ làm",
+        "note": "Feierabend haben = hết giờ làm việc"
+      },
+      {
+        "word": "der Heimweg",
+        "meaning": "đường về nhà",
+        "note": "auf dem Heimweg = trên đường về nhà"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a1-03-q1",
+        "question": "Elena rời khỏi nhà đi làm lúc mấy giờ?",
+        "options": [
+          "6:00",
+          "6:45",
+          "7:15",
+          "7:30"
+        ],
+        "correctIndex": 2,
+        "explanation": "„Viertel nach sieben“ là 15 phút sau 7 giờ, tức 7:15."
+      },
+      {
+        "id": "read-a1-03-q2",
+        "question": "Elena làm việc ở đâu?",
+        "options": [
+          "Trong một siêu thị",
+          "Tại bệnh viện (im Krankenhaus)",
+          "Ở một trường trung học",
+          "Trong nhà máy sản xuất ô tô"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cô ấy đi tàu điện tới bệnh viện („ins Krankenhaus“) và làm y tá ở đó."
+      },
+      {
+        "id": "read-a1-03-q3",
+        "question": "Giờ nghỉ trưa của Elena kéo dài bao lâu?",
+        "options": [
+          "15 phút",
+          "30 phút",
+          "45 phút",
+          "60 phút"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 3 nêu rõ: „mache ich dreißig Minuten Pause in der Kantine“."
+      },
+      {
+        "id": "read-a1-03-q4",
+        "question": "Elena làm gì trên đường về nhà sau khi tan ca?",
+        "options": [
+          "Đi tập yoga",
+          "Ghé thăm bạn thân",
+          "Mua sắm đồ tại siêu thị",
+          "Uống cà phê ở tiệm bánh"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đoạn 4 viết: „Auf dem Heimweg kaufe ich im Supermarkt ein“ (động từ tách einkaufen)."
+      }
+    ]
+  },
+  {
+    "id": "read-a1-04",
+    "level": "A1",
+    "theme": "Trường học",
+    "format": "notice",
+    "titleDe": "Wichtige Information für den Deutschkurs A1.2",
+    "titleVi": "Thông báo quan trọng dành cho lớp tiếng Đức A1.2",
+    "contentDe": [
+      "Liebe Kursteilnehmerinnen und Kursteilnehmer,",
+      "unsere Lehrerin Frau Krüger ist heute und morgen leider krank. Deshalb fällt der Unterricht am Donnerstag aus.",
+      "Am Freitag findet der Kurs aber normal von 9:00 bis 12:15 Uhr statt – Herr Lehmann übernimmt die Vertretung.",
+      "Bitte achten Sie auf den Raumwechsel: Wir lernen am Freitag nicht in Raum 104, sondern im Computerraum 208 im zweiten Stock. Bitte bringen Sie Ihr Arbeitsbuch mit!"
+    ],
+    "translationVi": [
+      "Thân gửi các bạn học viên trong khóa học,",
+      "cô giáo của chúng ta là cô Krüger tiếc là hôm nay và ngày mai bị ốm. Vì vậy buổi học vào thứ Năm sẽ được nghỉ.",
+      "Tuy nhiên vào thứ Sáu, lớp học vẫn diễn ra bình thường từ 9:00 đến 12:15 – thầy Lehmann sẽ dạy thay.",
+      "Xin lưu ý việc đổi phòng học: Thứ Sáu chúng ta không học ở phòng 104 mà học tại phòng máy tính 208 trên tầng 2. Vui lòng mang theo sách bài tập!"
+    ],
+    "newWords": [
+      {
+        "word": "ausfallen (fällt aus)",
+        "meaning": "bị hủy / được nghỉ (buổi học, sự kiện)",
+        "note": "der Unterricht fällt aus = buổi học được nghỉ"
+      },
+      {
+        "word": "stattfinden (findet statt)",
+        "meaning": "diễn ra, được tổ chức"
+      },
+      {
+        "word": "die Vertretung",
+        "meaning": "việc dạy thay / người thay thế"
+      },
+      {
+        "word": "der Raumwechsel",
+        "meaning": "sự thay đổi phòng học"
+      },
+      {
+        "word": "das Arbeitsbuch",
+        "meaning": "sách bài tập",
+        "note": "Đi kèm với das Kursbuch (sách giáo khoa trên lớp)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a1-04-q1",
+        "question": "Chuyện gì xảy ra với buổi học ngày thứ Năm?",
+        "options": [
+          "Buổi học chuyển sang buổi tối",
+          "Buổi học bị hủy / nghỉ vì cô Krüger bị ốm",
+          "Học viên làm bài kiểm tra cuối kỳ",
+          "Lớp đi dã ngoại ngoài trời"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Frau Krüger ist ... krank. Deshalb fällt der Unterricht am Donnerstag aus.“"
+      },
+      {
+        "id": "read-a1-04-q2",
+        "question": "Ai sẽ đứng lớp dạy vào ngày thứ Sáu?",
+        "options": [
+          "Cô Krüger",
+          "Thầy Lehmann dạy thay",
+          "Hiệu trưởng nhà trường",
+          "Học viên tự học không có giáo viên"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 3 viết: „Herr Lehmann übernimmt die Vertretung.“"
+      },
+      {
+        "id": "read-a1-04-q3",
+        "question": "Vào thứ Sáu, học viên phải đến phòng nào để học?",
+        "options": [
+          "Phòng 104 tầng 1",
+          "Thư viện trung tâm",
+          "Phòng máy tính 208 tầng 2",
+          "Hội trường lớn tầng trệt"
+        ],
+        "correctIndex": 2,
+        "explanation": "„nicht in Raum 104, sondern im Computerraum 208 im zweiten Stock.“"
+      },
+      {
+        "id": "read-a1-04-q4",
+        "question": "Học viên được nhắc mang theo đồ dùng gì?",
+        "options": [
+          "Từ điển giấy",
+          "Sách bài tập (Arbeitsbuch)",
+          "Máy tính xách tay cá nhân",
+          "Tai nghe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Câu cuối nhắc rõ: „Bitte bringen Sie Ihr Arbeitsbuch mit!“"
+      }
+    ]
+  },
+  {
+    "id": "read-a1-05",
+    "level": "A1",
+    "theme": "Email cá nhân",
+    "format": "email",
+    "titleDe": "Einladung zu meiner Geburtstagsparty",
+    "titleVi": "Thư mời dự tiệc sinh nhật của mình",
+    "contentDe": [
+      "Liebe Sophie,",
+      "am nächsten Samstag, den 18. Mai, habe ich Geburtstag! Ich werde 25 Jahre alt und möchte ab 18:30 Uhr bei mir zu Hause feiern.",
+      "Wenn das Wetter schön ist, grillen wir auf dem Balkon. Ich kaufe Würstchen, Gemüse und Getränke ein.",
+      "Kannst du kommen? Vielleicht kannst du deinen leckeren Kartoffelsalat mitbringen! Schreib mir bitte bis Donnerstag kurz zurück. Viele Grüße, Tim"
+    ],
+    "translationVi": [
+      "Sophie thân mến,",
+      "thứ Bảy tuần tới, ngày 18 tháng 5 là sinh nhật của mình! Mình tròn 25 tuổi và muốn tổ chức tiệc từ 18:30 tại nhà riêng.",
+      "Nếu thời tiết đẹp, chúng mình sẽ nướng đồ ăn ngoài ban công. Mình sẽ mua sẵn xúc xích, rau củ và đồ uống.",
+      "Cậu có đến được không? Biết đâu cậu có thể mang theo món salad khoai tây ngon tuyệt của cậu! Nhắn lại cho mình trước thứ Năm nhé. Thân mến, Tim"
+    ],
+    "newWords": [
+      {
+        "word": "feiern",
+        "meaning": "ăn mừng, tổ chức tiệc"
+      },
+      {
+        "word": "grillen",
+        "meaning": "nướng thịt / đồ ăn (BBQ)"
+      },
+      {
+        "word": "das Würstchen",
+        "meaning": "xúc xích nhỏ"
+      },
+      {
+        "word": "mitbringen",
+        "meaning": "mang theo (đến chỗ người nói)",
+        "note": "Động từ tách: bringst ... mit"
+      },
+      {
+        "word": "zurückschreiben",
+        "meaning": "viết thư / nhắn tin hồi âm"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a1-05-q1",
+        "question": "Bữa tiệc sinh nhật của Tim bắt đầu lúc mấy giờ và ở đâu?",
+        "options": [
+          "Từ 18:30 tại nhà của Tim",
+          "Từ 20:00 tại một nhà hàng Đức",
+          "Từ 15:00 tại công viên thành phố",
+          "Từ 18:00 tại nhà của Sophie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tim viết: „möchte ab 18:30 Uhr bei mir zu Hause feiern.“"
+      },
+      {
+        "id": "read-a1-05-q2",
+        "question": "Tim dự định làm gì nếu thời tiết hôm đó đẹp?",
+        "options": [
+          "Đi bơi ở hồ",
+          "Tổ chức nướng BBQ trên ban công",
+          "Đi dạo bờ sông",
+          "Chuyển bữa tiệc sang Chủ nhật"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Wenn das Wetter schön ist, grillen wir auf dem Balkon.“"
+      },
+      {
+        "id": "read-a1-05-q3",
+        "question": "Tim gợi ý Sophie có thể mang theo món gì đến bữa tiệc?",
+        "options": [
+          "Một chiếc bánh kem sô-cô-la",
+          "Hai chai nước ép táo",
+          "Món salad khoai tây (Kartoffelsalat)",
+          "Đĩa trái cây tươi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tim viết: „Vielleicht kannst du deinen leckeren Kartoffelsalat mitbringen!“"
+      },
+      {
+        "id": "read-a1-05-q4",
+        "question": "Sophie cần trả lời email xác nhận muộn nhất là khi nào?",
+        "options": [
+          "Trước thứ Tư",
+          "Trước thứ Năm (bis Donnerstag)",
+          "Sáng thứ Bảy",
+          "Không cần trả lời trước"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Schreib mir bitte bis Donnerstag kurz zurück.“"
+      }
+    ]
+  },
+  {
+    "id": "read-a1-06",
+    "level": "A1",
+    "theme": "Tin nhắn",
+    "format": "message",
+    "titleDe": "Treffen vor dem Kino",
+    "titleVi": "Hẹn gặp nhau trước rạp chiếu phim",
+    "contentDe": [
+      "[18:40] Leon: Hey Nina! Wo bist du gerade? Der Film fängt um 19:15 Uhr an.",
+      "[18:42] Nina: Oh tut mir leid, Leon! Mein Bus steht im Stau. Ich komme ungefähr zehn Minuten zu spät, also um 19:00 Uhr.",
+      "[18:44] Leon: Kein Problem! Ich bin schon am Kino Central und hole jetzt unsere zwei Kinokarten und Popcorn an der Kasse ab.",
+      "[18:45] Nina: Super, danke dir! Ich bezahle dir meine Karte gleich bar. Bis gleich vor dem Eingang!"
+    ],
+    "translationVi": [
+      "[18:40] Leon: Chào Nina! Cậu đang ở đâu thế? Bộ phim bắt đầu lúc 19:15 đấy.",
+      "[18:42] Nina: Ôi mình xin lỗi nhé Leon! Xe buýt của mình đang bị kẹt xe. Mình sẽ đến muộn khoảng 10 phút, tức là lúc 19:00.",
+      "[18:44] Leon: Không sao đâu! Mình đã ở rạp Central rồi và giờ mình đi lấy hai vé xem phim cùng bỏng ngô ở quầy vé trước.",
+      "[18:45] Nina: Tuyệt quá, cảm ơn cậu! Tới nơi mình trả lại tiền mặt phần vé của mình ngay nhé. Hẹn gặp lát nữa trước cổng vào!"
+    ],
+    "newWords": [
+      {
+        "word": "im Stau stehen",
+        "meaning": "bị tắc đường / kẹt xe"
+      },
+      {
+        "word": "zu spät kommen",
+        "meaning": "đến muộn / đến trễ"
+      },
+      {
+        "word": "abholen (hole ... ab)",
+        "meaning": "nhận, lấy (vé, bưu phẩm) hoặc đón ai đó"
+      },
+      {
+        "word": "bar bezahlen",
+        "meaning": "trả bằng tiền mặt"
+      },
+      {
+        "word": "der Eingang",
+        "meaning": "lối vào / cổng vào",
+        "note": "Trái nghĩa: der Ausgang (lối ra)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a1-06-q1",
+        "question": "Bộ phim ở rạp bắt đầu chiếu vào lúc mấy giờ?",
+        "options": [
+          "18:40",
+          "19:00",
+          "19:15",
+          "19:30"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tin nhắn đầu tiên của Leon: „Der Film fängt um 19:15 Uhr an.“"
+      },
+      {
+        "id": "read-a1-06-q2",
+        "question": "Tại sao Nina đến điểm hẹn muộn khoảng 10 phút?",
+        "options": [
+          "Vì cô ấy quên giờ chiếu phim",
+          "Vì xe buýt của cô ấy đang bị kẹt xe (steht im Stau)",
+          "Vì cô ấy còn đang làm thêm ở công ty",
+          "Vì trời mưa to không có ô"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nina giải thích: „Mein Bus steht im Stau.“"
+      },
+      {
+        "id": "read-a1-06-q3",
+        "question": "Trong lúc chờ Nina, Leon làm gì ở rạp?",
+        "options": [
+          "Vào phòng chiếu ngồi trước một mình",
+          "Đi sang quán bên cạnh uống trà",
+          "Lấy sẵn hai vé xem phim và bỏng ngô tại quầy",
+          "Đổi sang suất chiếu lúc 21 giờ"
+        ],
+        "correctIndex": 2,
+        "explanation": "Leon nhắn: „hole jetzt unsere zwei Kinokarten und Popcorn an der Kasse ab.“"
+      },
+      {
+        "id": "read-a1-06-q4",
+        "question": "Hai bạn hẹn gặp nhau chính xác ở vị trí nào?",
+        "options": [
+          "Tại trạm xe buýt",
+          "Ngay trước cổng vào rạp (vor dem Eingang)",
+          "Trong bãi gửi xe tầng hầm",
+          "Ở hàng ghế cuối phòng chiếu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nina kết thúc tin nhắn: „Bis gleich vor dem Eingang!“"
+      }
+    ]
+  },
+  {
+    "id": "read-a1-07",
+    "level": "A1",
+    "theme": "Thực đơn",
+    "format": "menu",
+    "titleDe": "Mittagskarte – Gasthaus Zur Sonne",
+    "titleVi": "Thực đơn bữa trưa – Quán ăn Zur Sonne",
+    "contentDe": [
+      "MITTAGSMENÜ (Montag bis Freitag von 11:30 bis 14:30 Uhr) – Zu jedem Hauptgericht servieren wir einen kleinen gemischten Salat gratis!",
+      "Vorspeisen: Tomatensuppe mit frischem Brot (4,90 €) | Kürbissuppe (vegetarisch, 5,20 €)",
+      "Hauptgerichte: Wiener Schnitzel mit Pommes frites (13,90 €) | Gebratener Lachs mit Reis und Gemüse (15,50 €) | Käsespätzle mit Röstzwiebeln (vegetarisch, 11,80 €)",
+      "Getränke & Dessert: Apfelschorle 0,4 l (3,20 €) | Hausgemachter Apfelstrudel mit Vanilleeis (5,60 €)"
+    ],
+    "translationVi": [
+      "THỰC ĐƠN TRƯA (Thứ Hai đến thứ Sáu từ 11:30 đến 14:30) – Với mỗi món chính chúng tôi phục vụ miễn phí một đĩa salad trộn nhỏ!",
+      "Món khai vị: Súp cà chua kèm bánh mì tươi (4,90 €) | Súp bí đỏ (món chay, 5,20 €)",
+      "Món chính: Thịt tẩm bột chiên kiểu Viên kèm khoai tây chiên (13,90 €) | Cá hồi áp chảo kèm cơm và rau củ (15,50 €) | Mì trứng phô mai kèm hành phi giòn (món chay, 11,80 €)",
+      "Đồ uống & Tráng miệng: Nước táo pha khoáng có ga 0,4 l (3,20 €) | Bánh cuộn táo nhà làm kèm kem vani (5,60 €)"
+    ],
+    "newWords": [
+      {
+        "word": "die Vorspeise",
+        "meaning": "món khai vị"
+      },
+      {
+        "word": "das Hauptgericht",
+        "meaning": "món ăn chính"
+      },
+      {
+        "word": "gemischter Salat",
+        "meaning": "salad rau củ trộn"
+      },
+      {
+        "word": "vegetarisch",
+        "meaning": "thuộc về đồ chay (không thịt cá)"
+      },
+      {
+        "word": "die Apfelschorle",
+        "meaning": "nước ép táo pha nước khoáng có ga (đồ uống quốc dân ở Đức)"
+      },
+      {
+        "word": "hausgemacht",
+        "meaning": "nhà làm / tự chế biến tại quán"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a1-07-q1",
+        "question": "Khách gọi một món chính vào khung giờ ăn trưa từ thứ Hai đến thứ Sáu sẽ được tặng kèm gì?",
+        "options": [
+          "Một ly nước táo Apfelschorle miễn phí",
+          "Một đĩa salad trộn nhỏ miễn phí",
+          "Một bát súp cà chua miễn phí",
+          "Một viên kem vani tráng miệng"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dòng đầu tiên ghi rõ: „Zu jedem Hauptgericht servieren wir einen kleinen gemischten Salat gratis!“"
+      },
+      {
+        "id": "read-a1-07-q2",
+        "question": "Một vị khách ăn chay (vegetarisch) có thể chọn món chính nào?",
+        "options": [
+          "Wiener Schnitzel mit Pommes frites",
+          "Gebratener Lachs mit Reis",
+          "Käsespätzle mit Röstzwiebeln",
+          "Quán không có món chính ăn chay"
+        ],
+        "correctIndex": 2,
+        "explanation": "Món „Käsespätzle mit Röstzwiebeln (vegetarisch, 11,80 €)“ được ghi chú rõ là món chay."
+      },
+      {
+        "id": "read-a1-07-q3",
+        "question": "Món cá hồi áp chảo kèm cơm và rau củ có giá bao nhiêu?",
+        "options": [
+          "11,80 €",
+          "13,90 €",
+          "15,50 €",
+          "5,60 €"
+        ],
+        "correctIndex": 2,
+        "explanation": "„Gebratener Lachs mit Reis und Gemüse (15,50 €)“."
+      },
+      {
+        "id": "read-a1-07-q4",
+        "question": "Thực đơn ưu đãi buổi trưa này KHÔNG áp dụng vào ngày nào?",
+        "options": [
+          "Thứ Ba",
+          "Thứ Năm",
+          "Thứ Sáu",
+          "Chủ nhật"
+        ],
+        "correctIndex": 3,
+        "explanation": "Khung giờ áp dụng là „Montag bis Freitag“ (thứ Hai đến thứ Sáu), không áp dụng cuối tuần."
+      }
+    ]
+  },
+  {
+    "id": "read-a1-08",
+    "level": "A1",
+    "theme": "Mua sắm",
+    "format": "ad",
+    "titleDe": "Großer Winterschlussverkauf im Kaufhaus CityMode",
+    "titleVi": "Đợt giảm giá cuối mùa đông lớn tại trung tâm thương mại CityMode",
+    "contentDe": [
+      "Sparen Sie diese Woche bis zu 50 % beim großen Winterschlussverkauf im Kaufhaus CityMode am Marktplatz!",
+      "Im Erdgeschoss finden Sie Damenmode, Taschen und Schals. Im ersten Stock gibt es Herrenkleidung, Winterjacken und Pullover zum halben Preis.",
+      "Kinderschuhe und Sportkleidung finden Sie im zweiten Stock. Ab einem Einkauf von 60 Euro bekommen Sie an der Kasse einen Gutschein über 10 Euro.",
+      "Öffnungszeiten: Montag bis Samstag von 9:30 bis 20:00 Uhr. Am Sonntag geschlossen."
+    ],
+    "translationVi": [
+      "Tiết kiệm tới 50% trong tuần này tại đợt xả hàng cuối mùa đông lớn ở trung tâm mua sắm CityMode ngay quảng trường chợ!",
+      "Tại tầng trệt, quý khách tìm thấy thời trang nữ, túi xách và khăn quàng cổ. Trên tầng 1 có quần áo nam, áo khoác mùa đông và áo len giảm một nửa giá.",
+      "Giày trẻ em và trang phục thể thao nằm ở tầng 2. Với hóa đơn mua sắm từ 60 Euro trở lên, quý khách nhận được phiếu mua hàng trị giá 10 Euro tại quầy thu ngân.",
+      "Giờ mở cửa: Thứ Hai đến thứ Bảy từ 9:30 đến 20:00. Chủ nhật đóng cửa."
+    ],
+    "newWords": [
+      {
+        "word": "der Winterschlussverkauf",
+        "meaning": "đợt giảm giá xả hàng cuối mùa đông"
+      },
+      {
+        "word": "sparen",
+        "meaning": "tiết kiệm tiền"
+      },
+      {
+        "word": "zum halben Preis",
+        "meaning": "với nửa giá (giảm 50%)"
+      },
+      {
+        "word": "der Gutschein",
+        "meaning": "phiếu mua hàng / voucher quà tặng"
+      },
+      {
+        "word": "geschlossen",
+        "meaning": "đóng cửa",
+        "note": "Trái nghĩa: geöffnet (mở cửa)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a1-08-q1",
+        "question": "Nếu muốn mua áo khoác mùa đông cho nam (Herren-Winterjacken), bạn cần lên tầng nào?",
+        "options": [
+          "Tầng hầm (Untergeschoss)",
+          "Tầng trệt (Erdgeschoss)",
+          "Tầng 1 (im ersten Stock)",
+          "Tầng 2 (im zweiten Stock)"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đoạn 2 ghi: „Im ersten Stock gibt es Herrenkleidung, Winterjacken und Pullover.“"
+      },
+      {
+        "id": "read-a1-08-q2",
+        "question": "Ở tầng 2 của trung tâm CityMode bày bán mặt hàng gì?",
+        "options": [
+          "Túi xách và khăn quàng nữ",
+          "Giày trẻ em và quần áo thể thao",
+          "Đồ điện gia dụng",
+          "Thực phẩm hữu cơ"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Kinderschuhe und Sportkleidung finden Sie im zweiten Stock.“"
+      },
+      {
+        "id": "read-a1-08-q3",
+        "question": "Điều kiện để nhận được phiếu mua hàng (Gutschein) trị giá 10 Euro là gì?",
+        "options": [
+          "Đi mua sắm trước 10 giờ sáng",
+          "Mua đơn hàng có tổng giá trị từ 60 Euro trở lên",
+          "Đăng ký thẻ thành viên VIP mất phí",
+          "Mua ít nhất ba đôi giày"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Ab einem Einkauf von 60 Euro bekommen Sie an der Kasse einen Gutschein über 10 Euro.“"
+      },
+      {
+        "id": "read-a1-08-q4",
+        "question": "Trung tâm thương mại mở cửa vào những ngày nào?",
+        "options": [
+          "Tất cả các ngày trong tuần kể cả Chủ nhật",
+          "Chỉ mở thứ Sáu và thứ Bảy",
+          "Từ thứ Hai đến thứ Bảy (9:30 – 20:00), Chủ nhật đóng cửa",
+          "Từ thứ Ba đến Chủ nhật"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ở Đức hầu hết các cửa hàng bán lẻ đóng cửa vào Chủ nhật: „Montag bis Samstag von 9:30 bis 20:00 Uhr. Am Sonntag geschlossen.“"
+      }
+    ]
+  },
+  {
+    "id": "read-a1-09",
+    "level": "A1",
+    "theme": "Thông báo",
+    "format": "notice",
+    "titleDe": "Hausordnung und Information im Mehrfamilienhaus",
+    "titleVi": "Nội quy và thông báo trong tòa nhà chung cư",
+    "contentDe": [
+      "Liebe Nachbarinnen und Nachbarn in der Gartenstraße 12,",
+      "am kommenden Dienstag zwischen 8:00 und 13:00 Uhr reparieren Handwerker die Heizung im ganzen Haus. Bitte bleiben Sie zu Hause oder geben Sie Ihren Wohnungsschlüssel bei Herrn Krause im Erdgeschoss ab.",
+      "Außerdem erinnern wir an die Ruhezeiten: Bitte machen Sie von 22:00 bis 6:00 Uhr keine laute Musik.",
+      "Bitte stellen Sie auch keine Fahrräder oder Kinderwagen in den Flur, sondern nutzen Sie den Fahrradkeller. Vielen Dank! Ihre Hausverwaltung"
+    ],
+    "translationVi": [
+      "Thân gửi các anh chị hàng xóm tại tòa nhà số 12 đường Gartenstraße,",
+      "vào thứ Ba tới trong khoảng từ 8:00 đến 13:00, thợ kỹ thuật sẽ sửa hệ thống sưởi trong toàn bộ tòa nhà. Xin quý vị vui lòng ở nhà hoặc gửi chìa khóa căn hộ cho ông Krause ở tầng trệt.",
+      "Ngoài ra chúng tôi xin nhắc lại khung giờ giữ yên tĩnh: Xin không bật nhạc to từ 22:00 đêm đến 6:00 sáng.",
+      "Xin quý vị cũng không dựng xe đạp hoặc xe đẩy trẻ em ngoài hành lang mà hãy sử dụng tầng hầm để xe đạp. Xin cảm ơn! Ban quản lý tòa nhà"
+    ],
+    "newWords": [
+      {
+        "word": "der Handwerker",
+        "meaning": "thợ sửa chữa / thợ thủ công kỹ thuật"
+      },
+      {
+        "word": "die Heizung",
+        "meaning": "hệ thống sưởi ấm"
+      },
+      {
+        "word": "die Ruhezeit",
+        "meaning": "khung giờ quy định giữ trật tự yên tĩnh ở Đức"
+      },
+      {
+        "word": "der Flur",
+        "meaning": "hành lang"
+      },
+      {
+        "word": "die Hausverwaltung",
+        "meaning": "ban quản lý tòa nhà"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a1-09-q1",
+        "question": "Thợ kỹ thuật đến tòa nhà vào sáng thứ Ba để làm gì?",
+        "options": [
+          "Sơn lại cầu thang bộ",
+          "Lắp đặt mạng Internet mới",
+          "Sửa chữa hệ thống sưởi (die Heizung reparieren)",
+          "Kiểm tra đồng hồ nước"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đoạn 2 thông báo: „reparieren Handwerker die Heizung im ganzen Haus.“"
+      },
+      {
+        "id": "read-a1-09-q2",
+        "question": "Nếu cư dân không thể ở nhà vào sáng thứ Ba thì nên làm gì?",
+        "options": [
+          "Dán chìa khóa ngoài cửa chính",
+          "Gửi chìa khóa căn hộ cho ông Krause ở tầng trệt",
+          "Hủy lịch sửa hệ thống sưởi",
+          "Mang chìa khóa tới đồn cảnh sát"
+        ],
+        "correctIndex": 1,
+        "explanation": "„oder geben Sie Ihren Wohnungsschlüssel bei Herrn Krause im Erdgeschoss ab.“"
+      },
+      {
+        "id": "read-a1-09-q3",
+        "question": "Khung giờ giữ yên tĩnh ban đêm (Ruhezeit) của tòa nhà là từ mấy giờ đến mấy giờ?",
+        "options": [
+          "Từ 20:00 đến 7:00",
+          "Từ 21:00 đến 5:00",
+          "Từ 22:00 đến 6:00",
+          "Từ 23:00 đến 8:00"
+        ],
+        "correctIndex": 2,
+        "explanation": "„Bitte machen Sie von 22:00 bis 6:00 Uhr keine laute Musik.“"
+      },
+      {
+        "id": "read-a1-09-q4",
+        "question": "Cư dân phải để xe đạp của mình ở đâu?",
+        "options": [
+          "Ngay ngoài hành lang các tầng",
+          "Dưới tầng hầm để xe đạp (Fahrradkeller)",
+          "Trên ban công phòng khách",
+          "Trước cửa căn hộ ông Krause"
+        ],
+        "correctIndex": 1,
+        "explanation": "Không được để ở hành lang („keine Fahrräder ... in den Flur“), mà phải để dưới „Fahrradkeller“."
+      }
+    ]
+  },
+  {
+    "id": "read-a1-10",
+    "level": "A1",
+    "theme": "Lịch trình tàu xe",
+    "format": "schedule",
+    "titleDe": "Fahrplan: Verbindungen von Frankfurt (Main) nach Heidelberg",
+    "titleVi": "Bảng giờ tàu: Các chuyến từ Frankfurt (Main) đi Heidelberg",
+    "contentDe": [
+      "Verbindung 1 – Regionalbahn RB 68: Abfahrt Frankfurt Hbf 08:06 Uhr (Gleis 12) → Ankunft Heidelberg Hbf 09:28 Uhr | Direktverbindung ohne Umsteigen | Preis: 19,80 € (oder mit Deutschlandticket kostenlos).",
+      "Verbindung 2 – ICE 613: Abfahrt Frankfurt Hbf 08:50 Uhr (Gleis 7) → Umsteigen in Mannheim Hbf (10 Minuten Aufenthalt) → Ankunft Heidelberg Hbf 09:45 Uhr | Preis: 29,90 €.",
+      "Verbindung 3 – FlixBus Linie 042: Abfahrt Busbahnhof Südseite 09:15 Uhr → Ankunft Heidelberg Hbf 10:35 Uhr | Preis: 9,99 € (Ticketkauf nur per App oder online, kein Verkauf beim Fahrer).",
+      "Hinweis: Fahrradmitnahme ist in der Regionalbahn RB 68 ab 9:00 Uhr kostenlos, vor 9:00 Uhr kostet die Fahrradkarte 6,00 €."
+    ],
+    "translationVi": [
+      "Chuyến 1 – Tàu địa phương RB 68: Khởi hành ga Frankfurt Hbf lúc 08:06 (Đường ray 12) → Đến ga Heidelberg Hbf lúc 09:28 | Đi thẳng không đổi tàu | Giá vé: 19,80 € (hoặc miễn phí nếu có vé tháng Deutschlandticket).",
+      "Chuyến 2 – Tàu cao tốc ICE 613: Khởi hành ga Frankfurt Hbf lúc 08:50 (Đường ray 7) → Đổi tàu tại ga Mannheim Hbf (chờ 10 phút) → Đến ga Heidelberg Hbf lúc 09:45 | Giá vé: 29,90 €.",
+      "Chuyến 3 – Xe khách FlixBus tuyến 042: Khởi hành bến xe phía Nam lúc 09:15 → Đến ga Heidelberg Hbf lúc 10:35 | Giá vé: 9,99 € (Chỉ mua vé qua ứng dụng hoặc online, không bán vé trên xe chỗ tài xế).",
+      "Lưu ý: Mang theo xe đạp trên tàu địa phương RB 68 từ sau 9:00 được miễn phí, trước 9:00 vé cho xe đạp có giá 6,00 €."
+    ],
+    "newWords": [
+      {
+        "word": "die Abfahrt / die Ankunft",
+        "meaning": "giờ khởi hành / giờ đến nơi"
+      },
+      {
+        "word": "das Gleis",
+        "meaning": "đường ray / sân ga số..."
+      },
+      {
+        "word": "umsteigen",
+        "meaning": "đổi tàu / chuyển tuyến"
+      },
+      {
+        "word": "der Aufenthalt",
+        "meaning": "thời gian dừng / chờ chuyển tiếp"
+      },
+      {
+        "word": "die Fahrradmitnahme",
+        "meaning": "việc mang theo xe đạp lên tàu"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a1-10-q1",
+        "question": "Chuyến nào đi thẳng tới Heidelberg nhanh gọn mà KHÔNG phải đổi tàu, và xuất phát từ đường ray 12?",
+        "options": [
+          "Tàu địa phương RB 68 lúc 08:06",
+          "Tàu cao tốc ICE 613 lúc 08:50",
+          "Chuyến tàu đêm lúc 22:00",
+          "Tất cả các chuyến đều phải đổi tàu ở Mannheim"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chuyến 1 (RB 68 lúc 08:06 từ Gleis 12) ghi rõ „Direktverbindung ohne Umsteigen“."
+      },
+      {
+        "id": "read-a1-10-q2",
+        "question": "Nếu chọn đi chuyến ICE 613 lúc 08:50, hành khách phải làm gì trên đường đi?",
+        "options": [
+          "Trả thêm phí hành lý xách tay",
+          "Đổi tàu tại ga Mannheim Hbf",
+          "Xuống đi bộ 2 km",
+          "Mua vé trực tiếp từ tài xế"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chuyến 2 ghi rõ: „Umsteigen in Mannheim Hbf (10 Minuten Aufenthalt)“."
+      },
+      {
+        "id": "read-a1-10-q3",
+        "question": "Hành khách muốn đi xe khách giá rẻ FlixBus (9,99 €) phải mua vé bằng cách nào?",
+        "options": [
+          "Đưa tiền mặt trực tiếp cho tài xế khi lên xe",
+          "Chỉ mua qua ứng dụng (App) hoặc trực tuyến trên mạng",
+          "Mua tại máy bán tem bưu điện",
+          "Đi trước rồi trả tiền ở Heidelberg"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chuyến 3 lưu ý: „Ticketkauf nur per App oder online, kein Verkauf beim Fahrer.“"
+      },
+      {
+        "id": "read-a1-10-q4",
+        "question": "Nếu bạn mang theo xe đạp lên chuyến tàu RB 68 khởi hành lúc 08:06 sáng, phí cho chiếc xe đạp là bao nhiêu?",
+        "options": [
+          "Miễn phí hoàn toàn",
+          "6,00 € (vì khởi hành trước 9:00 sáng)",
+          "19,80 €",
+          "Không được phép mang xe đạp"
+        ],
+        "correctIndex": 1,
+        "explanation": "Phần Hinweis ghi rõ: từ 9:00 mới miễn phí, còn „vor 9:00 Uhr kostet die Fahrradkarte 6,00 €“."
+      }
+    ]
+  },
+  {
+    "id": "read-a2-01",
+    "level": "A2",
+    "theme": "Công việc",
+    "format": "email",
+    "titleDe": "Neuer Projektplan und Homeoffice-Regelung",
+    "titleVi": "Kế hoạch dự án mới và quy định làm việc từ xa",
+    "contentDe": [
+      "Liebe Kolleginnen und Kollegen im Marketing-Team,",
+      "vielen Dank für euren tollen Einsatz bei der Messe letzte Woche! Ab nächstem Monat starten wir unser neues Online-Projekt für den Kunden „SolarTech“.",
+      "Unsere wöchentliche Teamsitzung findet ab sofort nicht mehr am Montagmorgen, sondern jeden Dienstag um 10:00 Uhr im Konferenzraum B statt. An diesem Tag sollten bitte alle persönlich im Büro sein.",
+      "An zwei anderen Tagen pro Woche könnt ihr gern im Homeoffice arbeiten, wenn ihr eure Tage bis Freitag der Vorwoche in den Online-Kalender eintragt. Herzliche Grüße, Stefan Berg (Teamleiter)"
+    ],
+    "translationVi": [
+      "Thân gửi các anh chị đồng nghiệp trong nhóm Marketing,",
+      "cảm ơn rất nhiều vì sự nỗ lực tuyệt vời của mọi người tại hội chợ tuần trước! Bắt đầu từ tháng sau, chúng ta sẽ khởi động dự án trực tuyến mới cho khách hàng „SolarTech“.",
+      "Cuộc họp nhóm hằng tuần của chúng ta kể từ bây giờ sẽ không còn diễn ra vào sáng thứ Hai nữa, mà chuyển sang 10:00 sáng thứ Ba hằng tuần tại phòng họp B. Vào ngày này đề nghị tất cả mọi người có mặt trực tiếp tại văn phòng.",
+      "Vào hai ngày khác trong tuần, mọi người có thể thoải mái làm việc tại nhà (Homeoffice), miễn là điền lịch của mình vào lịch trực tuyến trước thứ Sáu của tuần liền trước. Thân mến, Stefan Berg (Trưởng nhóm)"
+    ],
+    "newWords": [
+      {
+        "word": "der Einsatz",
+        "meaning": "sự nỗ lực, sự cống hiến tận tâm"
+      },
+      {
+        "word": "die Messe",
+        "meaning": "hội chợ thương mại / triển lãm"
+      },
+      {
+        "word": "die Teamsitzung / Besprechung",
+        "meaning": "cuộc họp nhóm"
+      },
+      {
+        "word": "persönlich anwesend sein",
+        "meaning": "có mặt trực tiếp"
+      },
+      {
+        "word": "eintragen (trägt ... ein)",
+        "meaning": "điền vào, đăng ký tên vào danh sách/lịch"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a2-01-q1",
+        "question": "Trưởng nhóm Stefan gửi lời cảm ơn cả đội vì việc gì trong tuần trước?",
+        "options": [
+          "Vì đã dọn dẹp văn phòng mới",
+          "Vì sự nỗ lực tuyệt vời tại hội chợ triển lãm (bei der Messe)",
+          "Vì đã tuyển thêm ba nhân viên mới",
+          "Vì đã tổ chức tiệc cuối năm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 2 viết: „vielen Dank für euren tollen Einsatz bei der Messe letzte Woche!“"
+      },
+      {
+        "id": "read-a2-01-q2",
+        "question": "Kể từ bây giờ, cuộc họp nhóm hằng tuần diễn ra vào thời điểm nào?",
+        "options": [
+          "Sáng thứ Hai lúc 9:00 qua Zoom",
+          "Thứ Ba hằng tuần lúc 10:00 tại phòng họp B",
+          "Chiều thứ Sáu lúc 15:00",
+          "Chỉ họp mỗi tháng một lần"
+        ],
+        "correctIndex": 1,
+        "explanation": "„nicht mehr am Montagmorgen, sondern jeden Dienstag um 10:00 Uhr im Konferenzraum B.“"
+      },
+      {
+        "id": "read-a2-01-q3",
+        "question": "Yêu cầu bắt buộc đối với các thành viên vào ngày thứ Ba là gì?",
+        "options": [
+          "Phải mặc âu phục truyền thống",
+          "Tất cả phải có mặt trực tiếp tại văn phòng",
+          "Phải làm việc tại nhà cả ngày",
+          "Phải nộp báo cáo tài chính năm"
+        ],
+        "correctIndex": 1,
+        "explanation": "„An diesem Tag sollten bitte alle persönlich im Büro sein.“"
+      },
+      {
+        "id": "read-a2-01-q4",
+        "question": "Nhân viên cần làm gì nếu muốn làm việc tại nhà (Homeoffice) 2 ngày/tuần?",
+        "options": [
+          "Gọi điện xin phép giám đốc vào 8 giờ sáng hôm đó",
+          "Điền ngày làm Homeoffice vào lịch online muộn nhất thứ Sáu tuần trước đó",
+          "Viết đơn giấy gửi qua đường bưu điện",
+          "Chỉ nhân viên trên 5 năm kinh nghiệm mới được Homeoffice"
+        ],
+        "correctIndex": 1,
+        "explanation": "„wenn ihr eure Tage bis Freitag der Vorwoche in den Online-Kalender eintragt.“"
+      }
+    ]
+  },
+  {
+    "id": "read-a2-02",
+    "level": "A2",
+    "theme": "Quảng cáo",
+    "format": "ad",
+    "titleDe": "FitAktiv Studio – Ihr Gesundheits- und Sportzentrum!",
+    "titleVi": "Phòng tập FitAktiv – Trung tâm thể thao và sức khỏe của bạn!",
+    "contentDe": [
+      "Möchten Sie nach der Arbeit Stress abbauen und etwas für Ihren Rücken tun? Dann kommen Sie ins neue FitAktiv Studio in der Bahnhofstraße!",
+      "Wir bieten moderne Fitnessgeräte, tägliche Yoga- und Rückenschulkurse sowie eine finnische Sauna zum Entspannen.",
+      "Frühlingsaktion bis zum 30. April: Testen Sie unser Studio zwei Wochen lang völlig kostenlos und unverbindlich! Danach kostet die Mitgliedschaft nur 34,90 € pro Monat.",
+      "Melden Sie sich telefonisch unter 030-445566 für ein kostenloses Probetraining mit einem persönlichen Trainer an!"
+    ],
+    "translationVi": [
+      "Bạn muốn giải tỏa căng thẳng sau giờ làm và chăm sóc vùng lưng của mình? Vậy hãy đến ngay phòng tập FitAktiv mới trên đường Bahnhofstraße!",
+      "Chúng tôi cung cấp thiết bị tập hiện đại, các lớp Yoga và lớp thể dục trị liệu lưng hằng ngày cùng phòng xông hơi kiểu Phần Lan để thư giãn.",
+      "Ưu đãi mùa xuân đến hết ngày 30 tháng 4: Trải nghiệm phòng tập của chúng tôi hoàn toàn miễn phí và không ràng buộc trong suốt 2 tuần! Sau đó phí hội viên chỉ 34,90 € mỗi tháng.",
+      "Hãy đăng ký qua điện thoại số 030-445566 để nhận một buổi tập thử miễn phí cùng huấn luyện viên cá nhân!"
+    ],
+    "newWords": [
+      {
+        "word": "Stress abbauen",
+        "meaning": "giải tỏa căng thẳng, xả stress"
+      },
+      {
+        "word": "der Rücken",
+        "meaning": "cái lưng"
+      },
+      {
+        "word": "sich entspannen",
+        "meaning": "thư giãn, nghỉ ngơi"
+      },
+      {
+        "word": "unverbindlich",
+        "meaning": "không ràng buộc cam kết hợp đồng"
+      },
+      {
+        "word": "die Mitgliedschaft",
+        "meaning": "tư cách hội viên / gói thành viên"
+      },
+      {
+        "word": "das Probetraining",
+        "meaning": "buổi tập thử"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a2-02-q1",
+        "question": "Tiện ích nào sau đây CÓ trong quảng cáo của phòng tập FitAktiv?",
+        "options": [
+          "Bể bơi ngoài trời dài 50 mét",
+          "Lớp Yoga, lớp tập lưng hằng ngày và phòng xông hơi Sauna",
+          "Sân bóng đá cỏ nhân tạo",
+          "Dịch vụ trông trẻ qua đêm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 2 liệt kê: „moderne Fitnessgeräte, tägliche Yoga- und Rückenschulkurse sowie eine finnische Sauna“."
+      },
+      {
+        "id": "read-a2-02-q2",
+        "question": "Ưu đãi mùa xuân cho phép khách hàng mới làm gì?",
+        "options": [
+          "Tập miễn phí trọn 1 năm đầu",
+          "Tập thử miễn phí và không ràng buộc trong 2 tuần",
+          "Được tặng một chiếc xe đạp thể thao",
+          "Giảm giá phí tháng xuống còn 10 Euro"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Testen Sie unser Studio zwei Wochen lang völlig kostenlos und unverbindlich!“"
+      },
+      {
+        "id": "read-a2-02-q3",
+        "question": "Phí hội viên chính thức hằng tháng sau thời gian tập thử là bao nhiêu?",
+        "options": [
+          "30,00 €",
+          "34,90 €",
+          "49,30 €",
+          "24,90 €"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Danach kostet die Mitgliedschaft nur 34,90 € pro Monat.“"
+      },
+      {
+        "id": "read-a2-02-q4",
+        "question": "Khách hàng đăng ký buổi tập thử cùng huấn luyện viên bằng cách nào?",
+        "options": [
+          "Gửi thư tay qua bưu điện",
+          "Gọi điện thoại tới số 030-445566",
+          "Chỉ nhận đăng ký vào sáng Chủ nhật",
+          "Phải có giấy giới thiệu của bệnh viện"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Melden Sie sich telefonisch unter 030-445566 ... an!“"
+      }
+    ]
+  },
+  {
+    "id": "read-a2-03",
+    "level": "A2",
+    "theme": "Tìm căn hộ",
+    "format": "ad",
+    "titleDe": "Helle 2-Zimmer-Wohnung in Köln-Ehrenfeld zu vermieten",
+    "titleVi": "Cho thuê căn hộ 2 phòng sáng sủa tại quận Köln-Ehrenfeld",
+    "contentDe": [
+      "Ab dem 01. Juli vermieten wir eine frisch renovierte 2-Zimmer-Wohnung (56 m²) im 3. Obergeschoss mit Aufzug in ruhiger Seitenstraße.",
+      "Die Wohnung verfügt über ein großes Wohnzimmer mit Südbalkon, ein Schlafzimmer, ein Bad mit Badewanne sowie eine moderne Einbauküche.",
+      "U-Bahn, Supermärkte und Cafés sind in nur fünf Minuten zu Fuß erreichbar. Haustiere sind nach Absprache erlaubt, aber es ist eine Nichtraucherwohnung.",
+      "Kaltmiete: 740 € + Nebenkosten: 180 € | Kaution: zwei Monatskaltmieten. Bei Interesse senden Sie bitte eine E-Mail mit kurzer Vorstellung an: vermietung-koeln@beispiel.de"
+    ],
+    "translationVi": [
+      "Từ ngày 01 tháng 7, chúng tôi cho thuê căn hộ 2 phòng mới sửa sang lại (56 m²) trên tầng 3 có thang máy tại một con phố nhánh yên tĩnh.",
+      "Căn hộ bao gồm một phòng khách rộng có ban công hướng Nam, một phòng ngủ, phòng tắm có bồn tắm cùng tủ bếp lắp sẵn hiện đại.",
+      "Tàu điện ngầm, siêu thị và quán cà phê chỉ cách 5 phút đi bộ. Thú cưng được phép nuôi sau khi thỏa thuận, nhưng đây là căn hộ không hút thuốc.",
+      "Tiền nhà chưa phí phụ: 740 € + Chi phí phụ: 180 € | Tiền đặt cọc: bằng hai tháng tiền nhà cơ bản. Nếu quan tâm vui lòng gửi email giới thiệu ngắn về: vermietung-koeln@beispiel.de"
+    ],
+    "newWords": [
+      {
+        "word": "renoviert",
+        "meaning": "đã được tân trang, sửa chữa mới"
+      },
+      {
+        "word": "der Aufzug / der Fahrstuhl",
+        "meaning": "thang máy"
+      },
+      {
+        "word": "die Einbauküche",
+        "meaning": "hệ thống bếp và thiết bị lắp sẵn (rất đáng giá khi thuê nhà ở Đức)"
+      },
+      {
+        "word": "die Nebenkosten",
+        "meaning": "chi phí phụ hằng tháng (nước, rác, sưởi chung, vệ sinh...)"
+      },
+      {
+        "word": "die Kaution",
+        "meaning": "tiền đặt cọc thuê nhà (được hoàn lại khi trả nhà đúng hợp đồng)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a2-03-q1",
+        "question": "Điểm cộng tiện nghi nào CÓ sẵn trong căn hộ này?",
+        "options": [
+          "Có sân vườn riêng rộng 100 m²",
+          "Có thang máy, ban công hướng Nam và tủ bếp lắp sẵn (Einbauküche)",
+          "Có gara đỗ miễn phí cho 2 ô tô",
+          "Có đầy đủ giường tủ và tivi sẵn"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tin đăng nêu rõ: „mit Aufzug“, „Südbalkon“ và „eine moderne Einbauküche“."
+      },
+      {
+        "id": "read-a2-03-q2",
+        "question": "Quy định về thú cưng và hút thuốc của căn hộ như thế nào?",
+        "options": [
+          "Cấm tuyệt đối mọi thú cưng nhưng được hút thuốc",
+          "Thú cưng được phép sau khi trao đổi thỏa thuận, không hút thuốc trong nhà",
+          "Được phép nuôi chó mèo và hút thuốc tự do",
+          "Chỉ cho phép người độc thân không nuôi thú cưng"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Haustiere sind nach Absprache erlaubt, aber es ist eine Nichtraucherwohnung.“"
+      },
+      {
+        "id": "read-a2-03-q3",
+        "question": "Người thuê cần đóng khoản tiền đặt cọc (Kaution) là bao nhiêu?",
+        "options": [
+          "740 € (1 tháng Kaltmiete)",
+          "1.480 € (2 tháng Kaltmiete)",
+          "180 €",
+          "Không cần tiền đặt cọc"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Kaution: zwei Monatskaltmieten“ = 2 × 740 € = 1.480 €."
+      },
+      {
+        "id": "read-a2-03-q4",
+        "question": "Từ căn hộ đi bộ ra ga tàu điện ngầm mất bao lâu?",
+        "options": [
+          "Chỉ 5 phút đi bộ",
+          "20 phút đi bộ",
+          "Phải bắt xe buýt 15 phút",
+          "30 phút đi bộ"
+        ],
+        "correctIndex": 0,
+        "explanation": "„U-Bahn, Supermärkte und Cafés sind in nur fünf Minuten zu Fuß erreichbar.“"
+      }
+    ]
+  },
+  {
+    "id": "read-a2-04",
+    "level": "A2",
+    "theme": "Du lịch",
+    "format": "article",
+    "titleDe": "Mit dem Deutschlandticket günstig durch das ganze Land reisen",
+    "titleVi": "Du lịch tiết kiệm khắp cả nước Đức với vé tháng Deutschlandticket",
+    "contentDe": [
+      "Wer in Deutschland lebt oder längere Zeit reist, kennt das beliebte Deutschlandticket. Für einen festen Monatspreis kann man im ganzen Land alle öffentlichen Nahverkehrsmittel nutzen.",
+      "Dazu gehören U-Bahnen, S-Bahnen, Straßenbahnen, Linienbusse sowie alle Regionalzüge (RB und RE) in der zweiten Klasse – egal in welchem Bundesland man unterwegs ist.",
+      "Wichtig zu wissen: Das Ticket gilt NICHT für Fernzüge wie ICE, IC oder EC und auch nicht für Fernbusse. Dafür muss man weiterhin eine separate Fahrkarte kaufen.",
+      "Besonders schön für Ausflüge am Wochenende: Man kann spontan ans Meer an die Ostsee oder in die bayerischen Alpen fahren, ohne vorher lange nach Tarifen zu suchen."
+    ],
+    "translationVi": [
+      "Bất kỳ ai sống ở Đức hoặc du lịch dài ngày đều biết đến tấm vé Deutschlandticket rất được ưa chuộng. Với một mức giá cố định hằng tháng, người dùng có thể sử dụng toàn bộ phương tiện giao thông công cộng nội vùng trên khắp cả nước.",
+      "Bao gồm tàu điện ngầm (U-Bahn), tàu ngoại ô (S-Bahn), tàu điện mặt đất, xe buýt tuyến cũng như tất cả tàu địa phương/liên vùng (RB và RE) hạng ghế thứ hai – bất kể bạn đang đi ở bang nào.",
+      "Điều quan trọng cần lưu ý: Tấm vé này KHÔNG có hiệu lực cho tàu cao tốc đường dài như ICE, IC hay EC và cũng không dùng được cho xe khách đường dài. Với các phương tiện đó, bạn vẫn phải mua vé riêng.",
+      "Đặc biệt tuyệt vời cho các chuyến dã ngoại cuối tuần: Bạn có thể ngẫu hứng đi ra biển Baltic (Ostsee) hoặc tới dãy núi Alps bang Bayern mà không cần tốn thời gian tra cứu bảng giá vé phức tạp."
+    ],
+    "newWords": [
+      {
+        "word": "öffentliche Nahverkehrsmittel",
+        "meaning": "các phương tiện giao thông công cộng nội vùng/địa phương"
+      },
+      {
+        "word": "das Bundesland",
+        "meaning": "bang (nước Đức gồm 16 bang)"
+      },
+      {
+        "word": "der Fernzug",
+        "meaning": "tàu đường dài tốc độ cao (ICE, IC, EC)"
+      },
+      {
+        "word": "gelten (gilt)",
+        "meaning": "có giá trị, có hiệu lực"
+      },
+      {
+        "word": "der Ausflug",
+        "meaning": "chuyến đi chơi ngắn ngày / dã ngoại"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a2-04-q1",
+        "question": "Với vé Deutschlandticket, hành khách được phép đi loại phương tiện nào sau đây?",
+        "options": [
+          "Tàu cao tốc ICE hạng nhất",
+          "Tất cả U-Bahn, S-Bahn, xe buýt tuyến và tàu vùng RB/RE hạng hai khắp nước Đức",
+          "Máy bay nội địa giữa Berlin và München",
+          "Xe khách đường dài quốc tế"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 2 nêu rõ vé áp dụng cho U-Bahn, S-Bahn, Straßenbahn, Linienbus và Regionalzüge (RB/RE) hạng 2 trên mọi bang."
+      },
+      {
+        "id": "read-a2-04-q2",
+        "question": "Vé Deutschlandticket KHÔNG có hiệu lực trên phương tiện nào?",
+        "options": [
+          "Tàu điện ngầm U-Bahn ở Hamburg",
+          "Tàu vùng RE đi dãy Alps",
+          "Tàu đường dài ICE, IC, EC và xe khách đường dài (Fernbusse)",
+          "Xe buýt công cộng trong thành phố"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đoạn 3 nhấn mạnh: „Das Ticket gilt NICHT für Fernzüge wie ICE, IC oder EC und auch nicht für Fernbusse.“"
+      },
+      {
+        "id": "read-a2-04-q3",
+        "question": "Vé Deutschlandticket có bị giới hạn trong một thành phố duy nhất không?",
+        "options": [
+          "Có, chỉ đi được trong thành phố nơi đăng ký hộ khẩu",
+          "Không, dùng được ở tất cả các bang trên toàn nước Đức",
+          "Chỉ dùng được ở miền Nam nước Đức",
+          "Chỉ dùng được từ thứ Hai đến thứ Sáu"
+        ],
+        "correctIndex": 1,
+        "explanation": "„im ganzen Land ... egal in welchem Bundesland man unterwegs ist.“"
+      },
+      {
+        "id": "read-a2-04-q4",
+        "question": "Theo bài viết, lợi ích thú vị của tấm vé này vào dịp cuối tuần là gì?",
+        "options": [
+          "Được giảm 50% tiền phòng khách sạn",
+          "Có thể ngẫu hứng đi dã ngoại ra biển Ostsee hoặc núi Alps mà không lo tra bảng giá vé vùng",
+          "Được miễn phí vé vào tất cả bảo tàng",
+          "Được phục vụ đồ ăn miễn phí trên tàu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn cuối giải thích người dùng có thể tự do đi chơi xa bằng tàu vùng mà không cần tra cứu hệ thống giá vé rắc rối."
+      }
+    ]
+  },
+  {
+    "id": "read-a2-05",
+    "level": "A2",
+    "theme": "Đặt phòng khách sạn",
+    "format": "email",
+    "titleDe": "Buchungsbestätigung – Hotel Alpenblick in Garmisch",
+    "titleVi": "Xác nhận đặt phòng – Khách sạn Alpenblick tại Garmisch",
+    "contentDe": [
+      "Sehr geehrte Frau Hoang,",
+      "vielen Dank für Ihre Reservierung in unserem Hotel Alpenblick! Gerne bestätigen wir Ihnen ein ruhiges Doppelzimmer mit Bergblick vom 14. bis zum 17. August (drei Übernachtungen für zwei Personen).",
+      "Der Gesamtpreis beträgt 390 Euro inklusive Frühstücksbuffet und kostenlosem Parkplatz vor dem Hotel. Die Kurtaxe von 3 Euro pro Person und Nacht zahlen Sie bitte direkt vor Ort.",
+      "Check-in ist am Anreisetag ab 15:00 Uhr möglich. Sollten Sie nach 20:00 Uhr anreisen, informieren Sie unsere Rezeption bitte kurz telefonisch, damit wir Ihren Schlüssel im Safe hinterlegen. Mit freundlichen Grüßen, Familie Huber"
+    ],
+    "translationVi": [
+      "Kính gửi cô Hoàng,",
+      "cảm ơn cô rất nhiều vì đã đặt phòng tại khách sạn Alpenblick của chúng tôi! Chúng tôi hân hạnh xác nhận cho cô một phòng đôi yên tĩnh có tầm nhìn hướng núi từ ngày 14 đến ngày 17 tháng 8 (ba đêm lưu trú cho hai người).",
+      "Tổng chi phí là 390 Euro đã bao gồm tiệc buffet sáng và chỗ đỗ xe miễn phí trước khách sạn. Khoản phí du lịch địa phương (Kurtaxe) 3 Euro/người/đêm xin vui lòng thanh toán trực tiếp tại quầy.",
+      "Nhận phòng (Check-in) bắt đầu từ 15:00 vào ngày đến. Trong trường hợp quý khách đến muộn sau 20:00, xin vui lòng báo ngắn gọn qua điện thoại cho lễ tân để chúng tôi gửi chìa khóa trong két an toàn. Trân trọng, Gia đình Huber"
+    ],
+    "newWords": [
+      {
+        "word": "bestätigen",
+        "meaning": "xác nhận"
+      },
+      {
+        "word": "die Übernachtung",
+        "meaning": "đêm lưu trú tại khách sạn"
+      },
+      {
+        "word": "der Bergblick",
+        "meaning": "tầm nhìn hướng ra núi"
+      },
+      {
+        "word": "der Anreisetag",
+        "meaning": "ngày đến nhận phòng",
+        "note": "Ngày trả phòng rời đi: der Abreisetag"
+      },
+      {
+        "word": "hinterlegen",
+        "meaning": "gửi lại, cất sẵn (chìa khóa, giấy tờ) cho ai"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a2-05-q1",
+        "question": "Cô Hoàng đã đặt loại phòng như thế nào và trong mấy đêm?",
+        "options": [
+          "Hai phòng đơn trong 4 đêm",
+          "Một phòng đôi yên tĩnh hướng núi trong 3 đêm",
+          "Một căn hộ gia đình hướng hồ trong 7 đêm",
+          "Một giường tầng tập thể trong 2 đêm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 2 xác nhận: „ein ruhiges Doppelzimmer mit Bergblick ... drei Übernachtungen für zwei Personen.“"
+      },
+      {
+        "id": "read-a2-05-q2",
+        "question": "Dịch vụ nào ĐÃ bao gồm trong mức giá 390 Euro?",
+        "options": [
+          "Buffet sáng và chỗ đỗ xe trước khách sạn",
+          "Bữa tối ba món và vé cáp treo lên núi",
+          "Thuế du lịch địa phương (Kurtaxe) và dịch vụ giặt là",
+          "Đưa đón bằng xe riêng từ sân bay München"
+        ],
+        "correctIndex": 0,
+        "explanation": "„390 Euro inklusive Frühstücksbuffet und kostenlosem Parkplatz vor dem Hotel.“"
+      },
+      {
+        "id": "read-a2-05-q3",
+        "question": "Khách có thể bắt đầu nhận phòng (Check-in) từ mấy giờ?",
+        "options": [
+          "Từ 11:00 trưa",
+          "Từ 12:00 trưa",
+          "Từ 15:00 chiều",
+          "Chỉ sau 20:00 tối"
+        ],
+        "correctIndex": 2,
+        "explanation": "„Check-in ist am Anreisetag ab 15:00 Uhr möglich.“"
+      },
+      {
+        "id": "read-a2-05-q4",
+        "question": "Khách cần làm gì nếu đến khách sạn muộn sau 20:00 tối?",
+        "options": [
+          "Phải thuê khách sạn khác ngủ tạm đêm đầu",
+          "Gọi điện báo trước cho lễ tân để khách sạn để chìa khóa trong két (Safe)",
+          "Trả thêm phí phạt 50 Euro",
+          "Không cần báo vì lễ tân trực 24/24"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Sollten Sie nach 20:00 Uhr anreisen, informieren Sie unsere Rezeption bitte kurz telefonisch, damit wir Ihren Schlüssel im Safe hinterlegen.“"
+      }
+    ]
+  },
+  {
+    "id": "read-a2-06",
+    "level": "A2",
+    "theme": "Sức khỏe",
+    "format": "article",
+    "titleDe": "Fünf einfache Tipps gegen Müdigkeit im Büroalltag",
+    "titleVi": "Năm mẹo đơn giản chống mệt mỏi trong công việc văn phòng",
+    "contentDe": [
+      "Viele Menschen sitzen beruflich acht Stunden am Tag vor dem Bildschirm. Oft führt das am Nachmittag zu Kopfschmerzen, Rückenschmerzen und starker Müdigkeit.",
+      "Experten raten deshalb zu kleinen Gewohnheiten: Erstens sollte man jede Stunde kurz aufstehen, das Fenster öffnen und frische Luft ins Zimmer lassen.",
+      "Zweitens trinken viele Büroangestellte zu viel Kaffee, aber zu wenig Wasser. Mindestens anderthalb bis zwei Liter Wasser oder ungesüßter Kräutertee pro Tag halten das Gehirn fit.",
+      "Und drittens hilft ein kurzer Spaziergang in der Mittagspause viel besser als das Handy am Schreibtisch – schon fünfzehn Minuten Tageslicht geben neue Energie!"
+    ],
+    "translationVi": [
+      "Nhiều người do tính chất công việc phải ngồi tám tiếng mỗi ngày trước màn hình máy tính. Điều này vào buổi chiều thường dẫn tới đau đầu, đau lưng và mệt mỏi rã rời.",
+      "Các chuyên gia vì vậy khuyên nên duy trì những thói quen nhỏ: Thứ nhất, mỗi tiếng nên đứng dậy một lát, mở cửa sổ và đón không khí trong lành vào phòng.",
+      "Thứ hai, nhiều nhân viên văn phòng uống quá nhiều cà phê nhưng lại quá ít nước lọc. Ít nhất 1,5 đến 2 lít nước hoặc trà thảo mộc không đường mỗi ngày giúp não bộ tỉnh táo.",
+      "Và thứ ba, một cuộc đi bộ ngắn trong giờ nghỉ trưa hiệu quả hơn nhiều so với việc lướt điện thoại tại bàn làm việc – chỉ 15 phút tiếp xúc ánh sáng tự nhiên đã mang lại nguồn năng lượng mới!"
+    ],
+    "newWords": [
+      {
+        "word": "der Bildschirm",
+        "meaning": "màn hình (máy tính, tivi)"
+      },
+      {
+        "word": "die Müdigkeit",
+        "meaning": "sự mệt mỏi, buồn ngủ",
+        "note": "Từ tính từ müde + hậu tố -keit"
+      },
+      {
+        "word": "die Gewohnheit",
+        "meaning": "thói quen"
+      },
+      {
+        "word": "anderthalb",
+        "meaning": "một rưỡi (1,5)",
+        "note": "anderthalb Liter = 1,5 lít"
+      },
+      {
+        "word": "ungesüßt",
+        "meaning": "không pha đường / không ngọt"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a2-06-q1",
+        "question": "Theo bài báo, việc ngồi 8 tiếng mỗi ngày trước màn hình thường gây ra vấn đề gì vào buổi chiều?",
+        "options": [
+          "Đau đầu, đau lưng và mệt mỏi",
+          "Sốt cao và viêm họng",
+          "Đau dạ dày cấp tính",
+          "Tăng cân ngay lập tức"
+        ],
+        "correctIndex": 0,
+        "explanation": "Đoạn 1 nêu: „führt das am Nachmittag zu Kopfschmerzen, Rückenschmerzen und starker Müdigkeit.“"
+      },
+      {
+        "id": "read-a2-06-q2",
+        "question": "Sai lầm phổ biến trong thói quen uống nước của dân văn phòng được nêu trong bài là gì?",
+        "options": [
+          "Uống quá nhiều nước lạnh có đá",
+          "Uống quá nhiều cà phê nhưng quá ít nước lọc",
+          "Chỉ uống sữa tươi cả ngày",
+          "Uống quá nhiều nước cam buổi tối"
+        ],
+        "correctIndex": 1,
+        "explanation": "„trinken viele Büroangestellte zu viel Kaffee, aber zu wenig Wasser.“"
+      },
+      {
+        "id": "read-a2-06-q3",
+        "question": "Các chuyên gia khuyên nên uống bao nhiêu nước hoặc trà thảo mộc không đường mỗi ngày?",
+        "options": [
+          "Nửa lít (0,5 l)",
+          "Đúng một lít (1,0 l)",
+          "Ít nhất 1,5 đến 2 lít",
+          "Trên 5 lít"
+        ],
+        "correctIndex": 2,
+        "explanation": "„Mindestens anderthalb bis zwei Liter Wasser oder ungesüßter Kräutertee pro Tag“ (anderthalb = 1,5)."
+      },
+      {
+        "id": "read-a2-06-q4",
+        "question": "Hoạt động nào trong giờ nghỉ trưa được khuyên làm thay vì ngồi xem điện thoại?",
+        "options": [
+          "Ngủ gục trên bàn làm việc 1 tiếng",
+          "Đi bộ ngắn khoảng 15 phút dưới ánh sáng ban ngày",
+          "Chơi trò chơi điện tử trên máy tính",
+          "Ăn thật nhiều bánh ngọt"
+        ],
+        "correctIndex": 1,
+        "explanation": "„ein kurzer Spaziergang in der Mittagspause ... schon fünfzehn Minuten Tageslicht geben neue Energie!“"
+      }
+    ]
+  },
+  {
+    "id": "read-a2-07",
+    "level": "A2",
+    "theme": "Khám bác sĩ",
+    "format": "notice",
+    "titleDe": "Praxisinfo – Hausarztpraxis Dr. med. Katharina Vogt",
+    "titleVi": "Thông tin phòng khám – Phòng khám bác sĩ gia đình TS. Y khoa Katharina Vogt",
+    "contentDe": [
+      "Sprechzeiten: Montag, Dienstag und Donnerstag von 8:00 bis 12:30 Uhr sowie von 15:00 bis 18:00 Uhr. Mittwoch und Freitag nur vormittags von 8:00 bis 13:00 Uhr.",
+      "Offene Akutsprechstunde (ohne Termin bei plötzlicher Krankheit): täglich von 8:00 bis 9:00 Uhr. Für Vorsorgeuntersuchungen und Impfungen vereinbaren Sie bitte vorab online oder telefonisch einen Termin.",
+      "Bitte denken Sie bei jedem Besuch im neuen Quartal unbedingt an Ihre elektronische Gesundheitskarte!",
+      "Außerhalb unserer Sprechzeiten erreichen Sie am Abend und am Wochenende den ärztlichen Bereitschaftsdienst unter der kostenlosen Nummer 116 117 (bei lebensbedrohlichen Notfällen wählen Sie bitte sofort 112)."
+    ],
+    "translationVi": [
+      "Giờ khám bệnh: Thứ Hai, thứ Ba và thứ Năm từ 8:00 đến 12:30 và chiều từ 15:00 đến 18:00. Thứ Tư và thứ Sáu chỉ khám buổi sáng từ 8:00 đến 13:00.",
+      "Giờ khám bệnh cấp tính không cần hẹn trước (khi ốm đột xuất): hằng ngày từ 8:00 đến 9:00 sáng. Đối với khám sức khỏe định kỳ và tiêm chủng, vui lòng đặt lịch hẹn trước qua mạng hoặc điện thoại.",
+      "Xin quý bệnh nhân nhớ luôn mang theo thẻ bảo hiểm sức khỏe điện tử trong lần khám đầu tiên của mỗi quý mới!",
+      "Ngoài giờ làm việc của phòng khám vào buổi tối và cuối tuần, quý vị liên hệ dịch vụ bác sĩ trực qua số miễn phí 116 117 (trong trường hợp cấp cứu nguy hiểm tính mạng xin gọi ngay 112)."
+    ],
+    "newWords": [
+      {
+        "word": "die Sprechzeit / Sprechstunde",
+        "meaning": "giờ khám bệnh của bác sĩ"
+      },
+      {
+        "word": "die Vorsorgeuntersuchung",
+        "meaning": "khám sức khỏe tổng quát / tầm soát định kỳ"
+      },
+      {
+        "word": "die Impfung",
+        "meaning": "việc tiêm chủng vắc-xin"
+      },
+      {
+        "word": "das Quartal",
+        "meaning": "quý trong năm (3 tháng)"
+      },
+      {
+        "word": "der Notfall",
+        "meaning": "trường hợp khẩn cấp / cấp cứu"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a2-07-q1",
+        "question": "Vào chiều thứ Tư và chiều thứ Sáu, phòng khám hoạt động như thế nào?",
+        "options": [
+          "Khám bình thường từ 15:00 đến 18:00",
+          "Không làm việc buổi chiều (chỉ khám buổi sáng 8:00 – 13:00)",
+          "Mở cửa đến 20:00 tối",
+          "Chỉ khám cho trẻ sơ sinh"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 1 ghi rõ: „Mittwoch und Freitag nur vormittags von 8:00 bis 13:00 Uhr.“"
+      },
+      {
+        "id": "read-a2-07-q2",
+        "question": "Nếu sáng sớm bị sốt đột xuất và chưa có lịch hẹn, bệnh nhân nên đến phòng khám vào khung giờ nào?",
+        "options": [
+          "Từ 8:00 đến 9:00 sáng (Offene Akutsprechstunde)",
+          "Lúc 12:30 trưa",
+          "Từ 17:00 đến 18:00 chiều",
+          "Không được phép đến nếu chưa đặt lịch trước 1 tuần"
+        ],
+        "correctIndex": 0,
+        "explanation": "„Offene Akutsprechstunde (ohne Termin bei plötzlicher Krankheit): täglich von 8:00 bis 9:00 Uhr.“"
+      },
+      {
+        "id": "read-a2-07-q3",
+        "question": "Khi cần tiêm chủng (Impfung), bệnh nhân phải làm gì?",
+        "options": [
+          "Cứ đến thẳng lúc 18 giờ chiều",
+          "Đặt lịch hẹn trước trực tuyến hoặc qua điện thoại",
+          "Ra thẳng hiệu thuốc để tiêm",
+          "Gọi số cấp cứu 112"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Für Vorsorgeuntersuchungen und Impfungen vereinbaren Sie bitte vorab online oder telefonisch einen Termin.“"
+      },
+      {
+        "id": "read-a2-07-q4",
+        "question": "Ở Đức, khi bị ốm vào cuối tuần (không nguy hiểm tính mạng) và phòng khám đóng cửa, bạn gọi số nào để gặp dịch vụ bác sĩ trực?",
+        "options": [
+          "110",
+          "112",
+          "116 117",
+          "118 80"
+        ],
+        "correctIndex": 2,
+        "explanation": "116 117 là số tổng đài y tế trực ngoài giờ hành chính trên toàn nước Đức; 112 dành cho cấp cứu nguy kịch tính mạng."
+      }
+    ]
+  },
+  {
+    "id": "read-a2-08",
+    "level": "A2",
+    "theme": "Cuộc hẹn",
+    "format": "message",
+    "titleDe": "Termin für das gemeinsame Lernprojekt verschieben",
+    "titleVi": "Dời lịch hẹn làm bài tập nhóm chung",
+    "contentDe": [
+      "[14:10] David: Hallo Linh! Wir wollten uns doch morgen Nachmittag um 15 Uhr in der Universitätsbibliothek treffen, um unser Referat vorzubereiten.",
+      "[14:12] David: Mir ist leider kurzfristig etwas dazwischengekommen: Mein Zahnarzt hat meinen Kontrolltermin auf morgen 15:30 Uhr verlegt.",
+      "[14:15] Linh: Hallo David! Kein Stress, das kann passieren. Passt es dir stattdessen am Donnerstag nach der Vorlesung, so gegen 16:30 Uhr im Café Campus?",
+      "[14:17] David: Donnerstag um 16:30 Uhr klappt super! Ich bringe meinen Laptop mit und schicke dir heute Abend schon meine Notizen per E-Mail."
+    ],
+    "translationVi": [
+      "[14:10] David: Chào Linh! Đáng lẽ chiều mai lúc 15 giờ chúng mình hẹn gặp nhau ở thư viện trường đại học để chuẩn bị bài thuyết trình.",
+      "[14:12] David: Tiếc là mình có việc đột xuất xen ngang: Nha sĩ của mình vừa chuyển lịch khám kiểm tra sang 15:30 chiều mai.",
+      "[14:15] Linh: Chào David! Đừng lo, chuyện bình thường mà. Thay vào đó chiều thứ Năm sau giờ giảng, tầm khoảng 16:30 ở quán Café Campus có tiện cho cậu không?",
+      "[14:17] David: Thứ Năm lúc 16:30 hợp lý quá! Mình sẽ mang máy tính xách tay theo và tối nay gửi trước phần ghi chú của mình qua email cho cậu nhé."
+    ],
+    "newWords": [
+      {
+        "word": "das Referat",
+        "meaning": "bài thuyết trình học thuật (ở trường đại học/phổ thông)"
+      },
+      {
+        "word": "kurzfristig",
+        "meaning": "đột xuất, gấp gáp sát giờ"
+      },
+      {
+        "word": "etwas kommt dazwischen",
+        "meaning": "có việc bận bất ngờ xen ngang"
+      },
+      {
+        "word": "stattdessen",
+        "meaning": "thay vào đó"
+      },
+      {
+        "word": "die Vorlesung",
+        "meaning": "bài giảng trên giảng đường đại học"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a2-08-q1",
+        "question": "Ban đầu David và Linh hẹn gặp nhau để làm gì?",
+        "options": [
+          "Đi mua sách giáo khoa cũ",
+          "Chuẩn bị bài thuyết trình chung (Referat)",
+          "Tổ chức tiệc chia tay học kỳ",
+          "Đi khám nha khoa cùng nhau"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tin nhắn đầu tiên: „um unser Referat vorzubereiten“."
+      },
+      {
+        "id": "read-a2-08-q2",
+        "question": "Vì sao David phải xin dời buổi hẹn chiều mai?",
+        "options": [
+          "Vì thư viện trường đóng cửa bảo trì",
+          "Vì nha sĩ chuyển lịch khám của cậu ấy sang 15:30 ngày mai",
+          "Vì máy tính xách tay của cậu ấy bị hỏng",
+          "Vì cậu ấy phải đi làm thêm ở quán cà phê"
+        ],
+        "correctIndex": 1,
+        "explanation": "David viết: „Mein Zahnarzt hat meinen Kontrolltermin auf morgen 15:30 Uhr verlegt.“"
+      },
+      {
+        "id": "read-a2-08-q3",
+        "question": "Hai bạn thống nhất gặp lại vào thời gian và địa điểm mới nào?",
+        "options": [
+          "Thứ Tư lúc 15:00 tại thư viện",
+          "Thứ Năm khoảng 16:30 tại quán Café Campus",
+          "Thứ Sáu lúc 10:00 tại căng-tin",
+          "Họp online qua mạng tối nay"
+        ],
+        "correctIndex": 1,
+        "explanation": "Linh đề xuất „am Donnerstag ... gegen 16:30 Uhr im Café Campus“ và David đồng ý ngay."
+      },
+      {
+        "id": "read-a2-08-q4",
+        "question": "Tối nay David sẽ làm gì trước?",
+        "options": [
+          "In toàn bộ slide ra giấy",
+          "Gửi trước các ghi chú (Notizen) của mình qua email cho Linh",
+          "Gọi điện cho giáo sư hướng dẫn",
+          "Đặt bàn tại nhà hàng"
+        ],
+        "correctIndex": 1,
+        "explanation": "„schicke dir heute Abend schon meine Notizen per E-Mail.“"
+      }
+    ]
+  },
+  {
+    "id": "read-a2-09",
+    "level": "A2",
+    "theme": "Kỳ nghỉ ở Đức",
+    "format": "story",
+    "titleDe": "Ein unvergesslicher Sommerurlaub am Bodensee",
+    "titleVi": "Kỳ nghỉ hè đáng nhớ bên hồ Bodensee",
+    "contentDe": [
+      "Im letzten Juli haben mein Freund und ich eine Woche Urlaub am Bodensee im Süden von Deutschland gemacht. Wir haben nicht im Hotel geschlafen, sondern eine kleine Ferienwohnung in Konstanz gemietet.",
+      "Jeden Tag haben wir Fahrräder ausgeliehen und sind auf dem Radweg direkt am See entlanggefahren. Von dort konnte man bei klarem Wetter sogar die schneebedeckten Alpen in der Schweiz sehen!",
+      "Am schönsten war unser Ausflug mit der Fähre zur Blumeninsel Mainau. Überall haben tausende Rosen geblüht und es gab ein großes Schmetterlingshaus.",
+      "Obwohl es am letzten Tag ein starkes Gewitter gab, war es unsere bisher schönste Reise. Nächstes Jahr möchten wir unbedingt wiederkommen."
+    ],
+    "translationVi": [
+      "Vào tháng 7 năm ngoái, bạn trai tôi và tôi đã có kỳ nghỉ một tuần tại hồ Bodensee ở miền Nam nước Đức. Chúng tôi không ngủ ở khách sạn mà thuê một căn hộ nghỉ dưỡng nhỏ tại Konstanz.",
+      "Mỗi ngày chúng tôi đều thuê xe đạp và đạp dọc theo làn đường xe đạp ngay sát bờ hồ. Từ đó vào hôm trời quang đãng, người ta thậm chí nhìn thấy dãy núi Alps phủ tuyết bên Thụy Sĩ!",
+      "Đẹp nhất là chuyến đi phà của chúng tôi ra đảo hoa Mainau. Khắp nơi hàng ngàn đóa hoa hồng nở rộ và còn có một nhà bướm rất lớn.",
+      "Mặc dù vào ngày cuối cùng có một cơn giông lớn, đó vẫn là chuyến đi đẹp nhất từ trước đến nay của chúng tôi. Năm sau nhất định chúng tôi muốn quay lại."
+    ],
+    "newWords": [
+      {
+        "word": "die Ferienwohnung",
+        "meaning": "căn hộ cho thuê nghỉ dưỡng ngắn hạn"
+      },
+      {
+        "word": "ausleihen (ausgeliehen)",
+        "meaning": "thuê / mượn (xe đạp, sách, dụng cụ)"
+      },
+      {
+        "word": "die Fähre",
+        "meaning": "chuyến phà qua sông/hồ/biển"
+      },
+      {
+        "word": "blühen (geblüht)",
+        "meaning": "nở hoa"
+      },
+      {
+        "word": "obwohl (+ Nebensatz)",
+        "meaning": "mặc dù (liên từ phụ thuộc đưa động từ về cuối mệnh đề)"
+      },
+      {
+        "word": "das Gewitter",
+        "meaning": "cơn giông bão có sấm sét"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a2-09-q1",
+        "question": "Hai nhân vật trong bài đã lưu trú ở đâu trong kỳ nghỉ bên hồ Bodensee?",
+        "options": [
+          "Trong một khách sạn 5 sao",
+          "Cắm trại bằng lều ngoài bãi cỏ",
+          "Thuê một căn hộ nghỉ dưỡng nhỏ (Ferienwohnung) ở Konstanz",
+          "Ở nhờ nhà họ hàng tại Thụy Sĩ"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đoạn 1 kể: „Wir haben nicht im Hotel geschlafen, sondern eine kleine Ferienwohnung in Konstanz gemietet.“"
+      },
+      {
+        "id": "read-a2-09-q2",
+        "question": "Họ đã di chuyển ra đảo hoa Mainau bằng phương tiện gì?",
+        "options": [
+          "Đi bộ qua cầu gỗ",
+          "Đi bằng phà (mit der Fähre)",
+          "Đi bằng tàu ngầm",
+          "Lái xe buýt"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 3 viết: „unser Ausflug mit der Fähre zur Blumeninsel Mainau.“"
+      },
+      {
+        "id": "read-a2-09-q3",
+        "question": "Trên đảo Mainau có điều gì đặc biệt ấn tượng?",
+        "options": [
+          "Sân trượt tuyết mùa hè",
+          "Hàng ngàn hoa hồng nở rộ và một nhà bướm lớn (Schmetterlingshaus)",
+          "Lâu đài cổ của nhà vua",
+          "Chợ hải sản đêm"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Überall haben tausende Rosen geblüht und es gab ein großes Schmetterlingshaus.“"
+      },
+      {
+        "id": "read-a2-09-q4",
+        "question": "Thời tiết vào ngày cuối cùng của chuyến đi như thế nào?",
+        "options": [
+          "Nắng nóng 38 độ C",
+          "Có tuyết rơi dày",
+          "Có một cơn giông lớn (ein starkes Gewitter)",
+          "Sương mù cả ngày nhưng không mưa"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đoạn 4 viết: „Obwohl es am letzten Tag ein starkes Gewitter gab...“"
+      }
+    ]
+  },
+  {
+    "id": "read-a2-10",
+    "level": "A2",
+    "theme": "Xin việc",
+    "format": "email",
+    "titleDe": "Bewerbung um eine Teilzeitstelle im Buchladen „Lesewelt“",
+    "titleVi": "Thư ứng tuyển vị trí bán thời gian tại hiệu sách „Lesewelt“",
+    "contentDe": [
+      "Sehr geehrter Herr Richter,",
+      "mit großem Interesse habe ich Ihre Stellenanzeige im Schaufenster gelesen und bewerbe mich hiermit um die Teilzeitstelle als Verkäuferin in Ihrer Buchhandlung.",
+      "Zurzeit studiere ich Germanistik im vierten Semester an der Universität Bonn. Da ich selbst leidenschaftlich gern lese, berate ich Kundinnen und Kunden freundlich und kompetent.",
+      "Letztes Jahr habe ich bereits sechs Monate in einer Stadtbibliothek gearbeitet und kenne mich gut mit Kassensystemen aus. Ich kann jeden Nachmittag ab 14 Uhr sowie samstags arbeiten. Meinen Lebenslauf finden Sie im Anhang. Über eine Einladung zum Vorstellungsgespräch freue ich mich sehr! Mit freundlichen Grüßen, Phuong Le"
+    ],
+    "translationVi": [
+      "Kính gửi ông Richter,",
+      "tôi đã đọc thông báo tuyển dụng trên khung kính trưng bày của cửa hàng với sự quan tâm lớn và qua thư này xin ứng tuyển vào vị trí nhân viên bán hàng bán thời gian tại hiệu sách của ông.",
+      "Hiện tại tôi đang học ngành Ngôn ngữ & Văn học Đức học kỳ thứ tư tại Đại học Bonn. Vì bản thân rất đam mê đọc sách, tôi có thể tư vấn cho khách hàng một cách thân thiện và am hiểu.",
+      "Năm ngoái tôi đã làm việc sáu tháng tại thư viện thành phố và sử dụng thành thạo hệ thống máy thu ngân. Tôi có thể làm việc mọi buổi chiều từ 14 giờ cũng như ngày thứ Bảy. Sơ yếu lý lịch của tôi nằm trong tệp đính kèm. Tôi rất mong nhận được lời mời phỏng vấn! Trân trọng, Lê Phương"
+    ],
+    "newWords": [
+      {
+        "word": "die Stellenanzeige",
+        "meaning": "thông báo đăng tuyển dụng việc làm"
+      },
+      {
+        "word": "die Teilzeitstelle",
+        "meaning": "vị trí việc làm bán thời gian (Part-time)",
+        "note": "Toàn thời gian: die Vollzeitstelle"
+      },
+      {
+        "word": "sich bewerben um + Akkusativ",
+        "meaning": "nộp đơn ứng tuyển vào vị trí gì"
+      },
+      {
+        "word": "beraten (berät)",
+        "meaning": "tư vấn cho khách hàng"
+      },
+      {
+        "word": "sich auskennen mit + Dativ",
+        "meaning": "am hiểu, thành thạo về cái gì"
+      },
+      {
+        "word": "im Anhang",
+        "meaning": "trong tệp đính kèm (của email)"
+      }
+    ],
+    "questions": [
+      {
+        "id": "read-a2-10-q1",
+        "question": "Phương biết đến thông tin tuyển dụng của hiệu sách bằng cách nào?",
+        "options": [
+          "Qua giới thiệu của một người bạn",
+          "Đọc thông báo dán trên khung kính trưng bày (im Schaufenster) của hiệu sách",
+          "Nghe quảng cáo trên đài phát thanh",
+          "Từ trung tâm giới thiệu việc làm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 2 viết: „mit großem Interesse habe ich Ihre Stellenanzeige im Schaufenster gelesen.“"
+      },
+      {
+        "id": "read-a2-10-q2",
+        "question": "Hiện tại Phương đang làm gì tại thành phố Bonn?",
+        "options": [
+          "Học trung học phổ thông",
+          "Sinh viên năm hai (học kỳ 4) ngành Ngữ văn Đức tại Đại học Bonn",
+          "Làm kế toán toàn thời gian",
+          "Vừa mới tốt nghiệp thạc sĩ kinh tế"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Zurzeit studiere ich Germanistik im vierten Semester an der Universität Bonn.“"
+      },
+      {
+        "id": "read-a2-10-q3",
+        "question": "Phương đã có kinh nghiệm thực tế nào liên quan đến công việc?",
+        "options": [
+          "Từng mở quán cà phê riêng 2 năm",
+          "Đã làm việc 6 tháng ở thư viện thành phố và thành thạo hệ thống thu ngân",
+          "Từng là nhà văn xuất bản tiểu thuyết",
+          "Chưa từng đi làm thêm bao giờ"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn 4 nêu: „bereits sechs Monate in einer Stadtbibliothek gearbeitet und kenne mich gut mit Kassensystemen aus.“"
+      },
+      {
+        "id": "read-a2-10-q4",
+        "question": "Phương có thể đi làm vào những khung thời gian nào?",
+        "options": [
+          "Chỉ các buổi sáng từ 8:00 đến 12:00",
+          "Mỗi buổi chiều từ 14:00 trở đi và cả ngày thứ Bảy",
+          "Chỉ làm ngày Chủ nhật",
+          "Làm ca đêm từ 20:00 đến 24:00"
+        ],
+        "correctIndex": 1,
+        "explanation": "„Ich kann jeden Nachmittag ab 14 Uhr sowie samstags arbeiten.“"
+      }
+    ]
+  }
+]

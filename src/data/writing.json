@@ -1,0 +1,809 @@
+[
+  {
+    "id": "write-fill-a1-01",
+    "level": "A1",
+    "type": "fill_blank",
+    "categoryLabel": "Điền từ vào câu",
+    "title": "Chia động từ hiện tại (Präsens) & Động từ khuyết thiếu",
+    "promptVi": "Điền dạng chia đúng của động từ trong ngoặc vào chỗ trống để hoàn thành các câu giao tiếp trình độ A1.",
+    "vocabHints": [
+      { "de": "sprechen → du sprichst / er spricht", "vi": "nói (đổi nguyên âm e → i)" },
+      { "de": "fahren → du fährst / er fährt", "vi": "đi xe/tàu (đổi a → ä)" },
+      { "de": "sein → ich bin / ihr seid", "vi": "thì, là, ở" },
+      { "de": "möchten → ich möchte / wir möchten", "vi": "muốn (lịch sự)" },
+      { "de": "können → ich kann / kannst du", "vi": "có thể" }
+    ],
+    "fillItems": [
+      {
+        "id": "wf-a1-01-1",
+        "sentenceBefore": "Guten Tag! Woher ",
+        "sentenceAfter": " Sie, Frau Nguyen?",
+        "answer": "kommen",
+        "hint": "Động từ: kommen (ngôi lịch sự Sie)",
+        "explanation": "Với đại từ xưng hô lịch sự „Sie“ (viết hoa), động từ giữ nguyên dạng nguyên thể đuôi „-en“: kommen."
+      },
+      {
+        "id": "wf-a1-01-2",
+        "sentenceBefore": "Mein Bruder ",
+        "sentenceAfter": " schon sehr gut Deutsch und Englisch.",
+        "answer": "spricht",
+        "hint": "Động từ: sprechen (ngôi er)",
+        "explanation": "„Mein Bruder“ tương đương ngôi „er“; động từ mạnh „sprechen“ đổi e → i thành „spricht“."
+      },
+      {
+        "id": "wf-a1-01-3",
+        "sentenceBefore": "Am Wochenende ",
+        "sentenceAfter": " du immer mit dem Fahrrad zum See?",
+        "answer": "fährst",
+        "acceptableAnswers": ["faehrst"],
+        "hint": "Động từ: fahren (ngôi du)",
+        "explanation": "Động từ „fahren“ ở ngôi „du“ thêm dấu Umlaut a → ä và đuôi -st: „du fährst“."
+      },
+      {
+        "id": "wf-a1-01-4",
+        "sentenceBefore": "Entschuldigung, ich ",
+        "sentenceAfter": " gern einen Kaffee mit Milch bestellen.",
+        "answer": "möchte",
+        "acceptableAnswers": ["moechte"],
+        "hint": "Động từ lịch sự: möchten (ngôi ich)",
+        "explanation": "Khi gọi món lịch sự ở quán, ngôi „ich“ dùng dạng „ich möchte“ + động từ nguyên thể cuối câu."
+      },
+      {
+        "id": "wf-a1-01-5",
+        "sentenceBefore": "Kinder, ",
+        "sentenceAfter": " ihr heute Abend pünktlich zu Hause?",
+        "answer": "seid",
+        "hint": "Động từ: sein (ngôi ihr – các con/các bạn)",
+        "explanation": "Động từ bất quy tắc „sein“ chia với ngôi thứ hai số nhiều „ihr“ là „seid“."
+      }
+    ]
+  },
+  {
+    "id": "write-fill-a1-02",
+    "level": "A1",
+    "type": "fill_blank",
+    "categoryLabel": "Điền từ vào câu",
+    "title": "Mạo từ (Nominativ & Akkusativ) và Giới từ cơ bản",
+    "promptVi": "Điền đúng mạo từ (der/die/das/den/einen/keine) hoặc giới từ chỉ thời gian, nơi chốn thông dụng ở trình độ A1.",
+    "vocabHints": [
+      { "de": "kaufen / haben / brauchen + Akkusativ", "vi": "Giống đực đổi der → den, ein → einen" },
+      { "de": "am Montag / am Abend", "vi": "dùng am trước thứ và buổi trong ngày" },
+      { "de": "um 8 Uhr", "vi": "dùng um trước giờ giấc chính xác" },
+      { "de": "aus Vietnam / in Berlin", "vi": "đến từ (aus) / sống ở (in)" },
+      { "de": "kein / keine", "vi": "phủ định cho danh từ không xác định" }
+    ],
+    "fillItems": [
+      {
+        "id": "wf-a1-02-1",
+        "sentenceBefore": "Ich habe Hunger. Ich kaufe ",
+        "sentenceAfter": " Apfel und eine Banane.",
+        "answer": "einen",
+        "hint": "Mạo từ bất định cho der Apfel ở cách Akkusativ",
+        "explanation": "„kaufen“ đòi hỏi tân ngữ cách Akkusativ; danh từ giống đực „der Apfel“ chuyển „ein“ thành „einen“."
+      },
+      {
+        "id": "wf-a1-02-2",
+        "sentenceBefore": "Der Deutschkurs beginnt jeden Tag pünktlich ",
+        "sentenceAfter": " neun Uhr.",
+        "answer": "um",
+        "hint": "Giới từ chỉ giờ chính xác trên đồng hồ",
+        "explanation": "Trước giờ giấc cụ thể trong tiếng Đức luôn dùng giới từ „um“ (um neun Uhr)."
+      },
+      {
+        "id": "wf-a1-02-3",
+        "sentenceBefore": "Was machst du ",
+        "sentenceAfter": " Freitagabend?",
+        "answer": "am",
+        "hint": "Giới từ đi với các thứ và các buổi trong ngày",
+        "explanation": "Các ngày trong tuần và các buổi (trừ ban đêm „in der Nacht“) luôn đi với giới từ „am“ (an + dem)."
+      },
+      {
+        "id": "wf-a1-02-4",
+        "sentenceBefore": "Herr Tran kommt ",
+        "sentenceAfter": " Vietnam und lebt jetzt in München.",
+        "answer": "aus",
+        "hint": "Giới từ chỉ quê hương / nguồn gốc xuất xứ",
+        "explanation": "Cụm „kommen aus + tên nước“ diễn tả quê quán, xuất xứ của một người."
+      },
+      {
+        "id": "wf-a1-02-5",
+        "sentenceBefore": "Leider habe ich heute ",
+        "sentenceAfter": " Zeit für einen Kinobesuch.",
+        "answer": "keine",
+        "hint": "Từ phủ định danh từ giống cái die Zeit",
+        "explanation": "Danh từ „die Zeit“ mang giống cái; phủ định danh từ không mạo từ dùng „keine Zeit“."
+      }
+    ]
+  },
+  {
+    "id": "write-fill-a2-01",
+    "level": "A2",
+    "type": "fill_blank",
+    "categoryLabel": "Điền từ vào câu",
+    "title": "Thì quá khứ Perfekt & Giới từ đi với cách Dativ",
+    "promptVi": "Hoàn thành các câu trình độ A2 bằng trợ động từ (haben/sein), quá khứ phân từ (Partizip II) hoặc giới từ đi kèm Dativ.",
+    "vocabHints": [
+      { "de": "sein + gefahren / geflogen / geblieben", "vi": "Trợ động từ sein cho di chuyển & bleiben" },
+      { "de": "mit dem Zug / mit der U-Bahn", "vi": "mit luôn đi với cách Dativ" },
+      { "de": "zum Arzt / zur Arbeit", "vi": "zu + dem = zum, zu + der = zur" },
+      { "de": "trinken → getrunken", "vi": "Quá khứ phân từ bất quy tắc của trinken" },
+      { "de": "schreiben → geschrieben", "vi": "Quá khứ phân từ bất quy tắc của schreiben" }
+    ],
+    "fillItems": [
+      {
+        "id": "wf-a2-01-1",
+        "sentenceBefore": "Letzten Sommer ",
+        "sentenceAfter": " wir mit der ganzen Familie nach Österreich gefahren.",
+        "answer": "sind",
+        "hint": "Trợ động từ Perfekt cho động từ di chuyển fahren (ngôi wir)",
+        "explanation": "„fahren“ chỉ sự di chuyển từ nơi này sang nơi khác nên dùng trợ động từ „sein“ → „wir sind ... gefahren“."
+      },
+      {
+        "id": "wf-a2-01-2",
+        "sentenceBefore": "Hast du gestern schon die E-Mail an den Vermieter ",
+        "sentenceAfter": "?",
+        "answer": "geschrieben",
+        "hint": "Partizip II của động từ schreiben",
+        "explanation": "Động từ mạnh „schreiben“ biến đổi nguyên âm ei → ie ở Partizip II: „geschrieben“."
+      },
+      {
+        "id": "wf-a2-01-3",
+        "sentenceBefore": "Frau Becker fährt jeden Morgen mit ",
+        "sentenceAfter": " Straßenbahn ins Zentrum.",
+        "answer": "der",
+        "hint": "Mạo từ của die Straßenbahn sau giới từ mit (+ Dativ)",
+        "explanation": "Giới từ „mit“ luôn đi với cách Dativ; mạo từ giống cái „die“ đổi sang Dativ thành „der“."
+      },
+      {
+        "id": "wf-a2-01-4",
+        "sentenceBefore": "Mein Hals tut stark weh, ich muss heute dringend ",
+        "sentenceAfter": " Arzt gehen.",
+        "answer": "zum",
+        "acceptableAnswers": ["zu dem"],
+        "hint": "Giới từ zu + dem (der Arzt ở Dativ)",
+        "explanation": "Đi đến gặp bác sĩ dùng „zum Arzt gehen“ (viết gộp của „zu + dem Arzt“)."
+      },
+      {
+        "id": "wf-a2-01-5",
+        "sentenceBefore": "Wegen des Regens bin ich am Sonntag den ganzen Tag zu Hause ",
+        "sentenceAfter": ".",
+        "answer": "geblieben",
+        "hint": "Partizip II của động từ bleiben",
+        "explanation": "„bleiben“ có Partizip II là „geblieben“ và luôn đi cùng trợ động từ „sein“."
+      }
+    ]
+  },
+  {
+    "id": "write-fill-a2-02",
+    "level": "A2",
+    "type": "fill_blank",
+    "categoryLabel": "Điền từ vào câu",
+    "title": "Liên từ nối mệnh đề phụ (weil, dass, wenn, obwohl, deshalb)",
+    "promptVi": "Chọn đúng liên từ trình độ A2 dựa vào ý nghĩa câu và vị trí động từ (cuối câu với Nebensatz hoặc vị trí thứ 2 với deshalb).",
+    "vocabHints": [
+      { "de": "weil (+ động từ cuối câu)", "vi": "bởi vì (chỉ nguyên nhân)" },
+      { "de": "dass (+ động từ cuối câu)", "vi": "rằng (bổ ngữ cho wissen, hoffen, glauben...)" },
+      { "de": "wenn (+ động từ cuối câu)", "vi": "nếu / mỗi khi" },
+      { "de": "obwohl (+ động từ cuối câu)", "vi": "mặc dù (chỉ sự nhượng bộ)" },
+      { "de": "deshalb (+ động từ đứng ngay sau)", "vi": "vì vậy, do đó" }
+    ],
+    "fillItems": [
+      {
+        "id": "wf-a2-02-1",
+        "sentenceBefore": "Ich kann heute leider nicht zum Training kommen, ",
+        "sentenceAfter": " ich Fieber habe.",
+        "answer": "weil",
+        "acceptableAnswers": ["da"],
+        "hint": "Liên từ nghĩa là „bởi vì“, đẩy động từ habe xuống cuối câu",
+        "explanation": "„weil“ (hoặc „da“) mở đầu mệnh đề phụ chỉ lý do và đưa động từ chia „habe“ xuống cuối mệnh đề."
+      },
+      {
+        "id": "wf-a2-02-2",
+        "sentenceBefore": "Ich hoffe sehr, ",
+        "sentenceAfter": " wir uns bald in Hamburg wiedersehen.",
+        "answer": "dass",
+        "hint": "Liên từ nghĩa là „rằng“ đi sau động từ hoffen",
+        "explanation": "Sau các động từ chỉ suy nghĩ, hy vọng, lời nói (hoffen, wissen, sagen, denken), ta dùng liên từ „dass“."
+      },
+      {
+        "id": "wf-a2-02-3",
+        "sentenceBefore": "Es regnet draußen sehr stark, ",
+        "sentenceAfter": " nehme ich heute einen Regenschirm mit.",
+        "answer": "deshalb",
+        "acceptableAnswers": ["deswegen", "darum"],
+        "hint": "Trạng từ liên kết nghĩa là „vì vậy“ (động từ nehme đứng ngay liền sau)",
+        "explanation": "Chú ý động từ „nehme“ đứng ngay sau chỗ trống (vị trí số 2), nên ta dùng trạng từ liên kết „deshalb“."
+      },
+      {
+        "id": "wf-a2-02-4",
+        "sentenceBefore": "Er geht jeden Morgen joggen, ",
+        "sentenceAfter": " es im Winter sehr kalt ist.",
+        "answer": "obwohl",
+        "hint": "Liên từ nhượng bộ nghĩa là „mặc dù“",
+        "explanation": "„obwohl“ diễn tả hai vế đối lập (trời mùa đông rất lạnh ↔ anh ấy vẫn chạy bộ mỗi sáng)."
+      },
+      {
+        "id": "wf-a2-02-5",
+        "sentenceBefore": "Ruf mich bitte sofort an, ",
+        "sentenceAfter": " du am Bahnhof ankommst!",
+        "answer": "wenn",
+        "acceptableAnswers": ["sobald"],
+        "hint": "Liên từ điều kiện / thời gian nghĩa là „khi / nếu“",
+        "explanation": "„wenn“ dùng cho hành động trong tương lai hoặc lặp lại („khi bạn đến nhà ga“)."
+      }
+    ]
+  },
+  {
+    "id": "write-order-a1-01",
+    "level": "A1",
+    "type": "word_order",
+    "categoryLabel": "Sắp xếp từ thành câu",
+    "title": "Trật tự câu trần thuật V2 & Câu hỏi W-Fragen (A1)",
+    "promptVi": "Sắp xếp các từ bị xáo trộn thành câu tiếng Đức hoàn chỉnh. Lưu ý quy tắc vàng: Động từ đã chia luôn đứng ở vị trí số 2!",
+    "vocabHints": [
+      { "de": "Position 2 = Verb", "vi": "Trong câu kể và câu hỏi W-Frage, động từ chia luôn đứng thứ 2" },
+      { "de": "W-Wort + Verb + Subjekt", "vi": "Cấu trúc câu hỏi có từ để hỏi (Wann, Wo, Wie...)" },
+      { "de": "Zeit vor Ort", "vi": "Trạng ngữ Thời gian (Temporal) đứng trước Địa điểm (Lokal)" },
+      { "de": "aus der Schweiz", "vi": "đến từ Thụy Sĩ (die Schweiz đổi sang der ở Dativ)" },
+      { "de": "am Samstag", "vi": "vào ngày thứ Bảy" }
+    ],
+    "scrambleItems": [
+      {
+        "id": "wo-a1-01-1",
+        "words": ["aus", "kommt", "Meine", "der", "Lehrerin", "Schweiz."],
+        "answer": "Meine Lehrerin kommt aus der Schweiz.",
+        "translationVi": "Cô giáo của tôi đến từ Thụy Sĩ.",
+        "explanation": "Chủ ngữ „Meine Lehrerin“ đứng vị trí 1, động từ „kommt“ đứng vị trí 2, theo sau là „aus der Schweiz“."
+      },
+      {
+        "id": "wo-a1-01-2",
+        "words": ["der", "beginnt", "Wann", "heute?", "Deutschkurs"],
+        "answer": "Wann beginnt der Deutschkurs heute?",
+        "acceptableAnswers": ["Wann beginnt heute der Deutschkurs?"],
+        "translationVi": "Hôm nay khóa học tiếng Đức bắt đầu lúc nào?",
+        "explanation": "Từ để hỏi „Wann“ đứng đầu câu, động từ chia „beginnt“ đứng ngay vị trí số 2."
+      },
+      {
+        "id": "wo-a1-01-3",
+        "words": ["jeden", "trinke", "Morgen", "Ich", "Kaffee."],
+        "answer": "Ich trinke jeden Morgen Kaffee.",
+        "acceptableAnswers": ["Jeden Morgen trinke ich Kaffee."],
+        "translationVi": "Tôi uống cà phê vào mỗi buổi sáng.",
+        "explanation": "Chủ ngữ „Ich“ (vị trí 1) + động từ „trinke“ (vị trí 2) + thời gian „jeden Morgen“ + tân ngữ „Kaffee“."
+      },
+      {
+        "id": "wo-a1-01-4",
+        "words": ["am", "Wir", "im", "Samstag", "Supermarkt.", "kaufen"],
+        "answer": "Wir kaufen am Samstag im Supermarkt.",
+        "acceptableAnswers": ["Am Samstag kaufen wir im Supermarkt."],
+        "translationVi": "Chúng tôi mua hàng vào thứ Bảy ở siêu thị.",
+        "explanation": "Quy tắc Tekamolo: Thời gian („am Samstag“) đứng trước Nơi chốn („im Supermarkt“)."
+      },
+      {
+        "id": "wo-a1-01-5",
+        "words": ["kostet", "ein", "Wie", "Kilo", "viel", "Tomaten?"],
+        "answer": "Wie viel kostet ein Kilo Tomaten?",
+        "translationVi": "Một cân cà chua có giá bao nhiêu?",
+        "explanation": "Cụm từ để hỏi „Wie viel“ tính là vị trí số 1, theo sau là động từ „kostet“ ở vị trí số 2."
+      }
+    ]
+  },
+  {
+    "id": "write-order-a1-02",
+    "level": "A1",
+    "type": "word_order",
+    "categoryLabel": "Sắp xếp từ thành câu",
+    "title": "Khung câu tiếng Đức: Động từ khuyết thiếu & Động từ tách",
+    "promptVi": "Sắp xếp từ thành câu hoàn chỉnh với cấu trúc gọng kìm (Satzklammer): động từ nguyên thể hoặc tiền tố tách nằm ở cuối câu!",
+    "vocabHints": [
+      { "de": "Modalverb (Pos. 2) ... Infinitiv (Ende)", "vi": "Động từ khuyết thiếu đứng thứ 2, nguyên thể đứng cuối câu" },
+      { "de": "aufstehen → stehe ... auf", "vi": "thức dậy (tiền tố auf đứng cuối câu)" },
+      { "de": "einkaufen → kauft ... ein", "vi": "đi mua sắm (tiền tố ein đứng cuối câu)" },
+      { "de": "anrufen → rufe ... an", "vi": "gọi điện thoại cho ai" },
+      { "de": "mitkommen → kommst ... mit", "vi": "đi cùng" }
+    ],
+    "scrambleItems": [
+      {
+        "id": "wo-a1-02-1",
+        "words": ["heute", "muss", "lange", "Ich", "arbeiten."],
+        "answer": "Ich muss heute lange arbeiten.",
+        "acceptableAnswers": ["Heute muss ich lange arbeiten."],
+        "translationVi": "Hôm nay tôi phải làm việc muộn.",
+        "explanation": "Động từ khuyết thiếu „muss“ đứng vị trí số 2, động từ chính nguyên thể „arbeiten“ đứng cuối câu."
+      },
+      {
+        "id": "wo-a1-02-2",
+        "words": ["auf.", "um", "steht", "Uhr", "sechs", "Lukas"],
+        "answer": "Lukas steht um sechs Uhr auf.",
+        "translationVi": "Lukas thức dậy lúc sáu giờ.",
+        "explanation": "Động từ tách „aufstehen“: phần gốc „steht“ đứng vị trí 2, tiền tố „auf“ đứng tận cuối câu."
+      },
+      {
+        "id": "wo-a1-02-3",
+        "words": ["du", "Fenster", "bitte", "Kannst", "das", "öffnen?"],
+        "answer": "Kannst du bitte das Fenster öffnen?",
+        "acceptableAnswers": ["Kannst du das Fenster bitte öffnen?"],
+        "translationVi": "Bạn có thể vui lòng mở cửa sổ được không?",
+        "explanation": "Câu hỏi Có/Không đưa động từ khuyết thiếu „Kannst“ lên đầu câu, nguyên thể „öffnen“ nằm ở cuối câu."
+      },
+      {
+        "id": "wo-a1-02-4",
+        "words": ["Abend", "an.", "meine", "Ich", "Eltern", "rufe", "heute"],
+        "answer": "Ich rufe heute Abend meine Eltern an.",
+        "acceptableAnswers": ["Heute Abend rufe ich meine Eltern an."],
+        "translationVi": "Tối nay tôi gọi điện cho bố mẹ tôi.",
+        "explanation": "Động từ tách „anrufen“: „rufe“ ở vị trí 2, tiền tố „an“ khép lại câu ở cuối cùng."
+      },
+      {
+        "id": "wo-a1-02-5",
+        "words": ["am", "möchten", "Sonntag", "Wir", "wandern", "gehen."],
+        "answer": "Wir möchten am Sonntag wandern gehen.",
+        "translationVi": "Chủ nhật chúng tôi muốn đi bộ leo núi.",
+        "explanation": "„möchten“ đứng vị trí 2, cụm nguyên thể „wandern gehen“ nằm cuối câu."
+      }
+    ]
+  },
+  {
+    "id": "write-order-a2-01",
+    "level": "A2",
+    "type": "word_order",
+    "categoryLabel": "Sắp xếp từ thành câu",
+    "title": "Đảo ngữ vị trí số 1 & Câu quá khứ Perfekt (A2)",
+    "promptVi": "Sắp xếp lại các câu ở thì quá khứ Perfekt và câu đảo trạng ngữ thời gian lên đầu câu (Inversion).",
+    "vocabHints": [
+      { "de": "Zeitangabe + Hilfsverb + Subjekt ... + Partizip II", "vi": "Khi trạng ngữ đứng đầu, chủ ngữ đứng ngay sau trợ động từ" },
+      { "de": "haben ... besucht", "vi": "đã đến thăm / tham quan" },
+      { "de": "bin ... geflogen", "vi": "đã bay tới" },
+      { "de": "hat ... geregnet", "vi": "trời đã mưa" },
+      { "de": "Dativ vor Akkusativ", "vi": "Tân ngữ gián tiếp (người) đứng trước tân ngữ trực tiếp (vật)" }
+    ],
+    "scrambleItems": [
+      {
+        "id": "wo-a2-01-1",
+        "words": ["haben", "Gestern", "Großeltern", "wir", "besucht.", "unsere"],
+        "answer": "Gestern haben wir unsere Großeltern besucht.",
+        "translationVi": "Hôm qua chúng tôi đã đến thăm ông bà của mình.",
+        "explanation": "„Gestern“ chiếm vị trí 1 nên xảy ra đảo ngữ: trợ động từ „haben“ đứng thứ 2, chủ ngữ „wir“ đứng thứ 3, „besucht“ cuối câu."
+      },
+      {
+        "id": "wo-a2-01-2",
+        "words": ["Monat", "bin", "Letzten", "nach", "ich", "Wien", "geflogen."],
+        "answer": "Letzten Monat bin ich nach Wien geflogen.",
+        "translationVi": "Tháng trước tôi đã bay đi Viên.",
+        "explanation": "Cụm thời gian „Letzten Monat“ (vị trí 1) + trợ động từ „bin“ (vị trí 2) + „ich“ + „nach Wien“ + Partizip II „geflogen“."
+      },
+      {
+        "id": "wo-a2-01-3",
+        "words": ["meiner", "Ich", "ein", "Schwester", "habe", "Buch", "geschenkt."],
+        "answer": "Ich habe meiner Schwester ein Buch geschenkt.",
+        "translationVi": "Tôi đã tặng cho chị/em gái mình một cuốn sách.",
+        "explanation": "Với động từ „schenken“, tân ngữ người ở Dativ („meiner Schwester“) đứng trước tân ngữ vật ở Akkusativ („ein Buch“)."
+      },
+      {
+        "id": "wo-a2-01-4",
+        "words": ["du", "Hast", "Wohnung", "die", "schon", "neue", "gesehen?"],
+        "answer": "Hast du schon die neue Wohnung gesehen?",
+        "acceptableAnswers": ["Hast du die neue Wohnung schon gesehen?"],
+        "translationVi": "Bạn đã xem căn hộ mới chưa?",
+        "explanation": "Câu hỏi Perfekt đưa trợ động từ „Hast“ lên đầu và giữ Partizip II „gesehen“ ở cuối câu."
+      },
+      {
+        "id": "wo-a2-01-5",
+        "words": ["hat", "Am", "leider", "es", "Sonntag", "stark", "geregnet."],
+        "answer": "Am Sonntag hat es leider stark geregnet.",
+        "translationVi": "Vào Chủ nhật tiếc là trời đã mưa to.",
+        "explanation": "„Am Sonntag“ (vị trí 1) + „hat“ (vị trí 2) + chủ ngữ giả „es“ + „leider stark“ + „geregnet“."
+      }
+    ]
+  },
+  {
+    "id": "write-order-a2-02",
+    "level": "A2",
+    "type": "word_order",
+    "categoryLabel": "Sắp xếp từ thành câu",
+    "title": "Mệnh đề phụ Nebensatz với weil, dass, wenn, obwohl (A2)",
+    "promptVi": "Ghép các mảnh từ thành câu phức đúng ngữ pháp A2. Chú ý dấu phẩy ngăn cách hai mệnh đề và vị trí động từ chia ở cuối mệnh đề phụ!",
+    "vocabHints": [
+      { "de": "Hauptsatz, + Konjunktion + Subjekt + ... + Verb.", "vi": "Cấu trúc mệnh đề chính đi trước, mệnh đề phụ đi sau" },
+      { "de": "weil ich erkältet bin", "vi": "vì tôi bị cảm lạnh (động từ bin xuống cuối)" },
+      { "de": "dass der Zug pünktlich kommt", "vi": "rằng chuyến tàu đến đúng giờ" },
+      { "de": "wenn ich Zeit habe", "vi": "khi/nếu tôi có thời gian" },
+      { "de": "obwohl die Arbeit schwer ist", "vi": "mặc dù công việc vất vả" }
+    ],
+    "scrambleItems": [
+      {
+        "id": "wo-a2-02-1",
+        "words": ["zu", "bleibe", "weil", "Ich", "ich", "Hause,", "bin.", "erkältet"],
+        "answer": "Ich bleibe zu Hause, weil ich erkältet bin.",
+        "acceptableAnswers": ["Ich bleibe zu Hause weil ich erkältet bin."],
+        "translationVi": "Tôi ở nhà vì tôi bị cảm lạnh.",
+        "explanation": "Mệnh đề chính „Ich bleibe zu Hause,“ theo sau bởi liên từ „weil“ đẩy động từ „bin“ về cuối câu."
+      },
+      {
+        "id": "wo-a2-02-2",
+        "words": ["hoffe,", "der", "Ich", "Zug", "dass", "kommt.", "pünktlich"],
+        "answer": "Ich hoffe, dass der Zug pünktlich kommt.",
+        "acceptableAnswers": ["Ich hoffe dass der Zug pünktlich kommt."],
+        "translationVi": "Tôi hy vọng rằng chuyến tàu sẽ đến đúng giờ.",
+        "explanation": "Sau „Ich hoffe,“ mệnh đề phụ mở đầu bằng „dass“ nên động từ „kommt“ nằm ở cuối câu."
+      },
+      {
+        "id": "wo-a2-02-3",
+        "words": ["freue", "sehr,", "mich", "du", "wenn", "Ich", "besuchst.", "mich"],
+        "answer": "Ich freue mich sehr, wenn du mich besuchst.",
+        "acceptableAnswers": ["Ich freue mich sehr wenn du mich besuchst."],
+        "translationVi": "Mình rất vui nếu/khi bạn đến thăm mình.",
+        "explanation": "Động từ phản thân „Ich freue mich sehr,“ kết hợp mệnh đề điều kiện „wenn du mich besuchst.“"
+      },
+      {
+        "id": "wo-a2-02-4",
+        "words": ["ist.", "kauft", "obwohl", "Er", "Jacke,", "sehr", "sie", "die", "teuer"],
+        "answer": "Er kauft die Jacke, obwohl sie sehr teuer ist.",
+        "acceptableAnswers": ["Er kauft die Jacke obwohl sie sehr teuer ist."],
+        "translationVi": "Anh ấy mua chiếc áo khoác đó mặc dù nó rất đắt.",
+        "explanation": "Liên từ nhượng bộ „obwohl“ đưa động từ „ist“ về cuối mệnh đề phụ."
+      },
+      {
+        "id": "wo-a2-02-5",
+        "words": ["Deutsch,", "in", "lerne", "möchte.", "Ich", "weil", "studieren", "ich", "Deutschland"],
+        "answer": "Ich lerne Deutsch, weil ich in Deutschland studieren möchte.",
+        "acceptableAnswers": ["Ich lerne Deutsch weil ich in Deutschland studieren möchte."],
+        "translationVi": "Tôi học tiếng Đức vì tôi muốn du học tại Đức.",
+        "explanation": "Trong mệnh đề phụ có động từ khuyết thiếu, nguyên thể „studieren“ đứng trước và động từ đã chia „möchte“ đứng tận cuối câu!"
+      }
+    ]
+  },
+  {
+    "id": "write-guided-a1-01",
+    "level": "A1",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Viết đoạn giới thiệu bản thân (Sich vorstellen)",
+    "promptVi": "Bạn vừa tham gia một diễn đàn học tiếng Đức quốc tế. Hãy viết một đoạn ngắn (khoảng 35–45 từ) tự giới thiệu bản thân với các thành viên trong lớp.",
+    "promptDe": "Schreiben Sie einen kurzen Text über sich selbst für Ihren neuen Deutschkurs (ca. 35–45 Wörter).",
+    "bulletPoints": [
+      "Họ tên, tuổi và quê quán của bạn (Name, Alter, Herkunft)",
+      "Nơi bạn đang sống hiện nay và nghề nghiệp / ngành học (Wohnort und Beruf/Studium)",
+      "Ngôn ngữ bạn biết nói và một sở thích cá nhân (Sprachen und Hobbys)"
+    ],
+    "vocabHints": [
+      { "de": "Ich heiße ... / Mein Name ist ...", "vi": "Tôi tên là..." },
+      { "de": "Ich bin ... Jahre alt und komme aus ...", "vi": "Tôi ... tuổi và đến từ..." },
+      { "de": "Zurzeit wohne ich in ...", "vi": "Hiện tại tôi đang sống ở..." },
+      { "de": "Von Beruf bin ich ... / Ich studiere ...", "vi": "Nghề của tôi là... / Tôi học ngành..." },
+      { "de": "Ich spreche Vietnamesisch, Englisch und ein bisschen Deutsch.", "vi": "Tôi nói tiếng Việt, tiếng Anh và một chút tiếng Đức." },
+      { "de": "In meiner Freizeit ... ich gern.", "vi": "Vào thời gian rảnh tôi thích..." }
+    ],
+    "checklist": [
+      "Đã nêu đủ cả 3 ý gợi ý (tên tuổi quê quán, nơi ở & nghề nghiệp, ngôn ngữ & sở thích)",
+      "Viết hoa chữ cái đầu của tất cả các danh từ tiếng Đức (Jahre, Beruf, Freizeit...)",
+      "Chia đúng động từ ngôi ich (heiße, bin, komme, wohne, spreche)",
+      "Động từ đứng đúng vị trí số 2 trong mọi câu trần thuật"
+    ],
+    "sampleAnswerDe": "Hallo zusammen! Mein Name ist Nam Pham und ich bin 24 Jahre alt. Ich komme aus Vietnam, aus Da Nang, aber zurzeit wohne ich in Berlin. Von Beruf bin ich Grafikdesigner. Ich spreche Vietnamesisch, Englisch und schon ein bisschen Deutsch. In meiner Freizeit fotografiere ich gern und spiele Fußball.",
+    "sampleAnswerVi": "Xin chào mọi người! Tên mình là Phạm Nam và mình 24 tuổi. Mình đến từ Đà Nẵng, Việt Nam, nhưng hiện tại mình đang sống ở Berlin. Nghề nghiệp của mình là nhà thiết kế đồ họa. Mình nói tiếng Việt, tiếng Anh và một chút tiếng Đức rồi. Lúc rảnh rỗi mình thích chụp ảnh và chơi bóng đá."
+  },
+  {
+    "id": "write-guided-a1-02",
+    "level": "A1",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Viết đoạn văn ngắn về nơi ở của bạn (Meine Wohnung)",
+    "promptVi": "Hãy viết một đoạn văn ngắn (khoảng 40 từ) kể cho người bạn Đức nghe về ngôi nhà hoặc căn hộ nơi bạn đang sống.",
+    "promptDe": "Beschreiben Sie Ihre Wohnung oder Ihr Haus in einem kurzen Text für eine Freundin in Deutschland.",
+    "bulletPoints": [
+      "Căn hộ/ngôi nhà nằm ở đâu và rộng hay nhỏ (Lage und Größe)",
+      "Căn hộ có những phòng nào và căn phòng bạn thích nhất (Zimmer und Lieblingszimmer)",
+      "Giá thuê hoặc cảm nhận của bạn về nơi ở đó (Miete oder Meinung)"
+    ],
+    "vocabHints": [
+      { "de": "Ich wohne in einer Wohnung im ... Stock.", "vi": "Tôi sống trong một căn hộ ở tầng..." },
+      { "de": "Die Wohnung ist hell, ruhig und gemütlich.", "vi": "Căn hộ sáng sủa, yên tĩnh và ấm cúng." },
+      { "de": "Es gibt ein Wohnzimmer, ein Schlafzimmer, eine Küche und ein Bad.", "vi": "Có phòng khách, phòng ngủ, bếp và phòng tắm." },
+      { "de": "Mein Lieblingszimmer ist ..., denn ...", "vi": "Căn phòng yêu thích của tôi là..., bởi vì..." },
+      { "de": "Die Wohnung hat auch einen kleinen Balkon.", "vi": "Căn hộ còn có một ban công nhỏ." }
+    ],
+    "checklist": [
+      "Sử dụng đúng mạo từ của các phòng (das Zimmer, die Küche, das Bad, der Balkon)",
+      "Dùng đúng cấu trúc „Es gibt + Akkusativ“ (ví dụ: einen Balkon)",
+      "Có tính từ miêu tả không gian sống (hell, groß, klein, ruhig, gemütlich)",
+      "Đã trả lời trọn vẹn 3 ý trong đề bài"
+    ],
+    "sampleAnswerDe": "Ich wohne in einer schönen Wohnung im dritten Stock im Stadtzentrum. Die Wohnung ist nicht sehr groß, aber sehr hell und ruhig. Es gibt ein Wohnzimmer, ein Schlafzimmer, eine kleine Küche, ein Bad und einen Balkon. Mein Lieblingszimmer ist das Wohnzimmer, denn dort steht mein gemütliches Sofa. Ich mag meine Wohnung sehr!",
+    "sampleAnswerVi": "Mình sống trong một căn hộ đẹp ở tầng ba ngay trung tâm thành phố. Căn hộ không quá rộng nhưng rất sáng sủa và yên tĩnh. Ở đó có một phòng khách, một phòng ngủ, một căn bếp nhỏ, một phòng tắm và một ban công. Phòng yêu thích nhất của mình là phòng khách, vì ở đó có chiếc ghế sofa êm ái của mình. Mình rất thích căn hộ này!"
+  },
+  {
+    "id": "write-guided-a1-03",
+    "level": "A1",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Viết email thân mật cho bạn bè (E-Mail an einen Freund)",
+    "promptVi": "Bạn mới bắt đầu khóa học tiếng Đức mới và muốn kể tin tức cho người bạn thân tên là Lukas. Hãy viết một bức email ngắn (khoảng 35–45 từ).",
+    "promptDe": "Sie besuchen einen neuen Deutschkurs. Schreiben Sie eine kurze E-Mail an Ihren Freund Lukas.",
+    "bulletPoints": [
+      "Hỏi thăm sức khỏe và kể về khóa học tiếng Đức mới của bạn (Wie geht's & neuer Kurs)",
+      "Lịch học diễn ra khi nào và giáo viên/bạn cùng lớp ra sao (Wann & wie sind die Leute?)",
+      "Hẹn gặp Lukas uống cà phê vào cuối tuần này (Treffen am Wochenende)"
+    ],
+    "vocabHints": [
+      { "de": "Lieber Lukas, / Hallo Lukas,", "vi": "Lukas thân mến, (mở đầu thư cho bạn nam)" },
+      { "de": "Wie geht es dir?", "vi": "Dạo này cậu khỏe không?" },
+      { "de": "Seit Montag mache ich einen neuen Deutschkurs.", "vi": "Từ thứ Hai mình theo học một khóa tiếng Đức mới." },
+      { "de": "Die Lehrerin ist sehr nett und freundlich.", "vi": "Cô giáo rất tốt bụng và thân thiện." },
+      { "de": "Hast du am Samstag Zeit? Wollen wir Kaffee trinken gehen?", "vi": "Thứ Bảy cậu rảnh không? Đi uống cà phê nhé?" },
+      { "de": "Viele Grüße", "vi": "Thân mến (kết thư thân mật)" }
+    ],
+    "checklist": [
+      "Có lời chào mở đầu thân mật đúng giống („Lieber Lukas,“) và lời kết („Viele Grüße“)",
+      "Viết thường chữ cái đầu câu tiếp theo ngay sau dấu phẩy lời chào mở đầu (theo chuẩn thư tiếng Đức!)",
+      "Đề cập đầy đủ 3 nội dung: khóa học mới, nhận xét lớp học, rủ đi cà phê cuối tuần",
+      "Sử dụng câu hỏi tự nhiên để hẹn bạn"
+    ],
+    "sampleAnswerDe": "Lieber Lukas,\nwie geht es dir? Seit Montag besuche ich endlich meinen neuen Deutschkurs A2. Wir haben immer von Montag bis Donnerstag am Vormittag Unterricht. Unser Lehrer und die Kursteilnehmer sind super nett! Hast du am Samstagnachmittag Zeit? Wollen wir zusammen im Café Central einen Kaffee trinken?\nViele Grüße\nAn",
+    "sampleAnswerVi": "Lukas thân mến,\ndạo này cậu khỏe không? Từ thứ Hai mình cuối cùng đã bắt đầu học lớp tiếng Đức A2 mới rồi. Bọn mình luôn có tiết từ thứ Hai đến thứ Năm vào buổi sáng. Thầy giáo và các bạn học viên cực kỳ thân thiện! Chiều thứ Bảy này cậu có thời gian không? Chúng mình cùng uống cà phê ở quán Café Central nhé?\nThân mến,\nAn"
+  },
+  {
+    "id": "write-guided-a1-04",
+    "level": "A1",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Viết email trang trọng đặt lịch hẹn (Einen Termin vereinbaren)",
+    "promptVi": "Bạn muốn đăng ký tư vấn khóa học tại trung tâm ngôn ngữ „Sprachwelt“. Hãy viết email trang trọng (khoảng 35–45 từ) để xin một lịch hẹn tư vấn.",
+    "promptDe": "Sie möchten sich über einen Sprachkurs informieren. Schreiben Sie eine formelle E-Mail an die Sprachschule „Sprachwelt“ und bitten Sie um einen Beratungstermin.",
+    "bulletPoints": [
+      "Lý do bạn viết email (muốn tìm hiểu thông tin khóa tiếng Đức A2)",
+      "Đề xuất ngày và khung giờ bạn có thể đến trung tâm (Terminvorschlag)",
+      "Hỏi xem bạn cần mang theo giấy tờ gì không (Unterlagen mitbringen?)"
+    ],
+    "vocabHints": [
+      { "de": "Sehr geehrte Damen und Herren,", "vi": "Kính thưa Quý ông/bà, (khi chưa biết tên người nhận)" },
+      { "de": "ich interessiere mich für einen Deutschkurs ...", "vi": "tôi quan tâm đến một khóa học tiếng Đức..." },
+      { "de": "Ich möchte gern einen Beratungstermin vereinbaren.", "vi": "Tôi muốn đặt một lịch hẹn tư vấn." },
+      { "de": "Haben Sie am Mittwochvormittag um 10 Uhr Zeit?", "vi": "Sáng thứ Tư lúc 10 giờ bên trung tâm có lịch trống không ạ?" },
+      { "de": "Welche Unterlagen soll ich mitbringen?", "vi": "Tôi cần mang theo những giấy tờ nào ạ?" },
+      { "de": "Mit freundlichen Grüßen", "vi": "Trân trọng kính chào (kết thư trang trọng)" }
+    ],
+    "checklist": [
+      "Sử dụng đúng ngôi lịch sự „Sie / Ihr“ (viết hoa) xuyên suốt bức thư",
+      "Dùng đúng lời chào trang trọng „Sehr geehrte Damen und Herren,“ và kết thư „Mit freundlichen Grüßen“",
+      "Nêu rõ ngày giờ đề xuất cụ thể",
+      "Có câu hỏi rõ ràng về giấy tờ cần mang theo"
+    ],
+    "sampleAnswerDe": "Sehr geehrte Damen und Herren,\nich interessiere mich für einen Intensivkurs Deutsch A2 im nächsten Monat und möchte gern einen persönlichen Beratungstermin vereinbaren. Passt es Ihnen am kommenden Mittwoch um 10:30 Uhr? Bitte schreiben Sie mir kurz, welche Unterlagen oder Zeugnisse ich zum Termin mitbringen soll.\nMit freundlichen Grüßen\nMinh Hoang",
+    "sampleAnswerVi": "Kính thưa Quý ông/bà,\ntôi quan tâm đến khóa tiếng Đức cấp tốc trình độ A2 vào tháng tới và muốn xin đặt một lịch hẹn tư vấn trực tiếp. Thứ Tư tới lúc 10:30 có thuận tiện cho quý trung tâm không ạ? Xin vui lòng nhắn cho tôi biết tôi cần mang theo giấy tờ hay chứng chỉ nào tới buổi hẹn.\nTrân trọng kính chào,\nHoàng Minh"
+  },
+  {
+    "id": "write-guided-a1-05",
+    "level": "A1",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Viết email xin nghỉ học / nghỉ làm (Entschuldigung wegen Krankheit)",
+    "promptVi": "Hôm nay bạn bị cảm sốt và không thể đến lớp học tiếng Đức của cô Weber. Hãy viết email trang trọng (khoảng 35–45 từ) xin phép nghỉ học.",
+    "promptDe": "Sie sind krank und können heute und morgen nicht zum Deutschkurs kommen. Schreiben Sie eine E-Mail an Ihre Lehrerin, Frau Weber.",
+    "bulletPoints": [
+      "Thông báo bạn không thể đến lớp hôm nay và ngày mai vì lý do sức khỏe",
+      "Cho biết khi nào bạn dự định đi học trở lại",
+      "Nhờ cô gửi bài tập về nhà qua email"
+    ],
+    "vocabHints": [
+      { "de": "Sehr geehrte Frau Weber, / Liebe Frau Weber,", "vi": "Kính gửi cô Weber," },
+      { "de": "leider kann ich heute und morgen nicht in den Unterricht kommen.", "vi": "tiếc là hôm nay và ngày mai em không thể đến lớp." },
+      { "de": "Ich bin erkältet und habe Fieber.", "vi": "Em bị cảm lạnh và sốt." },
+      { "de": "Am Donnerstag komme ich hoffentlich wieder in den Kurs.", "vi": "Hy vọng thứ Năm em sẽ đi học lại." },
+      { "de": "Könnten Sie mir bitte die Hausaufgaben per E-Mail schicken?", "vi": "Cô có thể vui lòng gửi bài tập về nhà qua email giúp em được không ạ?" }
+    ],
+    "checklist": [
+      "Xưng hô lịch sự đúng tên giáo viên („Sehr geehrte Frau Weber,“)",
+      "Nêu rõ lý do bị ốm và số ngày xin nghỉ",
+      "Cho biết thời điểm quay lại lớp",
+      "Dùng mẫu câu yêu cầu lịch sự với „bitte“ hoặc „Könnten Sie...“"
+    ],
+    "sampleAnswerDe": "Sehr geehrte Frau Weber,\nleider kann ich heute und morgen nicht zum Deutschkurs kommen, denn ich habe starkes Fieber und gehe gleich zum Arzt. Am Donnerstag bin ich hoffentlich wieder gesund und komme in den Unterricht. Könnten Sie mir bitte die Hausaufgaben für diese zwei Tage per E-Mail schicken? Vielen Dank!\nMit freundlichen Grüßen\nThu Ha",
+    "sampleAnswerVi": "Kính gửi cô Weber,\ntiếc là hôm nay và ngày mai em không thể đến lớp tiếng Đức được, vì em đang sốt cao và chuẩn bị đi khám bác sĩ. Hy vọng đến thứ Năm em sẽ khỏe lại và đến lớp học. Cô có thể vui lòng gửi giúp em bài tập về nhà của hai ngày này qua email được không ạ? Em cảm ơn cô nhiều!\nTrân trọng,\nThu Hà"
+  },
+  {
+    "id": "write-guided-a1-06",
+    "level": "A1",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Viết lời mời tiệc sinh nhật / tân gia (Eine Einladung schreiben)",
+    "promptVi": "Bạn vừa chuyển sang căn hộ mới và muốn mở bữa tiệc tân gia nhỏ cùng bạn bè. Hãy viết tin nhắn/email mời các bạn tới chung vui.",
+    "promptDe": "Sie haben eine neue Wohnung und möchten am Samstag eine Einweihungsparty machen. Schreiben Sie eine Einladung an Ihre Freunde.",
+    "bulletPoints": [
+      "Lý do mở tiệc, ngày giờ và địa chỉ căn hộ mới của bạn (Grund, Datum, Uhrzeit, Adresse)",
+      "Chương trình ăn uống trong bữa tiệc (Essen & Musik)",
+      "Nhờ các bạn báo lại sớm xem có đến được không (Bitte um Antwort)"
+    ],
+    "vocabHints": [
+      { "de": "Liebe Freunde, / Hallo ihr Lieben,", "vi": "Các bạn thân mến," },
+      { "de": "ich möchte euch herzlich zu meiner Party einladen!", "vi": "mình muốn thân mời các bạn đến bữa tiệc của mình!" },
+      { "de": "Die Party findet am Samstag ab 19 Uhr statt.", "vi": "Bữa tiệc diễn ra vào thứ Bảy từ 19 giờ." },
+      { "de": "Meine neue Adresse ist: ...", "vi": "Địa chỉ mới của mình là: ..." },
+      { "de": "Ich koche vietnamesisches Essen und kaufe Getränke.", "vi": "Mình nấu món ăn Việt Nam và mua sẵn đồ uống." },
+      { "de": "Bitte gebt mir bis Donnerstag Bescheid!", "vi": "Hãy báo lại cho mình biết trước thứ Năm nhé!" }
+    ],
+    "checklist": [
+      "Dùng đúng ngôi số nhiều thân mật „ihr / euch“ khi viết cho nhóm bạn bè",
+      "Ghi đầy đủ thứ/ngày, giờ bắt đầu và địa chỉ nhà mới",
+      "Đề cập đến đồ ăn, thức uống trong bữa tiệc",
+      "Có lời nhắc xác nhận tham dự („Bescheid geben / antworten“)"
+    ],
+    "sampleAnswerDe": "Hallo ihr Lieben,\nendlich bin ich in meiner neuen Wohnung! Deshalb möchte ich euch herzlich zu meiner kleinen Party einladen. Wir feiern am nächsten Samstag, den 12. Oktober, ab 18:30 Uhr. Meine neue Adresse ist: Lindenstraße 24 (2. Stock). Ich mache vietnamesische Frühlingsrollen und kaufe Getränke ein. Könnt ihr kommen? Bitte gebt mir bis Donnerstag Bescheid!\nViele Grüße\nLinh",
+    "sampleAnswerVi": "Chào các bạn yêu quý,\ncuối cùng mình cũng đã dọn vào căn hộ mới rồi! Vì vậy mình muốn thân mời các bạn đến dự bữa tiệc nhỏ của mình. Chúng mình sẽ liên hoan vào thứ Bảy tuần tới, ngày 12 tháng 10, từ 18:30. Địa chỉ mới của mình là: số 24 đường Lindenstraße (tầng 2). Mình sẽ làm món nem rán Việt Nam và mua đồ uống. Các bạn đến được chứ? Nhớ báo cho mình trước thứ Năm nhé!\nThân mến,\nLinh"
+  },
+  {
+    "id": "write-guided-a1-07",
+    "level": "A1",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Trả lời lời mời của bạn (Auf eine Einladung antworten)",
+    "promptVi": "Cô bạn thân Clara mời bạn tới dự tiệc sinh nhật vào tối Chủ nhật lúc 18 giờ. Hãy viết email hồi âm nhận lời mời của Clara.",
+    "promptDe": "Ihre Freundin Clara hat Sie am Sonntag um 18 Uhr zu ihrer Geburtstagsparty eingeladen. Antworten Sie auf die Einladung.",
+    "bulletPoints": [
+      "Cảm ơn lời mời và xác nhận bạn rất vui được tham gia (Danken und zusagen)",
+      "Hỏi xem bạn có thể mang theo đồ ăn/thức uống gì để phụ giúp không (Etwas mitbringen?)",
+      "Báo rằng bạn sẽ đến muộn khoảng 30 phút vì chuyến tàu (Etwas später kommen)"
+    ],
+    "vocabHints": [
+      { "de": "Vielen Dank für deine nette Einladung!", "vi": "Cảm ơn rất nhiều vì lời mời dễ thương của cậu!" },
+      { "de": "Ich komme natürlich sehr gern zu deiner Party.", "vi": "Tất nhiên mình rất vui được tới bữa tiệc của cậu." },
+      { "de": "Soll ich etwas zum Essen oder Trinken mitbringen?", "vi": "Mình có nên mang theo đồ ăn hay đồ uống gì không?" },
+      { "de": "Ich kann einen Obstsalat oder einen Kuchen backen.", "vi": "Mình có thể làm salad hoa quả hoặc nướng bánh ngọt." },
+      { "de": "Leider komme ich eine halbe Stunde später, denn ...", "vi": "Tiếc là mình sẽ tới muộn nửa tiếng, vì..." }
+    ],
+    "checklist": [
+      "Mở đầu thư gửi bạn nữ bằng „Liebe Clara,“",
+      "Đã cảm ơn lời mời và xác nhận tham dự rõ ràng",
+      "Đề nghị mang thêm đồ ăn hoặc thức uống lịch sự",
+      "Giải thích ngắn gọn việc đến muộn 30 phút"
+    ],
+    "sampleAnswerDe": "Liebe Clara,\nvielen Dank für deine schöne Einladung! Ich freue mich sehr und komme am Sonntag natürlich gern zu deiner Geburtstagsparty. Soll ich etwas für das Buffet mitbringen? Ich kann gern einen Schokoladenkuchen backen. Nur eine kleine Info: Mein Zug kommt erst um 18:15 Uhr an, deshalb bin ich erst gegen 18:30 Uhr bei dir. Bis Sonntag!\nLiebe Grüße\nMai",
+    "sampleAnswerVi": "Clara thân mến,\ncảm ơn cậu rất nhiều vì lời mời dễ thương! Mình vui lắm và tất nhiên Chủ nhật này rất sẵn lòng đến dự tiệc sinh nhật của cậu. Mình có cần mang theo món gì cho bàn tiệc không? Mình có thể nướng một ổ bánh sô-cô-la nhé. Chỉ có một thông tin nhỏ: Chuyến tàu của mình 18:15 mới tới ga, nên tầm 18:30 mình mới có mặt ở nhà cậu được. Hẹn gặp Chủ nhật nhé!\nThương mến,\nMai"
+  },
+  {
+    "id": "write-guided-a1-08",
+    "level": "A1",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Miêu tả một ngày của bản thân (Mein Tagesablauf)",
+    "promptVi": "Hãy viết một đoạn văn ngắn (khoảng 45–55 từ) kể về lịch sinh hoạt thường ngày của bạn từ lúc thức dậy buổi sáng cho đến lúc đi ngủ.",
+    "promptDe": "Schreiben Sie einen kurzen Text über Ihren typischen Tag von morgens bis abends.",
+    "bulletPoints": [
+      "Buổi sáng bạn dậy lúc mấy giờ và ăn sáng như thế nào (Morgen & Frühstück)",
+      "Ban ngày bạn đi học / đi làm ở đâu và ăn trưa lúc nào (Arbeit/Schule & Mittagspause)",
+      "Buổi tối bạn làm gì để thư giãn và đi ngủ lúc mấy giờ (Abend & Schlafenszeit)"
+    ],
+    "vocabHints": [
+      { "de": "Jeden Morgen stehe ich um ... Uhr auf.", "vi": "Mỗi sáng tôi thức dậy lúc ... giờ." },
+      { "de": "Zum Frühstück esse ich ... und trinke ...", "vi": "Bữa sáng tôi ăn ... và uống ..." },
+      { "de": "Von ... bis ... Uhr arbeite / lerne ich.", "vi": "Từ ... đến ... giờ tôi làm việc / học bài." },
+      { "de": "Am Nachmittag kaufe ich ein / mache ich Sport.", "vi": "Buổi chiều tôi đi mua sắm / tập thể thao." },
+      { "de": "Am Abend koche ich, lese ein Buch und gehe um ... Uhr ins Bett.", "vi": "Buổi tối tôi nấu ăn, đọc sách và đi ngủ lúc ... giờ." }
+    ],
+    "checklist": [
+      "Tách đúng các động từ tách (stehe ... auf, kaufe ... ein, sehe ... fern)",
+      "Dùng đúng các từ nối trình tự thời gian (zuerst, dann, danach, am Abend)",
+      "Viết đúng giới từ chỉ thời gian (um 7 Uhr, von 8 bis 16 Uhr, am Abend)",
+      "Đủ thông tin cả 3 buổi sáng – trưa/chiều – tối"
+    ],
+    "sampleAnswerDe": "Jeden Tag stehe ich um halb sieben auf. Zuerst dusche ich und trinke eine Tasse grünen Tee zum Frühstück. Um halb acht fahre ich mit dem Bus ins Büro. Dort arbeite ich von acht bis siebzehn Uhr, und um zwölf Uhr esse ich mit meinen Kollegen zu Mittag. Am Abend koche ich gern für meine Familie, lerne dreißig Minuten Deutsch und gehe gegen elf Uhr ins Bett.",
+    "sampleAnswerVi": "Mỗi ngày tôi thức dậy lúc 6 giờ 30. Trước tiên tôi tắm vòi sen và uống một tách trà xanh cho bữa sáng. Lúc 7 giờ 30 tôi bắt xe buýt đến văn phòng. Ở đó tôi làm việc từ 8 giờ đến 17 giờ, và lúc 12 giờ trưa tôi ăn trưa cùng các đồng nghiệp. Vào buổi tối tôi thích nấu ăn cho gia đình, học tiếng Đức 30 phút và đi ngủ vào khoảng 11 giờ đêm."
+  },
+  {
+    "id": "write-guided-a1-09",
+    "level": "A1",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Viết về gia đình của bạn (Meine Familie)",
+    "promptVi": "Hãy viết một đoạn văn ngắn (khoảng 45–55 từ) giới thiệu các thành viên trong gia đình và hoạt động chung mà gia đình bạn yêu thích.",
+    "promptDe": "Erzählen Sie in einem kurzen Text von Ihrer Familie.",
+    "bulletPoints": [
+      "Gia đình bạn gồm bao nhiêu người và họ đang sống ở đâu (Mitglieder & Wohnort)",
+      "Tuổi tác và nghề nghiệp của bố mẹ hoặc anh chị em (Alter & Berufe)",
+      "Gia đình bạn thường làm gì cùng nhau vào dịp cuối tuần hoặc lễ Tết (Gemeinsame Aktivitäten)"
+    ],
+    "vocabHints": [
+      { "de": "Meine Familie besteht aus ... Personen.", "vi": "Gia đình tôi gồm có ... người." },
+      { "de": "Mein Vater ist ... Jahre alt und arbeitet als ...", "vi": "Bố tôi ... tuổi và làm nghề..." },
+      { "de": "Meine Mutter ist ... von Beruf.", "vi": "Mẹ tôi làm nghề..." },
+      { "de": "Ich habe einen Bruder / eine Schwester / keine Geschwister.", "vi": "Tôi có một anh em trai / một chị em gái / không có anh chị em." },
+      { "de": "Am Wochenende kochen und essen wir gern zusammen.", "vi": "Cuối tuần chúng tôi thích nấu nướng và ăn cùng nhau." }
+    ],
+    "checklist": [
+      "Dùng đúng quán từ sở hữu mein / meine (mein Vater, meine Mutter, meine Eltern)",
+      "Chú ý cách Akkusativ sau „Ich habe“: einen Bruder (giống đực!), eine Schwester",
+      "Nêu nghề nghiệp sau „sein“ hoặc „als“ không kèm mạo từ (Er ist Lehrer / arbeitet als Arzt)",
+      "Có câu kết kể về hoạt động gắn kết gia đình"
+    ],
+    "sampleAnswerDe": "Meine Familie besteht aus vier Personen: meinen Eltern, meiner jüngeren Schwester und mir. Meine Eltern wohnen in Hanoi. Mein Vater ist 52 Jahre alt und arbeitet als Ingenieur, und meine Mutter ist Lehrerin an einer Schule. Meine Schwester ist 19 Jahre alt und studiert Wirtschaft. Wir telefonieren fast jeden Abend per Video, und im Urlaub reisen wir sehr gern zusammen ans Meer.",
+    "sampleAnswerVi": "Gia đình tôi gồm bốn người: bố mẹ tôi, em gái tôi và tôi. Bố mẹ tôi sống ở Hà Nội. Bố tôi 52 tuổi và làm kỹ sư, còn mẹ tôi là giáo viên tại một ngôi trường. Em gái tôi 19 tuổi và đang học ngành Kinh tế. Hầu như tối nào chúng tôi cũng gọi điện video cho nhau, và vào kỳ nghỉ cả nhà rất thích cùng nhau đi du lịch biển."
+  },
+  {
+    "id": "write-guided-a2-01",
+    "level": "A2",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Viết về sở thích và một kỳ nghỉ đáng nhớ (Hobbys & Urlaubserlebnis)",
+    "promptVi": "Hãy viết một bức email (khoảng 55–70 từ) kể cho người bạn qua thư ở Đức về sở thích du lịch của bạn và chuyến đi đáng nhớ nhất gần đây (dùng thì Perfekt).",
+    "promptDe": "Schreiben Sie einer deutschen Brieffreundin über Ihre Hobbys und erzählen Sie von Ihrer letzten Urlaubsreise (im Perfekt).",
+    "bulletPoints": [
+      "Bạn thích làm gì vào thời gian rảnh và vì sao (Freizeitaktivitäten mit Begründung)",
+      "Kỳ nghỉ gần nhất bạn đã đi đâu, đi với ai và thời tiết thế nào (Wohin, mit wem, Wetter)",
+      "Bạn đã làm những hoạt động gì ở đó và ấn tượng của bạn (Was haben Sie dort gemacht?)"
+    ],
+    "vocabHints": [
+      { "de": "In meiner Freizeit reise ich besonders gern, weil ...", "vi": "Lúc rảnh tôi đặc biệt thích đi du lịch, bởi vì..." },
+      { "de": "Letzten Sommer bin ich mit ... nach ... gefahren / geflogen.", "vi": "Mùa hè năm ngoái tôi đã cùng ... đi/bay tới..." },
+      { "de": "Wir haben in einem gemütlichen Hotel am Strand übernachtet.", "vi": "Chúng tôi đã nghỉ tại một khách sạn ấm cúng sát biển." },
+      { "de": "Das Wetter war herrlich sonnig und warm.", "vi": "Thời tiết nắng ấm tuyệt đẹp." },
+      { "de": "Wir haben viele Fotos gemacht und Spezialitäten probiert.", "vi": "Chúng tôi đã chụp nhiều ảnh và thưởng thức đặc sản." }
+    ],
+    "checklist": [
+      "Sử dụng đúng thì quá khứ Perfekt (bin gefahren/geflogen, haben übernachtet/gemacht/gegessen)",
+      "Dùng ít nhất một liên từ mệnh đề phụ A2 như „weil“, „obwohl“ hoặc „dass“",
+      "Dùng thì Präteritum đơn giản cho sein/haben („Das Wetter war schön“, „Wir hatten viel Spaß“)",
+      "Bao quát đầy đủ cả 3 gạch đầu dòng chuẩn đề thi Goethe-Zertifikat A2"
+    ],
+    "sampleAnswerDe": "Liebe Hannah,\nin meiner Freizeit fotografiere und reise ich besonders gern, weil ich gern neue Städte und Kulturen kennenlerne. Im letzten August bin ich mit zwei guten Freunden für fünf Tage nach Da Lat in die Berge gefahren. Das Wetter war angenehm kühl und sonnig. Wir haben Fahrräder ausgeliehen, schöne Wasserfälle besucht und jeden Abend auf dem Nachtmarkt leckere Spezialitäten gegessen. Es war wirklich eine unvergessliche Reise! Wohin bist du im Sommer gereist?\nLiebe Grüße\nKhoa",
+    "sampleAnswerVi": "Hannah thân mến,\nvào thời gian rảnh mình đặc biệt thích chụp ảnh và đi du lịch, bởi vì mình thích khám phá những thành phố và nền văn hóa mới. Tháng 8 vừa qua mình đã cùng hai người bạn thân đi Đà Lạt trên vùng núi trong năm ngày. Thời tiết mát mẻ dễ chịu và có nắng. Chúng mình đã thuê xe đạp, tham quan những thác nước đẹp và mỗi tối đều ăn nhiều món đặc sản ngon ở chợ đêm. Đó thực sự là một chuyến đi khó quên! Còn mùa hè vừa rồi cậu đã đi du lịch ở đâu?\nThân mến,\nKhoa"
+  },
+  {
+    "id": "write-guided-a2-02",
+    "level": "A2",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Viết email đặt phòng khách sạn (Hotelzimmer reservieren)",
+    "promptVi": "Bạn và một người bạn sắp đi du lịch Dresden 3 đêm vào tháng tới. Hãy viết email trang trọng (khoảng 50–65 từ) gửi khách sạn „Elbterrasse“ để đặt phòng và hỏi thêm thông tin.",
+    "promptDe": "Sie möchten nächsten Monat für drei Nächte nach Dresden reisen. Schreiben Sie eine E-Mail an das Hotel „Elbterrasse“ und reservieren Sie ein Zimmer.",
+    "bulletPoints": [
+      "Ngày nhận phòng, ngày trả phòng và loại phòng bạn muốn đặt (Anreise, Abreise, Zimmertyp)",
+      "Hỏi về giá phòng đã bao gồm bữa sáng và Wi-Fi chưa (Preis inklusive Frühstück & WLAN?)",
+      "Hỏi cách đi từ ga trung tâm Dresden đến khách sạn hoặc chỗ gửi xe (Wegbeschreibung / Parkplatz)"
+    ],
+    "vocabHints": [
+      { "de": "Sehr geehrte Damen und Herren,", "vi": "Kính thưa Quý ông/bà," },
+      { "de": "ich möchte gern vom ... bis zum ... ein Doppelzimmer reservieren.", "vi": "tôi muốn đặt một phòng đôi từ ngày ... đến ngày ..." },
+      { "de": "Könnten Sie mir bitte mitteilen, ob das Frühstück im Preis inbegriffen ist?", "vi": "Xin cho tôi biết liệu bữa sáng đã bao gồm trong giá phòng chưa?" },
+      { "de": "Gibt es im Hotel kostenloses WLAN und einen Parkplatz?", "vi": "Khách sạn có Wi-Fi miễn phí và bãi đỗ xe không ạ?" },
+      { "de": "Wie komme ich am besten vom Hauptbahnhof zu Ihrem Hotel?", "vi": "Tôi đi từ ga trung tâm tới khách sạn bằng cách nào tiện nhất ạ?" },
+      { "de": "Über eine kurze Bestätigung freue ich mich sehr.", "vi": "Tôi rất mong sớm nhận được thư xác nhận." }
+    ],
+    "checklist": [
+      "Dùng văn phong trang trọng chuẩn mực với „Sie / Ihr“",
+      "Ghi chính xác khoảng ngày lưu trú („vom 10. bis zum 13. Juni“) và loại phòng",
+      "Vận dụng được câu hỏi gián tiếp lịch sự (với „ob“ hoặc „wie“) hoặc Konjunktiv II („Könnten Sie...“)",
+      "Có lời cảm ơn và mong nhận phản hồi xác nhận ở cuối thư"
+    ],
+    "sampleAnswerDe": "Sehr geehrte Damen und Herren,\nich möchte gern vom 10. bis zum 13. Juni (drei Übernachtungen) ein ruhiges Doppelzimmer für zwei Erwachsene in Ihrem Hotel reservieren. Könnten Sie mir bitte mitteilen, wie viel das Zimmer pro Nacht kostet und ob das Frühstücksbuffet sowie WLAN im Preis inbegriffen sind? Außerdem möchte ich fragen, mit welcher Straßenbahnlinie wir am besten vom Hauptbahnhof Dresden zu Ihrem Hotel kommen. Über Ihre Rückmeldung freue ich mich sehr.\nMit freundlichen Grüßen\nQuang Nguyen",
+    "sampleAnswerVi": "Kính thưa Quý ông/bà,\ntôi muốn đặt một phòng đôi yên tĩnh cho hai người lớn tại khách sạn của quý vị từ ngày 10 đến ngày 13 tháng 6 (ba đêm lưu trú). Xin quý vị vui lòng cho tôi biết giá phòng mỗi đêm là bao nhiêu và liệu buffet sáng cùng Wi-Fi đã bao gồm trong giá chưa? Ngoài ra tôi muốn hỏi chúng tôi nên đi tuyến tàu điện nào là thuận tiện nhất từ ga trung tâm Dresden đến khách sạn. Tôi rất mong nhận được phản hồi của quý vị.\nTrân trọng kính chào,\nNguyễn Quang"
+  },
+  {
+    "id": "write-guided-a2-03",
+    "level": "A2",
+    "type": "guided_writing",
+    "categoryLabel": "Viết theo gợi ý",
+    "title": "Viết email xin dời lịch hẹn công việc / bác sĩ (Einen Termin verschieben)",
+    "promptVi": "Bạn có lịch hẹn phỏng vấn / trao đổi dự án với ông Hoffmann vào sáng thứ Năm lúc 9:30, nhưng bạn có việc đột xuất quan trọng không thể tham dự. Hãy viết email lịch sự (khoảng 50–65 từ) xin dời sang ngày khác.",
+    "promptDe": "Sie haben am Donnerstag um 9:30 Uhr einen Termin bei Herrn Hoffmann, müssen diesen aber absagen und verschieben. Schreiben Sie eine höfliche E-Mail.",
+    "bulletPoints": [
+      "Xin lỗi và giải thích ngắn gọn lý do bạn không thể tới buổi hẹn thứ Năm (Entschuldigung & Grund)",
+      "Đề xuất 1–2 khung thời gian mới cụ thể vào tuần tới (Neuer Terminvorschlag)",
+      "Nhờ ông Hoffmann xác nhận lại lịch mới phù hợp (Bitte um Bestätigung)"
+    ],
+    "vocabHints": [
+      { "de": "Sehr geehrter Herr Hoffmann,", "vi": "Kính gửi ông Hoffmann," },
+      { "de": "leider muss ich unseren Termin am Donnerstag um 9:30 Uhr verschieben, weil ...", "vi": "tiếc là tôi phải xin dời lịch hẹn vào 9:30 thứ Năm của chúng ta, vì..." },
+      { "de": "Ich bitte Sie vielmals um Entschuldigung.", "vi": "Tôi thành thật xin ông lượng thứ." },
+      { "de": "Hätten Sie vielleicht nächsten Montag oder Dienstag am Vormittag Zeit?", "vi": "Thứ Hai hoặc thứ Ba tuần sau vào buổi sáng liệu ông có thời gian không ạ?" },
+      { "de": "Bitte geben Sie mir kurz Bescheid, welcher Tag Ihnen besser passt.", "vi": "Xin ông báo lại ngắn gọn xem ngày nào phù hợp hơn với ông." }
+    ],
+    "checklist": [
+      "Mở đầu đúng chuẩn cho người nhận nam: „Sehr geehrter Herr Hoffmann,“",
+      "Giải thích rõ lý do bằng mệnh đề „weil“ hoặc „da“ đúng trật tự từ",
+      "Chủ động đưa ra lịch hẹn thay thế rõ ngày, rõ buổi",
+      "Sử dụng thức giả định lịch sự Konjunktiv II („Hätten Sie...“, „Würde es Ihnen passen...“)"
+    ],
+    "sampleAnswerDe": "Sehr geehrter Herr Hoffmann,\neigentlich haben wir am kommenden Donnerstag um 9:30 Uhr einen Besprechungstermin. Leider muss ich diesen Termin verschieben, weil ich kurzfristig zu einem wichtigen Arzttermin ins Krankenhaus muss. Ich bitte Sie herzlich um Verständnis! Würde es Ihnen stattdessen am nächsten Montag um 10:00 Uhr oder am Dienstag ab 14:00 Uhr passen? Bitte geben Sie mir kurz Bescheid, welcher Termin für Sie günstig ist.\nMit freundlichen Grüßen\nLan Anh Tran",
+    "sampleAnswerVi": "Kính gửi ông Hoffmann,\ntheo kế hoạch chúng ta có một lịch hẹn trao đổi vào thứ Năm tới lúc 9:30. Rất tiếc tôi phải xin dời lịch hẹn này, bởi vì tôi đột xuất phải đến bệnh viện cho một buổi khám bác sĩ quan trọng. Rất mong nhận được sự thông cảm của ông! Thay vào đó, thứ Hai tuần sau lúc 10:00 hoặc thứ Ba từ sau 14:00 liệu có thuận tiện cho ông không ạ? Xin ông vui lòng cho tôi biết khung giờ nào phù hợp với ông.\nTrân trọng kính chào,\nTrần Lan Anh"
+  }
+]

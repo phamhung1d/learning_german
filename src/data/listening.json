@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "listen-a1-01",
+    "level": "A1",
+    "type": "word_meaning",
+    "typeLabel": "Nghe từ chọn nghĩa",
+    "title": "Chào hỏi và phép lịch sự hằng ngày",
+    "situationVi": "Nghe 4 cụm từ giao tiếp cơ bản nhất khi gặp gỡ, cảm ơn và tạm biệt người Đức trong ngày.",
+    "audioSegments": [
+      {
+        "speaker": "Sprecherin 1",
+        "textDe": "Guten Morgen! Schönen Tag noch!",
+        "textVi": "Chào buổi sáng! Chúc bạn một ngày tốt lành nhé!"
+      },
+      {
+        "speaker": "Sprecher 2",
+        "textDe": "Entschuldigung, wie bitte?",
+        "textVi": "Xin lỗi, bạn nói gì cơ ạ?"
+      },
+      {
+        "speaker": "Sprecherin 1",
+        "textDe": "Vielen Dank für Ihre Hilfe!",
+        "textVi": "Cảm ơn rất nhiều vì sự giúp đỡ của ngài!"
+      },
+      {
+        "speaker": "Sprecher 2",
+        "textDe": "Gute Nacht und schlaf gut!",
+        "textVi": "Chúc ngủ ngon và ngủ thật sâu nhé!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a1-01-q1",
+        "kind": "mcq",
+        "prompt": "Trong lượt nói đầu tiên, cụm từ „Guten Morgen“ có nghĩa là gì?",
+        "options": [
+          "Chào buổi sáng",
+          "Chào buổi trưa",
+          "Chào buổi tối",
+          "Tạm biệt hẹn gặp lại"
+        ],
+        "correctAnswer": "Chào buổi sáng",
+        "explanation": "„Guten Morgen“ được dùng để chào hỏi vào buổi sáng (thường trước 10–11 giờ trưa)."
+      },
+      {
+        "id": "listen-a1-01-q2",
+        "kind": "mcq",
+        "prompt": "Người nói thứ hai dùng từ „Entschuldigung“ với mục đích gì?",
+        "options": [
+          "Chúc mừng sinh nhật",
+          "Xin lỗi / xin phép lịch sự để hỏi lại",
+          "Cảm ơn người đối diện",
+          "Tạm biệt qua điện thoại"
+        ],
+        "correctAnswer": "Xin lỗi / xin phép lịch sự để hỏi lại",
+        "explanation": "„Entschuldigung, wie bitte?“ nghĩa là „Xin lỗi, bạn vừa nói gì cơ ạ?“, dùng khi chưa nghe rõ."
+      },
+      {
+        "id": "listen-a1-01-q3",
+        "kind": "mcq",
+        "prompt": "Cụm từ „Vielen Dank“ mang ý nghĩa nào sau đây?",
+        "options": [
+          "Không có gì",
+          "Rất vui được gặp bạn",
+          "Cảm ơn rất nhiều",
+          "Hẹn gặp ngày mai"
+        ],
+        "correctAnswer": "Cảm ơn rất nhiều",
+        "explanation": "„Vielen Dank“ là cách nói cảm ơn lịch sự và nhấn mạnh hơn so với „Danke“."
+      },
+      {
+        "id": "listen-a1-01-q4",
+        "kind": "mcq",
+        "prompt": "Khi nào người Đức nói „Gute Nacht“?",
+        "options": [
+          "Khi mới gặp nhau lúc 18 giờ tối",
+          "Khi chúc ai đó đi ngủ buổi đêm",
+          "Khi bắt đầu bữa ăn trưa",
+          "Khi bước vào văn phòng buổi sáng"
+        ],
+        "correctAnswer": "Khi chúc ai đó đi ngủ buổi đêm",
+        "explanation": "Khác với „Guten Abend“ (chào buổi tối khi gặp mặt), „Gute Nacht“ chỉ dùng khi tạm biệt để đi ngủ."
+      }
+    ]
+  },
+  {
+    "id": "listen-a1-02",
+    "level": "A1",
+    "type": "word_meaning",
+    "typeLabel": "Nghe từ chọn nghĩa",
+    "title": "Thực phẩm và đồ uống trong siêu thị",
+    "situationVi": "Nghe danh sách các món thực phẩm và đồ uống quen thuộc mà Anna đọc trước khi đi siêu thị.",
+    "audioSegments": [
+      {
+        "speaker": "Anna",
+        "textDe": "Wir brauchen frisches Brot, Butter und Käse für das Frühstück.",
+        "textVi": "Chúng ta cần bánh mì tươi, bơ và phô mai cho bữa sáng."
+      },
+      {
+        "speaker": "Anna",
+        "textDe": "Dazu kaufe ich noch Äpfel, Tomaten und Kartoffeln.",
+        "textVi": "Ngoài ra mình còn mua thêm táo, cà chua và khoai tây."
+      },
+      {
+        "speaker": "Anna",
+        "textDe": "Und zum Trinken nehmen wir zwei Flaschen Mineralwasser und Orangensaft.",
+        "textVi": "Và để uống thì chúng ta lấy hai chai nước khoáng và nước cam ép."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a1-02-q1",
+        "kind": "mcq",
+        "prompt": "Từ „der Käse“ mà Anna nhắc đến cho bữa sáng có nghĩa là gì?",
+        "options": [
+          "Xúc xích",
+          "Phô mai",
+          "Mứt dâu",
+          "Trứng gà"
+        ],
+        "correctAnswer": "Phô mai",
+        "explanation": "„Brot, Butter und Käse“ lần lượt là bánh mì, bơ và phô mai – bộ ba bữa sáng truyền thống ở Đức."
+      },
+      {
+        "id": "listen-a1-02-q2",
+        "kind": "mcq",
+        "prompt": "Từ „Kartoffeln“ trong lượt nghe thứ hai là loại rau củ nào?",
+        "options": [
+          "Cà rốt",
+          "Hành tây",
+          "Khoai tây",
+          "Dưa chuột"
+        ],
+        "correctAnswer": "Khoai tây",
+        "explanation": "„die Kartoffel“ (số nhiều: „Kartoffeln“) nghĩa là củ khoai tây."
+      },
+      {
+        "id": "listen-a1-02-q3",
+        "kind": "mcq",
+        "prompt": "Từ „das Frühstück“ chỉ bữa ăn nào trong ngày?",
+        "options": [
+          "Bữa sáng",
+          "Bữa trưa",
+          "Bữa xế chiều",
+          "Bữa tối"
+        ],
+        "correctAnswer": "Bữa sáng",
+        "explanation": "„das Frühstück“ là bữa ăn sáng (Mittagessen = bữa trưa, Abendessen = bữa tối)."
+      },
+      {
+        "id": "listen-a1-02-q4",
+        "kind": "mcq",
+        "prompt": "Từ „der Orangensaft“ có nghĩa tiếng Việt là gì?",
+        "options": [
+          "Sữa tươi",
+          "Trà chanh",
+          "Nước cam ép",
+          "Cà phê sữa"
+        ],
+        "correctAnswer": "Nước cam ép",
+        "explanation": "„die Orange“ (quả cam) + „der Saft“ (nước ép) ghép thành „der Orangensaft“ (nước cam ép)."
+      }
+    ]
+  },
+  {
+    "id": "listen-a2-01",
+    "level": "A2",
+    "type": "word_meaning",
+    "typeLabel": "Nghe từ chọn nghĩa",
+    "title": "Triệu chứng sức khỏe tại phòng khám",
+    "situationVi": "Nghe bệnh nhân mô tả các triệu chứng thường gặp khi đến khám bác sĩ và mua thuốc tại hiệu thuốc ở Đức.",
+    "audioSegments": [
+      {
+        "speaker": "Patient",
+        "textDe": "Seit gestern Abend habe ich hohes Fieber und starke Halsschmerzen.",
+        "textVi": "Từ tối hôm qua tôi bị sốt cao và đau họng dữ dội."
+      },
+      {
+        "speaker": "Patient",
+        "textDe": "Außerdem habe ich Husten und Schnupfen.",
+        "textVi": "Ngoài ra tôi còn bị ho và sổ mũi."
+      },
+      {
+        "speaker": "Ärztin",
+        "textDe": "Ich schreibe Ihnen ein Rezept für die Apotheke und eine Krankmeldung für drei Tage.",
+        "textVi": "Tôi kê cho anh một đơn thuốc để ra hiệu thuốc và giấy nghỉ ốm trong ba ngày."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a2-01-q1",
+        "kind": "mcq",
+        "prompt": "Từ „Halsschmerzen“ trong lời kể của bệnh nhân có nghĩa là gì?",
+        "options": [
+          "Đau bụng",
+          "Đau họng",
+          "Đau lưng",
+          "Đau răng"
+        ],
+        "correctAnswer": "Đau họng",
+        "explanation": "„der Hals“ (cổ họng) + „die Schmerzen“ (cơn đau) = „Halsschmerzen“ (đau họng)."
+      },
+      {
+        "id": "listen-a2-01-q2",
+        "kind": "mcq",
+        "prompt": "Cặp từ „Husten und Schnupfen“ chỉ triệu chứng nào?",
+        "options": [
+          "Chóng mặt và buồn nôn",
+          "Ho và sổ mũi",
+          "Mất ngủ và mệt mỏi",
+          "Dị ứng và phát ban"
+        ],
+        "correctAnswer": "Ho và sổ mũi",
+        "explanation": "„der Husten“ là ho, còn „der Schnupfen“ là sổ mũi / nghẹt mũi khi cảm lạnh."
+      },
+      {
+        "id": "listen-a2-01-q3",
+        "kind": "mcq",
+        "prompt": "Danh từ „das Rezept“ trong ngữ cảnh bác sĩ khám bệnh mang nghĩa là gì?",
+        "options": [
+          "Hóa đơn viện phí",
+          "Thẻ bảo hiểm y tế",
+          "Đơn thuốc của bác sĩ",
+          "Lịch hẹn tái khám"
+        ],
+        "correctAnswer": "Đơn thuốc của bác sĩ",
+        "explanation": "Ở phòng khám, „das Rezept“ là đơn thuốc bác sĩ kê để mang ra „Apotheke“ (hiệu thuốc)."
+      },
+      {
+        "id": "listen-a2-01-q4",
+        "kind": "mcq",
+        "prompt": "Từ „die Krankmeldung“ dùng để làm gì?",
+        "options": [
+          "Giấy chứng nhận nghỉ ốm nộp cho công ty/trường học",
+          "Phiếu xét nghiệm máu",
+          "Sổ tiêm chủng cá nhân",
+          "Đơn đăng ký khám chuyên khoa"
+        ],
+        "correctAnswer": "Giấy chứng nhận nghỉ ốm nộp cho công ty/trường học",
+        "explanation": "„die Krankmeldung“ (hoặc Arbeitsunfähigkeitsbescheinigung) là giấy xác nhận nghỉ ốm có phép."
+      }
+    ]
+  },
+  {
+    "id": "listen-a1-03",
+    "level": "A1",
+    "type": "sentence_choice",
+    "typeLabel": "Nghe câu chọn đáp án",
+    "title": "Giới thiệu bản thân trong lớp tiếng Đức",
+    "situationVi": "Nghe Minh tự giới thiệu ngắn gọn trong buổi học đầu tiên tại trung tâm ngoại ngữ ở Berlin.",
+    "audioSegments": [
+      {
+        "speaker": "Minh",
+        "textDe": "Hallo zusammen! Ich heiße Minh Nguyen und bin 23 Jahre alt.",
+        "textVi": "Xin chào mọi người! Mình tên là Minh Nguyễn và năm nay 23 tuổi."
+      },
+      {
+        "speaker": "Minh",
+        "textDe": "Ich komme aus Vietnam, aus Hanoi, aber jetzt wohne ich in Berlin.",
+        "textVi": "Mình đến từ Việt Nam, từ Hà Nội, nhưng hiện tại mình đang sống ở Berlin."
+      },
+      {
+        "speaker": "Minh",
+        "textDe": "Von Beruf bin ich Informatiker. Ich spreche Vietnamesisch, Englisch und ein bisschen Deutsch.",
+        "textVi": "Nghề nghiệp của mình là kỹ sư tin học. Mình nói tiếng Việt, tiếng Anh và một chút tiếng Đức."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a1-03-q1",
+        "kind": "mcq",
+        "prompt": "Minh năm nay bao nhiêu tuổi?",
+        "options": [
+          "21 tuổi",
+          "23 tuổi",
+          "32 tuổi",
+          "25 tuổi"
+        ],
+        "correctAnswer": "23 tuổi",
+        "explanation": "Minh nói „dreiundzwanzig (23) Jahre alt“ (chú ý tiếng Đức đọc hàng đơn vị trước hàng chục)."
+      },
+      {
+        "id": "listen-a1-03-q2",
+        "kind": "mcq",
+        "prompt": "Hiện tại Minh đang sống ở thành phố nào?",
+        "options": [
+          "Hà Nội",
+          "München",
+          "Berlin",
+          "Hamburg"
+        ],
+        "correctAnswer": "Berlin",
+        "explanation": "Minh đến từ Hà Nội („aus Hanoi“), nhưng hiện đang sống ở Berlin („jetzt wohne ich in Berlin“)."
+      },
+      {
+        "id": "listen-a1-03-q3",
+        "kind": "mcq",
+        "prompt": "Nghề nghiệp của Minh là gì?",
+        "options": [
+          "Giáo viên (Lehrer)",
+          "Bác sĩ (Arzt)",
+          "Kỹ sư tin học / Lập trình viên (Informatiker)",
+          "Đầu bếp (Koch)"
+        ],
+        "correctAnswer": "Kỹ sư tin học / Lập trình viên (Informatiker)",
+        "explanation": "Minh giới thiệu: „Von Beruf bin ich Informatiker.“"
+      },
+      {
+        "id": "listen-a1-03-q4",
+        "kind": "mcq",
+        "prompt": "Minh nói tiếng Đức ở mức độ nào?",
+        "options": [
+          "Như người bản xứ",
+          "Hoàn toàn không biết từ nào",
+          "Một chút tiếng Đức (ein bisschen Deutsch)",
+          "Rất trôi chảy"
+        ],
+        "correctAnswer": "Một chút tiếng Đức (ein bisschen Deutsch)",
+        "explanation": "Cụm „ein bisschen Deutsch“ nghĩa là nói được một chút tiếng Đức."
+      }
+    ]
+  },
+  {
+    "id": "listen-a1-04",
+    "level": "A1",
+    "type": "sentence_choice",
+    "typeLabel": "Nghe câu chọn đáp án",
+    "title": "Thói quen một ngày làm việc của Lukas",
+    "situationVi": "Nghe Lukas kể về lịch sinh hoạt buổi sáng và buổi tối trong tuần từ thứ Hai đến thứ Sáu.",
+    "audioSegments": [
+      {
+        "speaker": "Lukas",
+        "textDe": "Von Montag bis Freitag stehe ich immer um halb sieben auf.",
+        "textVi": "Từ thứ Hai đến thứ Sáu tôi luôn thức dậy lúc 6 giờ 30."
+      },
+      {
+        "speaker": "Lukas",
+        "textDe": "Ich trinke zuerst eine Tasse Kaffee und fahre dann mit der U-Bahn zur Arbeit.",
+        "textVi": "Trước tiên tôi uống một tách cà phê rồi sau đó đi tàu điện ngầm đến chỗ làm."
+      },
+      {
+        "speaker": "Lukas",
+        "textDe": "Am Abend koche ich gern Suppe und sehe um zwanzig Uhr Nachrichten fern.",
+        "textVi": "Vào buổi tối tôi thích nấu súp và xem thời sự trên tivi lúc 20 giờ."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a1-04-q1",
+        "kind": "mcq",
+        "prompt": "Lukas thức dậy lúc mấy giờ vào các ngày trong tuần?",
+        "options": [
+          "7 giờ 30",
+          "6 giờ 30",
+          "7 giờ đúng",
+          "6 giờ đúng"
+        ],
+        "correctAnswer": "6 giờ 30",
+        "explanation": "Trong tiếng Đức, „halb sieben“ là phân nửa hướng tới 7 giờ, tức là 6 giờ 30 phút!"
+      },
+      {
+        "id": "listen-a1-04-q2",
+        "kind": "mcq",
+        "prompt": "Lukas đi làm bằng phương tiện gì?",
+        "options": [
+          "Xe đạp (mit dem Fahrrad)",
+          "Xe buýt (mit dem Bus)",
+          "Tàu điện ngầm (mit der U-Bahn)",
+          "Ô tô riêng (mit dem Auto)"
+        ],
+        "correctAnswer": "Tàu điện ngầm (mit der U-Bahn)",
+        "explanation": "Câu gốc: „fahre dann mit der U-Bahn zur Arbeit“ (đi làm bằng tàu điện ngầm)."
+      },
+      {
+        "id": "listen-a1-04-q3",
+        "kind": "mcq",
+        "prompt": "Buổi sáng trước khi đi làm, Lukas uống gì?",
+        "options": [
+          "Một cốc sữa ấm",
+          "Một tách cà phê",
+          "Một tách trà xanh",
+          "Một ly nước táo"
+        ],
+        "correctAnswer": "Một tách cà phê",
+        "explanation": "Lukas nói: „Ich trinke zuerst eine Tasse Kaffee“."
+      },
+      {
+        "id": "listen-a1-04-q4",
+        "kind": "mcq",
+        "prompt": "Lukas làm gì lúc 20 giờ tối?",
+        "options": [
+          "Đi tập thể dục ở công viên",
+          "Xem bản tin thời sự trên tivi",
+          "Gọi điện thoại cho bố mẹ",
+          "Đọc tiểu thuyết trên giường"
+        ],
+        "correctAnswer": "Xem bản tin thời sự trên tivi",
+        "explanation": "Động từ tách „fernsehen“ (sehe ... fern) đi cùng „Nachrichten“ nghĩa là xem thời sự trên tivi."
+      }
+    ]
+  },
+  {
+    "id": "listen-a2-02",
+    "level": "A2",
+    "type": "sentence_choice",
+    "typeLabel": "Nghe câu chọn đáp án",
+    "title": "Kể lại chuyến du lịch cuối tuần ở München",
+    "situationVi": "Nghe Clara kể ở thì quá khứ Perfekt về chuyến đi thăm München cuối tuần trước.",
+    "audioSegments": [
+      {
+        "speaker": "Clara",
+        "textDe": "Letztes Wochenende bin ich mit meiner Schwester mit dem ICE nach München gefahren.",
+        "textVi": "Cuối tuần trước tôi đã cùng em gái đi tàu cao tốc ICE tới München."
+      },
+      {
+        "speaker": "Clara",
+        "textDe": "Am Samstag hat es leider den ganzen Vormittag geregnet, deshalb haben wir das Deutsche Museum besucht.",
+        "textVi": "Thứ Bảy tiếc là trời mưa suốt cả buổi sáng, vì vậy chúng tôi đã tham quan Bảo tàng Đức."
+      },
+      {
+        "speaker": "Clara",
+        "textDe": "Am Sonntag war das Wetter wunderbar sonnig und wir haben im Englischen Garten ein Picknick gemacht.",
+        "textVi": "Chủ nhật thời tiết nắng đẹp tuyệt vời và chúng tôi đã dã ngoại trong công viên Englischer Garten."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a2-02-q1",
+        "kind": "mcq",
+        "prompt": "Clara đã đi München cùng với ai?",
+        "options": [
+          "Đi một mình",
+          "Đi cùng đồng nghiệp công ty",
+          "Đi cùng chị/em gái của cô ấy",
+          "Đi cùng bố mẹ"
+        ],
+        "correctAnswer": "Đi cùng chị/em gái của cô ấy",
+        "explanation": "Clara nói: „mit meiner Schwester“ (cùng với chị/em gái của tôi)."
+      },
+      {
+        "id": "listen-a2-02-q2",
+        "kind": "mcq",
+        "prompt": "Tại sao sáng thứ Bảy hai chị em lại vào tham quan Bảo tàng Đức?",
+        "options": [
+          "Vì vé vào cửa miễn phí vào thứ Bảy",
+          "Vì trời mưa suốt cả buổi sáng",
+          "Vì công viên đóng cửa sửa chữa",
+          "Vì tàu cao tốc đến trễ giờ"
+        ],
+        "correctAnswer": "Vì trời mưa suốt cả buổi sáng",
+        "explanation": "Câu gốc: „hat es leider den ganzen Vormittag geregnet, deshalb haben wir das Deutsche Museum besucht.“"
+      },
+      {
+        "id": "listen-a2-02-q3",
+        "kind": "mcq",
+        "prompt": "Hai chị em đã di chuyển đến München bằng phương tiện gì?",
+        "options": [
+          "Máy bay nội địa",
+          "Xe khách đường dài",
+          "Tàu cao tốc ICE",
+          "Ô tô thuê tự lái"
+        ],
+        "correctAnswer": "Tàu cao tốc ICE",
+        "explanation": "„mit dem ICE“ – ICE (Intercity-Express) là tàu cao tốc đường dài của Đức."
+      },
+      {
+        "id": "listen-a2-02-q4",
+        "kind": "mcq",
+        "prompt": "Họ đã làm gì vào ngày Chủ nhật khi trời nắng đẹp?",
+        "options": [
+          "Đi mua sắm ở trung tâm thương mại",
+          "Tổ chức ăn dã ngoại (Picknick) ở Englischer Garten",
+          "Leo núi ở dãy Alps",
+          "Xem hòa nhạc ở nhà hát"
+        ],
+        "correctAnswer": "Tổ chức ăn dã ngoại (Picknick) ở Englischer Garten",
+        "explanation": "Clara kể: „wir haben im Englischen Garten ein Picknick gemacht.“"
+      }
+    ]
+  },
+  {
+    "id": "listen-a1-05",
+    "level": "A1",
+    "type": "dialogue",
+    "typeLabel": "Hội thoại ngắn",
+    "title": "Gọi món tại quán cà phê và tiệm bánh",
+    "situationVi": "Nghe cuộc hội thoại giữa nhân viên phục vụ và khách hàng tại một quán cà phê ở Frankfurt.",
+    "audioSegments": [
+      {
+        "speaker": "Kellner",
+        "textDe": "Guten Tag! Was möchten Sie bitte bestellen?",
+        "textVi": "Xin chào! Quý khách muốn gọi món gì ạ?"
+      },
+      {
+        "speaker": "Kundin",
+        "textDe": "Ich hätte gern einen Cappuccino und ein Stück Apfelkuchen, bitte.",
+        "textVi": "Cho tôi xin một ly Cappuccino và một miếng bánh táo nhé."
+      },
+      {
+        "speaker": "Kellner",
+        "textDe": "Sehr gern. Möchten Sie den Kuchen mit Sahne?",
+        "textVi": "Rất sẵn lòng ạ. Quý khách có muốn dùng bánh kèm kem tươi không?"
+      },
+      {
+        "speaker": "Kundin",
+        "textDe": "Nein, danke, ohne Sahne. Ich möchte bitte sofort mit Karte bezahlen.",
+        "textVi": "Không, cảm ơn, không lấy kem tươi. Tôi muốn thanh toán ngay bằng thẻ ạ."
+      },
+      {
+        "speaker": "Kellner",
+        "textDe": "Kein Problem. Das macht zusammen sechs Euro achtzig.",
+        "textVi": "Không vấn đề gì ạ. Tổng cộng hết 6 Euro 80 xu."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a1-05-q1",
+        "kind": "mcq",
+        "prompt": "Vị khách nữ đã gọi đồ ăn và thức uống nào?",
+        "options": [
+          "Trà đen và bánh sừng bò",
+          "Cappuccino và bánh táo (Apfelkuchen)",
+          "Cà phê đen và bánh phô mai",
+          "Nước khoáng và bánh mì kẹp"
+        ],
+        "correctAnswer": "Cappuccino và bánh táo (Apfelkuchen)",
+        "explanation": "Khách nói lịch sự: „Ich hätte gern einen Cappuccino und ein Stück Apfelkuchen.“"
+      },
+      {
+        "id": "listen-a1-05-q2",
+        "kind": "mcq",
+        "prompt": "Khách có dùng thêm kem tươi (Sahne) cho miếng bánh không?",
+        "options": [
+          "Có, lấy nhiều kem tươi",
+          "Không, dùng bánh không có kem tươi (ohne Sahne)",
+          "Đổi kem tươi sang kem vani",
+          "Nhân viên quên hỏi về kem tươi"
+        ],
+        "correctAnswer": "Không, dùng bánh không có kem tươi (ohne Sahne)",
+        "explanation": "Khách trả lời rõ: „Nein, danke, ohne Sahne.“ (Giới từ „ohne“ = không có)."
+      },
+      {
+        "id": "listen-a1-05-q3",
+        "kind": "mcq",
+        "prompt": "Khách hàng muốn thanh toán bằng hình thức nào?",
+        "options": [
+          "Tiền mặt (bar)",
+          "Thanh toán bằng thẻ (mit Karte)",
+          "Chuyển khoản qua hóa đơn sau",
+          "Dùng phiếu giảm giá"
+        ],
+        "correctAnswer": "Thanh toán bằng thẻ (mit Karte)",
+        "explanation": "Khách nói: „Ich möchte bitte sofort mit Karte bezahlen.“"
+      },
+      {
+        "id": "listen-a1-05-q4",
+        "kind": "mcq",
+        "prompt": "Tổng số tiền cần thanh toán là bao nhiêu?",
+        "options": [
+          "8,60 €",
+          "6,80 €",
+          "6,18 €",
+          "7,80 €"
+        ],
+        "correctAnswer": "6,80 €",
+        "explanation": "„sechs Euro achtzig“ tương ứng với 6 Euro và 80 Cent (6,80 €)."
+      }
+    ]
+  },
+  {
+    "id": "listen-a2-03",
+    "level": "A2",
+    "type": "dialogue",
+    "typeLabel": "Hội thoại ngắn",
+    "title": "Đặt lại lịch hẹn nha khoa qua điện thoại",
+    "situationVi": "Ông Weber gọi điện đến phòng khám nha khoa của bác sĩ Braun để xin dời lịch hẹn.",
+    "audioSegments": [
+      {
+        "speaker": "Praxis",
+        "textDe": "Zahnarztpraxis Doktor Braun, guten Tag! Was kann ich für Sie tun?",
+        "textVi": "Phòng khám nha khoa Bác sĩ Braun xin chào! Tôi có thể giúp gì cho ông?"
+      },
+      {
+        "speaker": "Herr Weber",
+        "textDe": "Guten Tag, hier ist Thomas Weber. Ich habe am Mittwoch um vierzehn Uhr einen Termin, aber ich muss leider auf Dienstreise gehen.",
+        "textVi": "Xin chào, tôi là Thomas Weber đây. Tôi có lịch hẹn vào thứ Tư lúc 14 giờ, nhưng tiếc là tôi phải đi công tác."
+      },
+      {
+        "speaker": "Praxis",
+        "textDe": "Verstehe. Können Sie am Freitagvormittag um zehn Uhr dreißig vorbeikommen?",
+        "textVi": "Tôi hiểu ạ. Sáng thứ Sáu lúc 10 giờ 30 ông có thể ghé qua được không?"
+      },
+      {
+        "speaker": "Herr Weber",
+        "textDe": "Ja, Freitag um halb elf passt mir ausgezeichnet! Ich bringe meine Versichertenkarte mit.",
+        "textVi": "Vâng, thứ Sáu lúc 10 rưỡi rất phù hợp với tôi! Tôi sẽ mang theo thẻ bảo hiểm y tế."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a2-03-q1",
+        "kind": "mcq",
+        "prompt": "Vì sao ông Weber không thể đến buổi hẹn vào thứ Tư?",
+        "options": [
+          "Vì ông ấy phải đón con ở trường",
+          "Vì ông ấy phải đi công tác (auf Dienstreise gehen)",
+          "Vì xe ô tô của ông ấy bị hỏng",
+          "Vì ông ấy đã khỏi đau răng"
+        ],
+        "correctAnswer": "Vì ông ấy phải đi công tác (auf Dienstreise gehen)",
+        "explanation": "Ông Weber giải thích: „ich muss leider auf Dienstreise gehen.“"
+      },
+      {
+        "id": "listen-a2-03-q2",
+        "kind": "mcq",
+        "prompt": "Lịch hẹn mới của ông Weber được chuyển sang thời điểm nào?",
+        "options": [
+          "Thứ Năm lúc 14:00",
+          "Thứ Sáu lúc 10:30",
+          "Thứ Sáu lúc 11:30",
+          "Thứ Hai tuần sau lúc 10:00"
+        ],
+        "correctAnswer": "Thứ Sáu lúc 10:30",
+        "explanation": "Nhân viên đề xuất „zehn Uhr dreißig“ (10:30) và ông Weber xác nhận „halb elf“ (cũng là 10:30)!"
+      },
+      {
+        "id": "listen-a2-03-q3",
+        "kind": "mcq",
+        "prompt": "Ông Weber nhớ mang theo giấy tờ gì khi đi khám?",
+        "options": [
+          "Hộ chiếu (Reisepass)",
+          "Thẻ bảo hiểm y tế (Versichertenkarte)",
+          "Bằng lái xe (Führerschein)",
+          "Thẻ nhân viên công ty"
+        ],
+        "correctAnswer": "Thẻ bảo hiểm y tế (Versichertenkarte)",
+        "explanation": "Ở Đức khi đi khám bác sĩ luôn cần xuất trình „die Versichertenkarte“ (thẻ bảo hiểm y tế)."
+      }
+    ]
+  },
+  {
+    "id": "listen-a2-04",
+    "level": "A2",
+    "type": "dialogue",
+    "typeLabel": "Hội thoại ngắn",
+    "title": "Hỏi thông tin thuê căn hộ qua điện thoại",
+    "situationVi": "Lan gọi điện cho chủ nhà là bà Hoffmann để hỏi chi tiết về căn hộ 2 phòng đang cho thuê.",
+    "audioSegments": [
+      {
+        "speaker": "Lan",
+        "textDe": "Guten Tag, Frau Hoffmann. Ich habe Ihre Anzeige im Internet gelesen. Ist die Zweizimmerwohnung noch frei?",
+        "textVi": "Xin chào bà Hoffmann. Cháu đã đọc tin đăng của bà trên mạng. Căn hộ 2 phòng hiện vẫn còn trống chứ ạ?"
+      },
+      {
+        "speaker": "Frau Hoffmann",
+        "textDe": "Guten Tag! Ja, sie ist ab dem ersten Mai frei. Die Wohnung liegt im zweiten Stock und hat einen kleinen Balkon.",
+        "textVi": "Xin chào! Vâng, căn hộ trống từ ngày 1 tháng 5. Căn hộ nằm ở tầng 2 và có một ban công nhỏ."
+      },
+      {
+        "speaker": "Lan",
+        "textDe": "Wie hoch ist die Miete inklusive Nebenkosten?",
+        "textVi": "Tiền thuê bao gồm cả chi phí phụ là bao nhiêu ạ?"
+      },
+      {
+        "speaker": "Frau Hoffmann",
+        "textDe": "Die Kaltmiete beträgt 650 Euro, plus 170 Euro Nebenkosten, also zusammen 820 Euro warm. Am Samstag um 16 Uhr können Sie die Wohnung besichtigen.",
+        "textVi": "Tiền thuê chưa tính phí phụ là 650 Euro, cộng thêm 170 Euro chi phí phụ, tức tổng cộng 820 Euro trọn gói. Thứ Bảy lúc 16 giờ cô có thể đến xem nhà."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a2-04-q1",
+        "kind": "mcq",
+        "prompt": "Căn hộ sẽ bắt đầu trống từ ngày nào?",
+        "options": [
+          "Từ ngày 1 tháng 4",
+          "Từ ngày 1 tháng 5",
+          "Từ ngày 15 tháng 5",
+          "Có thể dọn vào ngay hôm nay"
+        ],
+        "correctAnswer": "Từ ngày 1 tháng 5",
+        "explanation": "Bà Hoffmann nói: „sie ist ab dem ersten Mai frei“ (trống từ ngày 01/05)."
+      },
+      {
+        "id": "listen-a2-04-q2",
+        "kind": "mcq",
+        "prompt": "Căn hộ có đặc điểm nào sau đây?",
+        "options": [
+          "Ở tầng trệt và có sân vườn rộng",
+          "Ở tầng 2 và có một ban công nhỏ",
+          "Ở tầng áp mái và không có ban công",
+          "Ở tầng 4 và có thang máy riêng"
+        ],
+        "correctAnswer": "Ở tầng 2 và có một ban công nhỏ",
+        "explanation": "„im zweiten Stock und hat einen kleinen Balkon“ (ở tầng 2 và có ban công nhỏ)."
+      },
+      {
+        "id": "listen-a2-04-q3",
+        "kind": "mcq",
+        "prompt": "Tổng tiền thuê nhà đã bao gồm chi phí phụ (Warmmiete) là bao nhiêu mỗi tháng?",
+        "options": [
+          "650 Euro",
+          "170 Euro",
+          "820 Euro",
+          "750 Euro"
+        ],
+        "correctAnswer": "820 Euro",
+        "explanation": "Kaltmiete (650 €) + Nebenkosten (170 €) = 820 € Warmmiete."
+      },
+      {
+        "id": "listen-a2-04-q4",
+        "kind": "mcq",
+        "prompt": "Bà Hoffmann hẹn Lan đến xem căn hộ (besichtigen) vào lúc nào?",
+        "options": [
+          "Chủ nhật lúc 14 giờ",
+          "Thứ Bảy lúc 16 giờ",
+          "Thứ Sáu lúc 18 giờ",
+          "Thứ Bảy lúc 10 giờ sáng"
+        ],
+        "correctAnswer": "Thứ Bảy lúc 16 giờ",
+        "explanation": "„Am Samstag um 16 Uhr können Sie die Wohnung besichtigen.“"
+      }
+    ]
+  },
+  {
+    "id": "listen-a1-06",
+    "level": "A1",
+    "type": "fill_blank",
+    "typeLabel": "Nghe và điền từ",
+    "title": "Hỏi đường đến nhà ga trung tâm",
+    "situationVi": "Nghe đoạn chỉ đường ngắn trên phố và điền đúng từ tiếng Đức còn thiếu vào chỗ trống.",
+    "audioSegments": [
+      {
+        "speaker": "Tourist",
+        "textDe": "Entschuldigung, wie komme ich zum Hauptbahnhof?",
+        "textVi": "Xin lỗi, tôi đi đến nhà ga trung tâm bằng cách nào ạ?"
+      },
+      {
+        "speaker": "Passantin",
+        "textDe": "Gehen Sie hier immer geradeaus bis zur Ampel.",
+        "textVi": "Anh cứ đi thẳng ở đây cho đến cột đèn giao thông."
+      },
+      {
+        "speaker": "Passantin",
+        "textDe": "An der Ampel gehen Sie nach links. Dort sehen Sie schon den Bahnhof neben der Post.",
+        "textVi": "Ở đèn giao thông anh rẽ trái. Ở đó anh sẽ thấy ngay nhà ga nằm cạnh bưu điện."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a1-06-q1",
+        "kind": "fill_blank",
+        "prompt": "Entschuldigung, wie komme ich zum _____?",
+        "correctAnswer": "Hauptbahnhof",
+        "explanation": "„der Hauptbahnhof“ là nhà ga trung tâm của thành phố."
+      },
+      {
+        "id": "listen-a1-06-q2",
+        "kind": "fill_blank",
+        "prompt": "Gehen Sie hier immer _____ bis zur Ampel.",
+        "correctAnswer": "geradeaus",
+        "explanation": "„geradeaus“ nghĩa là đi thẳng về phía trước."
+      },
+      {
+        "id": "listen-a1-06-q3",
+        "kind": "fill_blank",
+        "prompt": "An der Ampel gehen Sie nach _____.",
+        "correctAnswer": "links",
+        "explanation": "„nach links“ là rẽ trái (ngược lại với „nach rechts“ là rẽ phải)."
+      },
+      {
+        "id": "listen-a1-06-q4",
+        "kind": "fill_blank",
+        "prompt": "Dort sehen Sie schon den Bahnhof neben der _____.",
+        "correctAnswer": "Post",
+        "explanation": "„neben der Post“ nghĩa là nằm ngay bên cạnh bưu điện („die Post“ ở cách Dativ thành „der Post“)."
+      }
+    ]
+  },
+  {
+    "id": "listen-a2-05",
+    "level": "A2",
+    "type": "fill_blank",
+    "typeLabel": "Nghe và điền từ",
+    "title": "Tin nhắn thoại nhắc việc ở văn phòng",
+    "situationVi": "Nghe tin nhắn thoại của trưởng nhóm gửi cho đồng nghiệp trước cuộc họp sáng thứ Hai và điền từ còn thiếu.",
+    "audioSegments": [
+      {
+        "speaker": "Frau Klein",
+        "textDe": "Hallo Jonas, unser Zug hat leider zwanzig Minuten Verspätung.",
+        "textVi": "Chào Jonas, chuyến tàu của chúng tôi tiếc là bị trễ 20 phút."
+      },
+      {
+        "speaker": "Frau Klein",
+        "textDe": "Kannst du bitte schon den Konferenzraum vorbereiten und die Unterlagen drucken?",
+        "textVi": "Bạn có thể chuẩn bị trước phòng họp và in tài liệu giúp mình được không?"
+      },
+      {
+        "speaker": "Frau Klein",
+        "textDe": "Wir fangen dann pünktlich um zehn Uhr mit der Präsentation an.",
+        "textVi": "Sau đó chúng ta sẽ bắt đầu bài thuyết trình đúng giờ lúc 10 giờ."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a2-05-q1",
+        "kind": "fill_blank",
+        "prompt": "Unser Zug hat leider zwanzig Minuten _____.",
+        "correctAnswer": "Verspätung",
+        "acceptableAnswers": [
+          "Verspaetung"
+        ],
+        "explanation": "„Verspätung haben“ là cụm từ cực kỳ phổ biến khi tàu xe bị trễ giờ."
+      },
+      {
+        "id": "listen-a2-05-q2",
+        "kind": "fill_blank",
+        "prompt": "Kannst du bitte schon den Konferenzraum vorbereiten und die Unterlagen _____?",
+        "correctAnswer": "drucken",
+        "explanation": "„die Unterlagen drucken“ nghĩa là in ấn tài liệu cho buổi họp."
+      },
+      {
+        "id": "listen-a2-05-q3",
+        "kind": "fill_blank",
+        "prompt": "Wir fangen dann _____ um zehn Uhr mit der Präsentation an.",
+        "correctAnswer": "pünktlich",
+        "acceptableAnswers": [
+          "puenktlich"
+        ],
+        "explanation": "„pünktlich“ nghĩa là đúng giờ."
+      }
+    ]
+  },
+  {
+    "id": "listen-a2-06",
+    "level": "A2",
+    "type": "fill_blank",
+    "typeLabel": "Nghe và điền từ",
+    "title": "Nhận phòng tại quầy lễ tân khách sạn",
+    "situationVi": "Nghe cuộc trao đổi ngắn tại quầy lễ tân khách sạn ở Köln và điền đúng từ khóa bạn nghe được.",
+    "audioSegments": [
+      {
+        "speaker": "Rezeptionist",
+        "textDe": "Herzlich willkommen im Hotel Rheinblick! Haben Sie eine Reservierung?",
+        "textVi": "Chào mừng quý khách đến với khách sạn Rheinblick! Quý khách đã đặt phòng trước chưa ạ?"
+      },
+      {
+        "speaker": "Gast",
+        "textDe": "Ja, ich habe ein Einzelzimmer für zwei Nächte auf den Namen Berger reserviert.",
+        "textVi": "Vâng, tôi đã đặt một phòng đơn cho hai đêm dưới tên Berger."
+      },
+      {
+        "speaker": "Rezeptionist",
+        "textDe": "Hier ist Ihr Schlüssel für Zimmer 304. Das Frühstück gibt es ab sieben Uhr im Erdgeschoss.",
+        "textVi": "Đây là chìa khóa phòng 304 của ngài. Bữa sáng phục vụ từ 7 giờ tại tầng trệt."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a2-06-q1",
+        "kind": "fill_blank",
+        "prompt": "Ja, ich habe ein _____ für zwei Nächte reserviert.",
+        "correctAnswer": "Einzelzimmer",
+        "explanation": "„das Einzelzimmer“ là phòng đơn dành cho 1 người (phòng đôi là „das Doppelzimmer“)."
+      },
+      {
+        "id": "listen-a2-06-q2",
+        "kind": "fill_blank",
+        "prompt": "Hier ist Ihr _____ für Zimmer 304.",
+        "correctAnswer": "Schlüssel",
+        "acceptableAnswers": [
+          "Schluessel"
+        ],
+        "explanation": "„der Schlüssel“ nghĩa là chiếc chìa khóa."
+      },
+      {
+        "id": "listen-a2-06-q3",
+        "kind": "fill_blank",
+        "prompt": "Das Frühstück gibt es ab sieben Uhr im _____.",
+        "correctAnswer": "Erdgeschoss",
+        "explanation": "„das Erdgeschoss“ là tầng trệt của tòa nhà/khách sạn."
+      }
+    ]
+  },
+  {
+    "id": "listen-a1-07",
+    "level": "A1",
+    "type": "info_detail",
+    "typeLabel": "Thời gian, giá cả & địa điểm",
+    "title": "Thông báo loa phát thanh tại siêu thị",
+    "situationVi": "Nghe thông báo khuyến mãi và giờ đóng cửa trên loa phát thanh của siêu thị FrischeMarkt.",
+    "audioSegments": [
+      {
+        "speaker": "Durchsage",
+        "textDe": "Liebe Kundinnen und Kunden, heute haben wir besondere Angebote in unserer Obstabteilung!",
+        "textVi": "Kính thưa quý khách hàng, hôm nay chúng tôi có ưu đãi đặc biệt tại quầy trái cây!"
+      },
+      {
+        "speaker": "Durchsage",
+        "textDe": "Ein Kilo Bio-Bananen kostet heute nur einen Euro neunundvierzig. Frische Erdbeeren aus Deutschland kosten zwei Euro fünfzig pro Packung.",
+        "textVi": "Một cân chuối hữu cơ hôm nay chỉ có giá 1 Euro 49 xu. Dâu tây tươi nội địa Đức có giá 2 Euro 50 xu mỗi hộp."
+      },
+      {
+        "speaker": "Durchsage",
+        "textDe": "Bitte beachten Sie: Unser Supermarkt schließt am Samstag schon um zwanzig Uhr. Bitte gehen Sie rechtzeitig zur Kasse drei oder vier.",
+        "textVi": "Xin quý khách lưu ý: Siêu thị của chúng tôi đóng cửa vào thứ Bảy sớm lúc 20 giờ. Xin vui lòng đến quầy thu ngân số 3 hoặc số 4 đúng giờ."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a1-07-q1",
+        "kind": "mcq",
+        "prompt": "Khuyến mãi hôm nay diễn ra ở khu vực nào của siêu thị?",
+        "options": [
+          "Quầy bánh mì (Bäckerei)",
+          "Quầy trái cây (Obstabteilung)",
+          "Quầy thịt tươi (Fleischtheke)",
+          "Quầy đồ đông lạnh"
+        ],
+        "correctAnswer": "Quầy trái cây (Obstabteilung)",
+        "explanation": "Thông báo nêu rõ: „in unserer Obstabteilung“ (quầy trái cây)."
+      },
+      {
+        "id": "listen-a1-07-q2",
+        "kind": "mcq",
+        "prompt": "Giá của 1 kg chuối hữu cơ (Bio-Bananen) hôm nay là bao nhiêu?",
+        "options": [
+          "1,94 €",
+          "1,49 €",
+          "2,50 €",
+          "1,59 €"
+        ],
+        "correctAnswer": "1,49 €",
+        "explanation": "„einen Euro neunundvierzig“: neun (9) + und + vierzig (40) = 49 xu -> 1,49 €."
+      },
+      {
+        "id": "listen-a1-07-q3",
+        "kind": "mcq",
+        "prompt": "Siêu thị đóng cửa lúc mấy giờ vào ngày thứ Bảy?",
+        "options": [
+          "18:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "correctAnswer": "20:00",
+        "explanation": "„Unser Supermarkt schließt am Samstag schon um zwanzig Uhr“ (20:00)."
+      },
+      {
+        "id": "listen-a1-07-q4",
+        "kind": "mcq",
+        "prompt": "Khách hàng được hướng dẫn thanh toán ở quầy thu ngân nào?",
+        "options": [
+          "Quầy 1 hoặc 2",
+          "Quầy 3 hoặc 4",
+          "Chỉ quầy số 5",
+          "Quầy tự thanh toán"
+        ],
+        "correctAnswer": "Quầy 3 hoặc 4",
+        "explanation": "„Bitte gehen Sie rechtzeitig zur Kasse drei oder vier.“"
+      }
+    ]
+  },
+  {
+    "id": "listen-a2-07",
+    "level": "A2",
+    "type": "info_detail",
+    "typeLabel": "Thời gian, giá cả & địa điểm",
+    "title": "Thông báo đổi đường ray tại nhà ga",
+    "situationVi": "Chú ý lắng nghe thông báo quan trọng trên loa nhà ga (Bahnhofsdurchsage) giống dạng bài thi Goethe A2.",
+    "audioSegments": [
+      {
+        "speaker": "Bahnhofsdurchsage",
+        "textDe": "Achtung am Gleis 5! Eine wichtige Information für die Fahrgäste nach Hamburg Hauptbahnhof.",
+        "textVi": "Chú ý tại đường ray số 5! Một thông báo quan trọng dành cho hành khách đi ga trung tâm Hamburg."
+      },
+      {
+        "speaker": "Bahnhofsdurchsage",
+        "textDe": "Der Intercity 204 nach Hamburg, planmäßige Abfahrt 15 Uhr 25, fährt heute nicht von Gleis 5, sondern von Gleis 8 ab.",
+        "textVi": "Tàu Intercity 204 đi Hamburg, lịch khởi hành dự kiến lúc 15 giờ 25, hôm nay không khởi hành từ đường ray số 5 mà chuyển sang đường ray số 8."
+      },
+      {
+        "speaker": "Bahnhofsdurchsage",
+        "textDe": "Außerdem kommt der Zug etwa fünfzehn Minuten später an, also um 15 Uhr 40. Wir bitten um Entschuldigung.",
+        "textVi": "Ngoài ra đoàn tàu sẽ đến muộn khoảng 15 phút, tức là lúc 15 giờ 40. Chúng tôi xin quý khách lượng thứ."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a2-07-q1",
+        "kind": "mcq",
+        "prompt": "Chuyến tàu Intercity 204 đi đến thành phố nào?",
+        "options": [
+          "Hannover",
+          "Hamburg",
+          "Bremen",
+          "Düsseldorf"
+        ],
+        "correctAnswer": "Hamburg",
+        "explanation": "Thông báo dành cho hành khách đi „Hamburg Hauptbahnhof“."
+      },
+      {
+        "id": "listen-a2-07-q2",
+        "kind": "mcq",
+        "prompt": "Hôm nay hành khách phải đứng đợi tàu ở đường ray (Gleis) số mấy?",
+        "options": [
+          "Đường ray số 5",
+          "Đường ray số 8",
+          "Đường ray số 15",
+          "Đường ray số 4"
+        ],
+        "correctAnswer": "Đường ray số 8",
+        "explanation": "Cấu trúc „nicht von Gleis 5, sondern von Gleis 8“ (không phải đường ray 5 mà là đường ray 8) là bẫy kinh điển trong bài nghe tiếng Đức!"
+      },
+      {
+        "id": "listen-a2-07-q3",
+        "kind": "mcq",
+        "prompt": "Thực tế hôm nay tàu sẽ đến ga lúc mấy giờ?",
+        "options": [
+          "15:25",
+          "15:15",
+          "15:40",
+          "16:00"
+        ],
+        "correctAnswer": "15:40",
+        "explanation": "Lịch gốc là 15:25 nhưng tàu trễ 15 phút nên đến lúc „15 Uhr 40“."
+      }
+    ]
+  },
+  {
+    "id": "listen-a1-08",
+    "level": "A1",
+    "type": "true_false",
+    "typeLabel": "Nghe chọn Đúng / Sai",
+    "title": "Gia đình của Sara và kế hoạch Chủ nhật",
+    "situationVi": "Nghe Sara kể về các thành viên trong gia đình và bữa ăn trưa Chủ nhật, sau đó chọn Richtig (Đúng) hoặc Falsch (Sai).",
+    "audioSegments": [
+      {
+        "speaker": "Sara",
+        "textDe": "Meine Familie wohnt in Wien, in Österreich. Meine Eltern haben ein kleines Haus mit Garten.",
+        "textVi": "Gia đình tôi sống ở Viên, nước Áo. Bố mẹ tôi có một ngôi nhà nhỏ kèm sân vườn."
+      },
+      {
+        "speaker": "Sara",
+        "textDe": "Ich habe einen Bruder, er heißt Felix und studiert Medizin. Ich habe keine Schwester.",
+        "textVi": "Tôi có một người anh/em trai tên là Felix và đang học ngành Y. Tôi không có chị/em gái."
+      },
+      {
+        "speaker": "Sara",
+        "textDe": "Jeden Sonntag besuchen wir unsere Großeltern und essen zusammen zu Mittag.",
+        "textVi": "Mỗi Chủ nhật chúng tôi đều đến thăm ông bà và cùng nhau ăn bữa trưa."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a1-08-q1",
+        "kind": "true_false",
+        "prompt": "Gia đình của Sara đang sống ở Thụy Sĩ (in der Schweiz).",
+        "options": [
+          "Richtig (Đúng)",
+          "Falsch (Sai)"
+        ],
+        "correctAnswer": "Falsch (Sai)",
+        "explanation": "Sai – Gia đình Sara sống ở thành phố Wien, nước Áo („in Wien, in Österreich“), không phải Thụy Sĩ."
+      },
+      {
+        "id": "listen-a1-08-q2",
+        "kind": "true_false",
+        "prompt": "Ngôi nhà của bố mẹ Sara có một khu vườn.",
+        "options": [
+          "Richtig (Đúng)",
+          "Falsch (Sai)"
+        ],
+        "correctAnswer": "Richtig (Đúng)",
+        "explanation": "Đúng – Sara nói: „Meine Eltern haben ein kleines Haus mit Garten.“"
+      },
+      {
+        "id": "listen-a1-08-q3",
+        "kind": "true_false",
+        "prompt": "Sara có một anh trai và một em gái.",
+        "options": [
+          "Richtig (Đúng)",
+          "Falsch (Sai)"
+        ],
+        "correctAnswer": "Falsch (Sai)",
+        "explanation": "Sai – Sara chỉ có một anh/em trai là Felix và nói rõ „Ich habe keine Schwester“ (không có chị/em gái)."
+      },
+      {
+        "id": "listen-a1-08-q4",
+        "kind": "true_false",
+        "prompt": "Vào mỗi Chủ nhật, họ đến thăm ông bà và ăn trưa cùng nhau.",
+        "options": [
+          "Richtig (Đúng)",
+          "Falsch (Sai)"
+        ],
+        "correctAnswer": "Richtig (Đúng)",
+        "explanation": "Đúng – „Jeden Sonntag besuchen wir unsere Großeltern und essen zusammen zu Mittag.“"
+      }
+    ]
+  },
+  {
+    "id": "listen-a2-08",
+    "level": "A2",
+    "type": "true_false",
+    "typeLabel": "Nghe chọn Đúng / Sai",
+    "title": "Thông tin khóa học bơi mùa hè tại trung tâm thể thao",
+    "situationVi": "Nghe tin nhắn tự động của trung tâm thể thao Wasserwelt về khóa học bơi mới dành cho người lớn.",
+    "audioSegments": [
+      {
+        "speaker": "Sportzentrum",
+        "textDe": "Willkommen beim Sportzentrum Wasserwelt! Unser neuer Schwimmkurs für Erwachsene beginnt am zehnten Juni.",
+        "textVi": "Chào mừng đến với trung tâm thể thao Wasserwelt! Khóa học bơi mới dành cho người lớn bắt đầu vào ngày 10 tháng 6."
+      },
+      {
+        "speaker": "Sportzentrum",
+        "textDe": "Der Kurs findet immer dienstags und donnerstags von 18 Uhr 30 bis 20 Uhr statt.",
+        "textVi": "Khóa học luôn diễn ra vào mỗi thứ Ba và thứ Năm từ 18 giờ 30 đến 20 giờ."
+      },
+      {
+        "speaker": "Sportzentrum",
+        "textDe": "Die Kursgebühr für zehn Termine kostet 95 Euro. Studierende bezahlen mit Ausweis nur 75 Euro. Bitte melden Sie sich online auf unserer Webseite an.",
+        "textVi": "Học phí cho 10 buổi là 95 Euro. Sinh viên có thẻ sinh viên chỉ đóng 75 Euro. Vui lòng đăng ký trực tuyến trên trang web của chúng tôi."
+      }
+    ],
+    "questions": [
+      {
+        "id": "listen-a2-08-q1",
+        "kind": "true_false",
+        "prompt": "Khóa học bơi này được thiết kế dành riêng cho trẻ em tiểu học.",
+        "options": [
+          "Richtig (Đúng)",
+          "Falsch (Sai)"
+        ],
+        "correctAnswer": "Falsch (Sai)",
+        "explanation": "Sai – Đây là „Schwimmkurs für Erwachsene“ (khóa học bơi dành cho người lớn)."
+      },
+      {
+        "id": "listen-a2-08-q2",
+        "kind": "true_false",
+        "prompt": "Các buổi học diễn ra hai lần mỗi tuần, vào chiều tối thứ Ba và thứ Năm.",
+        "options": [
+          "Richtig (Đúng)",
+          "Falsch (Sai)"
+        ],
+        "correctAnswer": "Richtig (Đúng)",
+        "explanation": "Đúng – Trạng từ có s ở cuối „dienstags und donnerstags“ nghĩa là lặp lại vào mỗi thứ Ba và thứ Năm hằng tuần."
+      },
+      {
+        "id": "listen-a2-08-q3",
+        "kind": "true_false",
+        "prompt": "Sinh viên xuất trình thẻ sinh viên được giảm giá học phí còn 75 Euro.",
+        "options": [
+          "Richtig (Đúng)",
+          "Falsch (Sai)"
+        ],
+        "correctAnswer": "Richtig (Đúng)",
+        "explanation": "Đúng – „Studierende bezahlen mit Ausweis nur 75 Euro“ (giảm 20 Euro so với mức chuẩn 95 Euro)."
+      },
+      {
+        "id": "listen-a2-08-q4",
+        "kind": "true_false",
+        "prompt": "Học viên bắt buộc phải đến quầy lễ tân trực tiếp để đăng ký vì không có đăng ký online.",
+        "options": [
+          "Richtig (Đúng)",
+          "Falsch (Sai)"
+        ],
+        "correctAnswer": "Falsch (Sai)",
+        "explanation": "Sai – Thông báo hướng dẫn đăng ký trực tuyến trên trang web („online auf unserer Webseite anmelden“)."
+      }
+    ]
+  }
+]

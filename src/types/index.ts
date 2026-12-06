@@ -65,9 +65,13 @@ export interface WordSRSState {
 
 export interface GrammarExerciseQuestion {
   id: string;
+  kind?: 'mcq' | 'fill_blank';
   question: string;
   options: string[];
   correctIndex: number;
+  correctText?: string;
+  acceptableAnswers?: string[];
+  hint?: string;
   explanation: string;
 }
 
@@ -192,7 +196,35 @@ export interface ReadingPassage {
   }[];
 }
 
-export type WritingExerciseType = 'fill_blank' | 'word_order' | 'guided_writing';
+export type WritingExerciseType = 'fill_blank' | 'word_order' | 'guided_writing' | 'translation';
+
+export interface WritingTranslationItem {
+  id: string;
+  sentenceVi: string;
+  answerDe: string;
+  acceptableAnswers?: string[];
+  hint: string;
+  explanation: string;
+}
+
+export interface SpeakingLine {
+  id: string;
+  contextSpeakerPromptDe?: string;
+  contextSpeakerPromptVi?: string;
+  de: string;
+  ipa: string;
+  vi: string;
+  tip: string;
+}
+
+export interface SpeakingLesson {
+  id: string;
+  level: CEFRLevel;
+  topic: string;
+  title: string;
+  description: string;
+  lines: SpeakingLine[];
+}
 
 export interface WritingFillItem {
   id: string;
@@ -225,6 +257,7 @@ export interface WritingExercise {
   vocabHints: { de: string; vi: string }[];
   fillItems?: WritingFillItem[];
   scrambleItems?: WritingScrambleItem[];
+  translationItems?: WritingTranslationItem[];
   checklist?: string[];
   sampleAnswerDe?: string;
   sampleAnswerVi?: string;
@@ -282,6 +315,7 @@ export interface ActivityLogItem {
     | 'matching'
     | 'reading'
     | 'writing'
+    | 'speaking'
     | 'quiz';
   title: string;
   path: string;
@@ -309,6 +343,7 @@ export interface UserProgressData {
   completedMatchingIds: string[];
   completedReadingIds: string[];
   completedWritingIds: string[];
+  completedSpeakingIds: string[];
   writingDrafts: Record<string, { text: string; updatedAt: string }>;
   quizResults: QuizResultRecord[];
   activityLog: ActivityLogItem[];

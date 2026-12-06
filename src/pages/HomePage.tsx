@@ -100,7 +100,8 @@ export const HomePage: React.FC = () => {
     progress.completedListeningIds.length +
     progress.completedMatchingIds.length +
     progress.completedReadingIds.length +
-    progress.completedWritingIds.length;
+    progress.completedWritingIds.length +
+    (progress.completedSpeakingIds?.length || 0);
 
   const totalAvailableLessons =
     GRAMMAR_LESSONS.length +
@@ -745,14 +746,7 @@ export const HomePage: React.FC = () => {
             </div>
           </Link>
 
-          <button
-            type="button"
-            onClick={() => {
-              setSpeechText(null);
-              setShowSpeakingModal(true);
-            }}
-            className="card-surface-hover p-5 space-y-3 text-left"
-          >
+          <Link to="/sprechen" className="card-surface-hover p-5 space-y-3 text-left">
             <div className="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-800 flex items-center justify-center">
               <Mic className="w-5 h-5" />
             </div>
@@ -762,13 +756,13 @@ export const HomePage: React.FC = () => {
               </span>
               <h3 className="text-lg font-bold text-navy-900">Sprechen – Nói</h3>
               <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                Luyện phát âm chuẩn IPA, nghe nhại mẫu câu giao tiếp thực tế (Shadowing) và thử phản xạ qua micro.
+                12 tình huống luyện phát âm chuẩn IPA, đóng vai hội thoại (Roleplay) và chấm điểm khớp từ trực tiếp qua Micro.
               </p>
             </div>
             <div className="text-xs font-bold text-indigo-700 inline-flex items-center gap-1 pt-1">
-              Mở phòng luyện nói <Sparkles className="w-3.5 h-3.5" />
+              Vào phòng luyện nói <ArrowRight className="w-3.5 h-3.5" />
             </div>
-          </button>
+          </Link>
         </div>
       </section>
 

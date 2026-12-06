@@ -1,0 +1,886 @@
+{
+  "gram-a2-01": [
+    {
+      "id": "gram-a2-01-x1",
+      "kind": "mcq",
+      "question": "Chọn đại từ ở cách Dativ: „Die neue Wohnung nach dem Umzug gefällt _____ sehr gut!“",
+      "options": ["mir", "mich", "ich", "mein"],
+      "correctIndex": 0,
+      "explanation": "Động từ 'gefallen' (làm thích thú) luôn đòi hỏi tân ngữ ở cách Dativ → 'ich' đổi thành 'mir'."
+    },
+    {
+      "id": "gram-a2-01-x2",
+      "kind": "mcq",
+      "question": "Chọn mạo từ đúng ở cách Dativ: „Die Fahrkarte auf dem Boden gehört _____ Fahrgast dort.“",
+      "options": ["der", "dem", "den", "des"],
+      "correctIndex": 1,
+      "explanation": "Động từ 'gehören' (thuộc về) đi với Dativ. 'der Fahrgast' (giống đực) đổi thành 'dem Fahrgast'."
+    },
+    {
+      "id": "gram-a2-01-x3",
+      "kind": "mcq",
+      "question": "Chọn đại từ đúng với 'wehtun': „Ich habe Kopfschmerzen und mein Hals tut _____ auch weh.“",
+      "options": ["mich", "dich", "mir", "ich"],
+      "correctIndex": 2,
+      "explanation": "Động từ 'wehtun' (làm đau) luôn đi với tân ngữ Dativ chỉ người bị đau → 'mir'."
+    },
+    {
+      "id": "gram-a2-01-x4",
+      "kind": "mcq",
+      "question": "Chọn mạo từ đúng ở Dativ: „Ich danke _____ Ärztin für das Rezept für den Hustensaft.“",
+      "options": ["die", "den", "dem", "der"],
+      "correctIndex": 3,
+      "explanation": "Động từ 'danken' (cảm ơn ai) đi với Dativ. 'die Ärztin' (giống cái) ở Dativ đổi thành 'der Ärztin'."
+    },
+    {
+      "id": "gram-a2-01-x5",
+      "kind": "mcq",
+      "question": "Chọn dạng đúng với 'gratulieren': „Wir gratulieren _____ zum bestandenen Führerschein!“",
+      "options": ["dir", "dich", "du", "dein"],
+      "correctIndex": 0,
+      "explanation": "'gratulieren' (chúc mừng ai) luôn đi với cách Dativ → 'du' đổi thành 'dir'."
+    },
+    {
+      "id": "gram-a2-01-x6",
+      "kind": "fill_blank",
+      "question": "Wie gefällt _____ das neue Schwimmbad? (đại từ 'Sie' lịch sự ở Dativ)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Ihnen",
+      "hint": "Dativ của 'Sie' (luôn viết hoa)",
+      "explanation": "Đại từ lịch sự 'Sie' ở cách Dativ là 'Ihnen' (viết hoa chữ I)."
+    },
+    {
+      "id": "gram-a2-01-x7",
+      "kind": "fill_blank",
+      "question": "Der Chef hilft _____ Praktikantin bei der Bewerbung. (mạo từ xác định của 'die Praktikantin')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "der",
+      "hint": "Dativ giống cái của 'die'",
+      "explanation": "'helfen' đi với Dativ; danh từ giống cái 'die Praktikantin' chuyển thành 'der Praktikantin'."
+    },
+    {
+      "id": "gram-a2-01-x8",
+      "kind": "fill_blank",
+      "question": "Wir danken _____ Freunden für die Hilfe beim Umzug. (mạo từ xác định số nhiều ở Dativ)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "den",
+      "hint": "Dativ số nhiều của 'die' (chú ý danh từ thêm -n: Freunden)",
+      "explanation": "Ở cách Dativ số nhiều, mạo từ 'die' đổi thành 'den' và danh từ thêm '-n' ('den Freunden')."
+    }
+  ],
+  "gram-a2-02": [
+    {
+      "id": "gram-a2-02-x1",
+      "kind": "mcq",
+      "question": "Chọn cặp mạo từ Dativ + Akkusativ đúng: „Ich schenke _____ Freundin _____ schöne Fahrkarte für die Reise.“",
+      "options": [
+        "meine ... eine",
+        "meiner ... eine",
+        "meiner ... einen",
+        "meinem ... eine"
+      ],
+      "correctIndex": 1,
+      "explanation": "'schenken' có người nhận ở Dativ ('meiner Freundin' - giống cái) và vật được tặng ở Akkusativ ('eine schöne Fahrkarte' - giống cái)."
+    },
+    {
+      "id": "gram-a2-02-x2",
+      "kind": "mcq",
+      "question": "Chọn đáp án đúng: „Die Mitarbeiterin an der Rezeption empfiehlt _____ ein gutes Restaurant.“",
+      "options": ["wir", "unser", "uns", "euch"],
+      "correctIndex": 2,
+      "explanation": "'empfehlen' (giới thiệu/gợi ý cho ai cái gì) đi với Dativ chỉ người ('uns' = cho chúng tôi) + Akkusativ chỉ vật ('ein gutes Restaurant')."
+    },
+    {
+      "id": "gram-a2-02-x3",
+      "kind": "mcq",
+      "question": "Chọn trật tự đúng khi cả hai tân ngữ đều là danh từ:",
+      "options": [
+        "Der Apotheker gibt den Hustensaft dem Kunden.",
+        "Der Apotheker gibt dem Kunden den Hustensaft.",
+        "Der Apotheker gibt den Kunden dem Hustensaft.",
+        "Der Apotheker gibt der Kunde den Hustensaft."
+      ],
+      "correctIndex": 1,
+      "explanation": "Khi cả hai tân ngữ đều là danh từ, Dativ (người: 'dem Kunden') đứng trước Akkusativ (vật: 'den Hustensaft')."
+    },
+    {
+      "id": "gram-a2-02-x4",
+      "kind": "mcq",
+      "question": "Chọn trật tự đúng khi tân ngữ Akkusativ là đại từ 'es' (thay cho 'das Doppelzimmer'):",
+      "options": [
+        "Sie zeigt den Gästen es.",
+        "Sie zeigt ihnen es.",
+        "Sie zeigt es den Gästen.",
+        "Sie zeigt es die Gäste."
+      ],
+      "correctIndex": 2,
+      "explanation": "Khi tân ngữ Akkusativ là đại từ nhân xưng ('es'), nó phải đứng TRƯỚC tân ngữ Dativ ('den Gästen'): 'Sie zeigt es den Gästen'."
+    },
+    {
+      "id": "gram-a2-02-x5",
+      "kind": "mcq",
+      "question": "Chọn đáp án đúng: „Kannst du _____ bitte _____ Lebenslauf korrigieren?“",
+      "options": [
+        "mich ... meinen",
+        "mir ... mein",
+        "mich ... meinem",
+        "mir ... meinen"
+      ],
+      "correctIndex": 3,
+      "explanation": "Người được giúp ở Dativ là 'mir', còn vật ('der Lebenslauf' - giống đực) ở Akkusativ là 'meinen Lebenslauf'."
+    },
+    {
+      "id": "gram-a2-02-x6",
+      "kind": "fill_blank",
+      "question": "Ich empfehle _____ diese Sehenswürdigkeit im Stadtzentrum! (đại từ 'du' ở Dativ)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "dir",
+      "hint": "Dativ của 'du' (cho bạn)",
+      "explanation": "'empfehlen' cần Dativ chỉ người nhận lời khuyên ('dir') và Akkusativ chỉ vật ('diese Sehenswürdigkeit')."
+    },
+    {
+      "id": "gram-a2-02-x7",
+      "kind": "fill_blank",
+      "question": "Meine Eltern schenken mir _____ Führerschein zum 18. Geburtstag. (mạo từ xác định của 'der Führerschein')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "den",
+      "hint": "Akkusativ của 'der Führerschein'",
+      "explanation": "Người nhận 'mir' ở Dativ, vật được tặng 'der Führerschein' ở Akkusativ nên dùng 'den'."
+    },
+    {
+      "id": "gram-a2-02-x8",
+      "kind": "fill_blank",
+      "question": "Der Kollege bringt _____ (đại từ 'ich' ở Dativ) einen Kaffee aus der Kantine mit.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "mir",
+      "hint": "Dativ của 'ich'",
+      "explanation": "'mitbringen' đi với Dativ chỉ người nhận ('mir') và Akkusativ chỉ vật ('einen Kaffee')."
+    }
+  ],
+  "gram-a2-03": [
+    {
+      "id": "gram-a2-03-x1",
+      "kind": "mcq",
+      "question": "Chọn giới từ và mạo từ đúng (vị trí Wo? → Dativ): „Ich warte _____ _____ Rezeption auf dich.“",
+      "options": ["an der", "an die", "in die", "auf den"],
+      "correctIndex": 0,
+      "explanation": "Động từ 'warten' chỉ vị trí cố định (Wo?) nên giới từ 2 chiều 'an' đi với Dativ: 'an der Rezeption'."
+    },
+    {
+      "id": "gram-a2-03-x2",
+      "kind": "mcq",
+      "question": "Chọn dạng đúng (chuyển động Wohin? → Akkusativ): „Nach der Arbeit gehe ich _____ Schwimmbad.“",
+      "options": ["im", "ins", "am", "zum"],
+      "correctIndex": 1,
+      "explanation": "'gehen' chỉ hướng chuyển động vào bên trong (Wohin?) → 'in + das Schwimmbad' rút gọn thành 'ins Schwimmbad'."
+    },
+    {
+      "id": "gram-a2-03-x3",
+      "kind": "mcq",
+      "question": "Chọn giới từ luôn đi với Dativ: „Wir fahren _____ dem Zug zum Bahnhof.“",
+      "options": ["für", "durch", "mit", "ohne"],
+      "correctIndex": 2,
+      "explanation": "Diễn tả phương tiện giao thông dùng giới từ 'mit' (luôn đi với Dativ): 'mit dem Zug'."
+    },
+    {
+      "id": "gram-a2-03-x4",
+      "kind": "mcq",
+      "question": "Chọn dạng đúng (giới từ 'für' luôn đi với Akkusativ): „Ich brauche den Hustensaft _____ _____ Bruder.“",
+      "options": ["für meinem", "für mein", "für meiner", "für meinen"],
+      "correctIndex": 3,
+      "explanation": "Giới từ 'für' luôn đòi hỏi cách Akkusativ. 'mein Bruder' (giống đực) đổi thành 'meinen Bruder'."
+    },
+    {
+      "id": "gram-a2-03-x5",
+      "kind": "mcq",
+      "question": "Chọn giới từ đúng: „Die Apotheke liegt direkt _____ dem Bahnhof.“ (đối diện)",
+      "options": ["gegenüber", "durch", "gegen", "um"],
+      "correctIndex": 0,
+      "explanation": "'gegenüber' (đối diện) là giới từ đi với Dativ: 'gegenüber dem Bahnhof'."
+    },
+    {
+      "id": "gram-a2-03-x6",
+      "kind": "fill_blank",
+      "question": "Mittags essen wir zusammen _____ der Kantine. (trong căng-tin, Wo?)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "in",
+      "hint": "Giới từ chỉ 'ở trong'",
+      "explanation": "Chỉ vị trí bên trong (Wo?) dùng 'in' + Dativ: 'in der Kantine'."
+    },
+    {
+      "id": "gram-a2-03-x7",
+      "kind": "fill_blank",
+      "question": "_____ eine gültige Fahrkarte darf man nicht in den Zug einsteigen. (không có)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Ohne",
+      "hint": "Giới từ 'không có' đi với Akkusativ (viết hoa đầu câu)",
+      "explanation": "'Ohne' (không có) luôn đi với cách Akkusativ: 'Ohne eine gültige Fahrkarte'."
+    },
+    {
+      "id": "gram-a2-03-x8",
+      "kind": "fill_blank",
+      "question": "Nach dem Umzug wohnen wir jetzt _____ einem Monat in Hamburg. (kể từ 1 tháng nay)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "seit",
+      "hint": "Giới từ chỉ thời gian 'kể từ...' (đi với Dativ)",
+      "explanation": "'seit' (kể từ...) luôn đi với cách Dativ: 'seit einem Monat'."
+    }
+  ],
+  "gram-a2-04": [
+    {
+      "id": "gram-a2-04-x1",
+      "kind": "mcq",
+      "question": "Chọn đại từ phản thân đúng: „Ich freue _____ sehr auf unsere Verabredung am Samstag!“",
+      "options": ["mir", "mich", "sich", "uns"],
+      "correctIndex": 1,
+      "explanation": "'sich freuen auf' dùng đại từ phản thân ở Akkusativ. Với ngôi 'ich' là 'mich'."
+    },
+    {
+      "id": "gram-a2-04-x2",
+      "kind": "mcq",
+      "question": "Chọn đại từ phản thân đúng: „Wir müssen _____ beeilen, sonst fährt der Zug ohne uns ab!“",
+      "options": ["sich", "euch", "uns", "mir"],
+      "correctIndex": 2,
+      "explanation": "Động từ phản thân 'sich beeilen' (vội vàng) chia theo ngôi 'wir' dùng đại từ phản thân 'uns'."
+    },
+    {
+      "id": "gram-a2-04-x3",
+      "kind": "mcq",
+      "question": "Chọn đại từ phản thân đúng: „Tobias bewirbt _____ um eine Stelle als Ingenieur.“",
+      "options": ["ihn", "ihm", "mich", "sich"],
+      "correctIndex": 3,
+      "explanation": "'sich bewerben um' (nộp đơn xin việc) ở ngôi thứ 3 số ít ('Tobias') luôn dùng 'sich'."
+    },
+    {
+      "id": "gram-a2-04-x4",
+      "kind": "mcq",
+      "question": "Chọn đại từ phản thân đúng: „Interessierst du _____ für historische Sehenswürdigkeiten?“",
+      "options": ["dich", "dir", "sich", "mich"],
+      "correctIndex": 0,
+      "explanation": "'sich interessieren für' dùng đại từ phản thân ở Akkusativ → ngôi 'du' là 'dich'."
+    },
+    {
+      "id": "gram-a2-04-x5",
+      "kind": "mcq",
+      "question": "Chọn đại từ phản thân ở Dativ (vì đã có tân ngữ Akkusativ 'die Hände'): „Vor dem Essen in der Kantine wasche ich _____ die Hände.“",
+      "options": ["mich", "mir", "sich", "dir"],
+      "correctIndex": 1,
+      "explanation": "Khi đã có tân ngữ trực tiếp Akkusativ ('die Hände'), đại từ phản thân chuyển sang Dativ → 'mir'."
+    },
+    {
+      "id": "gram-a2-04-x6",
+      "kind": "fill_blank",
+      "question": "Nach der langen Reise ruhen wir _____ im Doppelzimmer aus. (sich ausruhen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "uns",
+      "hint": "Đại từ phản thân cho ngôi 'wir'",
+      "explanation": "Với chủ ngữ 'wir', đại từ phản thân của 'sich ausruhen' (nghỉ ngơi) là 'uns'."
+    },
+    {
+      "id": "gram-a2-04-x7",
+      "kind": "fill_blank",
+      "question": "Erinnert ihr _____ noch an unseren ersten Tag am Bahnhof? (sich erinnern)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "euch",
+      "hint": "Đại từ phản thân cho ngôi 'ihr'",
+      "explanation": "Với chủ ngữ 'ihr', đại từ phản thân của 'sich erinnern an' là 'euch'."
+    },
+    {
+      "id": "gram-a2-04-x8",
+      "kind": "fill_blank",
+      "question": "Ich habe Kopfschmerzen und lege _____ kurz ins Bett. (sich hinlegen / sich legen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "mich",
+      "hint": "Đại từ phản thân Akkusativ cho ngôi 'ich'",
+      "explanation": "'sich legen' (nằm xuống) đi với đại từ phản thân ở Akkusativ → ngôi 'ich' là 'mich'."
+    }
+  ],
+  "gram-a2-05": [
+    {
+      "id": "gram-a2-05-x1",
+      "kind": "mcq",
+      "question": "Chọn dạng Perfekt đúng của 'abfahren' (động từ chuyển động + tách):",
+      "options": [
+        "Der Zug hat um 8 Uhr abgefahren.",
+        "Der Zug ist um 8 Uhr abfahren.",
+        "Der Zug ist um 8 Uhr abgefahren.",
+        "Der Zug ist um 8 Uhr geabfahren."
+      ],
+      "correctIndex": 2,
+      "explanation": "'abfahren' chỉ sự di chuyển nên dùng trợ động từ 'sein'; động từ tách chèn '-ge-' vào giữa: 'abgefahren'."
+    },
+    {
+      "id": "gram-a2-05-x2",
+      "kind": "mcq",
+      "question": "Chọn dạng Perfekt đúng của 'reservieren' (đuôi -ieren không thêm ge-):",
+      "options": [
+        "Ich habe ein Doppelzimmer gereserviert.",
+        "Ich bin ein Doppelzimmer reserviert.",
+        "Ich habe ein Doppelzimmer reservieren.",
+        "Ich habe ein Doppelzimmer reserviert."
+      ],
+      "correctIndex": 3,
+      "explanation": "Mọi động từ kết thúc bằng '-ieren' (như 'reservieren', 'gratulieren') tạo Partizip II KHÔNG có 'ge-': 'reserviert'."
+    },
+    {
+      "id": "gram-a2-05-x3",
+      "kind": "mcq",
+      "question": "Chọn dạng Perfekt đúng của 'ausfüllen':",
+      "options": [
+        "Sie hat das Formular an der Rezeption ausgefüllt.",
+        "Sie ist das Formular an der Rezeption ausgefüllt.",
+        "Sie hat das Formular an der Rezeption geausfüllt.",
+        "Sie hat das Formular an der Rezeption ausfüllt."
+      ],
+      "correctIndex": 0,
+      "explanation": "'ausfüllen' là động từ tách có quy tắc đi với 'haben' → Partizip II là 'ausgefüllt'."
+    },
+    {
+      "id": "gram-a2-05-x4",
+      "kind": "mcq",
+      "question": "Chọn trợ động từ và Partizip II đúng của 'umziehen' (chuyển nhà):",
+      "options": [
+        "Wir haben letzten Monat nach Berlin umgezogen.",
+        "Wir sind letzten Monat nach Berlin umgezogen.",
+        "Wir sind letzten Monat nach Berlin geumzogen.",
+        "Wir sind letzten Monat nach Berlin umziehen."
+      ],
+      "correctIndex": 1,
+      "explanation": "'umziehen' (chuyển nhà) chỉ sự thay đổi địa điểm nên dùng 'sein' + 'umgezogen'."
+    },
+    {
+      "id": "gram-a2-05-x5",
+      "kind": "mcq",
+      "question": "Chọn Partizip II đúng của 'übernachten' (tiền tố không tách über-):",
+      "options": [
+        "übergenachtet",
+        "geübernachtet",
+        "übernachtet",
+        "übernachten"
+      ],
+      "correctIndex": 2,
+      "explanation": "'übernachten' có tiền tố không tách 'über-' nên Partizip II KHÔNG thêm 'ge-': 'Wir haben im Hotel übernachtet'."
+    },
+    {
+      "id": "gram-a2-05-x6",
+      "kind": "fill_blank",
+      "question": "Gestern _____ ich in der Kantine einen neuen Kollegen kennengelernt. (trợ động từ)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "habe",
+      "hint": "Trợ động từ 'haben' hay 'sein' chia với 'ich'?",
+      "explanation": "'kennenlernen' có tân ngữ Akkusativ ('einen neuen Kollegen') nên dùng trợ động từ 'haben' → 'habe'."
+    },
+    {
+      "id": "gram-a2-05-x7",
+      "kind": "fill_blank",
+      "question": "Wir sind am Bahnhof _____ und am Schwimmbad wieder ausgestiegen. (Partizip II của 'einsteigen')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "eingestiegen",
+      "hint": "Động từ tách bất quy tắc: ein + ge + stiegen",
+      "explanation": "'einsteigen' (lên tàu/xe) có Partizip II là 'eingestiegen' và đi với 'sein'."
+    },
+    {
+      "id": "gram-a2-05-x8",
+      "kind": "fill_blank",
+      "question": "Der Arzt hat mir diesen Hustensaft _____. (Partizip II của 'empfehlen')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "empfohlen",
+      "hint": "Tiền tố không tách emp- → không thêm ge-",
+      "explanation": "'empfehlen' có tiền tố không tách 'emp-' và bất quy tắc: Partizip II là 'empfohlen'."
+    }
+  ],
+  "gram-a2-06": [
+    {
+      "id": "gram-a2-06-x1",
+      "kind": "mcq",
+      "question": "Chọn dạng Präteritum đúng của 'sein': „Gestern _____ wir den ganzen Nachmittag im Schwimmbad.“",
+      "options": ["war", "wart", "waren", "sind"],
+      "correctIndex": 2,
+      "explanation": "Präteritum của 'sein' với ngôi 'wir' là 'waren'."
+    },
+    {
+      "id": "gram-a2-06-x2",
+      "kind": "mcq",
+      "question": "Chọn dạng Präteritum đúng của 'haben': „Letzte Woche _____ ich starke Kopfschmerzen.“",
+      "options": ["hat", "hattest", "hatten", "hatte"],
+      "correctIndex": 3,
+      "explanation": "Präteritum của 'haben' ở ngôi 'ich' là 'hatte'."
+    },
+    {
+      "id": "gram-a2-06-x3",
+      "kind": "mcq",
+      "question": "Chọn dạng Präteritum đúng của 'müssen': „Er _____ am Bahnhof noch schnell eine Fahrkarte kaufen.“",
+      "options": ["musste", "müsste", "muss", "mussten"],
+      "correctIndex": 0,
+      "explanation": "Präteritum của 'müssen' không có umlaut; ngôi 'er' chia là 'musste'."
+    },
+    {
+      "id": "gram-a2-06-x4",
+      "kind": "mcq",
+      "question": "Chọn dạng Präteritum đúng của 'können': „Leider _____ wir kein Doppelzimmer mehr reservieren.“",
+      "options": ["könnten", "konnten", "konnte", "kann"],
+      "correctIndex": 1,
+      "explanation": "Präteritum của 'können' không có umlaut; với ngôi 'wir' là 'konnten'."
+    },
+    {
+      "id": "gram-a2-06-x5",
+      "kind": "mcq",
+      "question": "Chọn dạng Präteritum đúng của 'wollen': „Früher _____ sie sofort den Führerschein machen.“",
+      "options": ["will", "wolltest", "wollte", "wollen"],
+      "correctIndex": 2,
+      "explanation": "Präteritum của 'wollen' ở ngôi thứ 3 số ít ('sie' = cô ấy) là 'wollte'."
+    },
+    {
+      "id": "gram-a2-06-x6",
+      "kind": "fill_blank",
+      "question": "_____ du gestern Abend bei der Verabredung? (Präteritum của 'sein' với 'du')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Warst",
+      "hint": "Chia 'sein' ở Präteritum cho ngôi 'du' (viết hoa đầu câu)",
+      "explanation": "Präteritum của 'sein' ở ngôi 'du' là 'warst' (đầu câu viết hoa: 'Warst')."
+    },
+    {
+      "id": "gram-a2-06-x7",
+      "kind": "fill_blank",
+      "question": "Als Kind _____ ich nicht allein ins Schwimmbad gehen. (Präteritum của 'dürfen' với 'ich')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "durfte",
+      "hint": "Präteritum của 'dürfen' (không có umlaut)",
+      "explanation": "Động từ khuyết thiếu 'dürfen' mất umlaut ở Präteritum: 'ich durfte'."
+    },
+    {
+      "id": "gram-a2-06-x8",
+      "kind": "fill_blank",
+      "question": "Die Bewerbung _____ sehr gut, deshalb bekam ich sofort den Job. (Präteritum của 'sein')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "war",
+      "hint": "Präteritum của 'sein' ở ngôi thứ 3 số ít",
+      "explanation": "Chủ ngữ 'Die Bewerbung' là ngôi thứ 3 số ít nên 'sein' ở Präteritum là 'war'."
+    }
+  ],
+  "gram-a2-07": [
+    {
+      "id": "gram-a2-07-x1",
+      "kind": "mcq",
+      "question": "Chọn câu mệnh lệnh (Imperativ) lịch sự (ngôi Sie) đúng với 'ausfüllen':",
+      "options": [
+        "Füll bitte das Formular aus!",
+        "Füllen Sie bitte das Formular aus!",
+        "Füllt bitte das Formular aus!",
+        "Sie füllen bitte das Formular aus!"
+      ],
+      "correctIndex": 1,
+      "explanation": "Imperativ ngôi lịch sự 'Sie' có dạng: Động từ nguyên thể + 'Sie' (+ tiền tố tách ở cuối) → 'Füllen Sie bitte das Formular aus!'."
+    },
+    {
+      "id": "gram-a2-07-x2",
+      "kind": "mcq",
+      "question": "Chọn câu Imperativ thân mật (ngôi du) đúng với 'mitkommen':",
+      "options": [
+        "Kommst mit ins Schwimmbad!",
+        "Mitkomm ins Schwimmbad!",
+        "Komm mit ins Schwimmbad!",
+        "Kommt mit ins Schwimmbad!"
+      ],
+      "correctIndex": 2,
+      "explanation": "Imperativ ngôi 'du' bỏ đuôi '-st' và đại từ 'du'; tiền tố tách 'mit' đứng sau → 'Komm mit ins Schwimmbad!'."
+    },
+    {
+      "id": "gram-a2-07-x3",
+      "kind": "mcq",
+      "question": "Chọn câu Imperativ đúng với động từ biến đổi e → i ('nehmen', ngôi du):",
+      "options": [
+        "Nehme den Hustensaft nach dem Essen!",
+        "Nehmt den Hustensaft nach dem Essen!",
+        "Nimmst den Hustensaft nach dem Essen!",
+        "Nimm den Hustensaft nach dem Essen!"
+      ],
+      "correctIndex": 3,
+      "explanation": "Động từ biến đổi nguyên âm 'e → i' (như 'nehmen') giữ nguyên biến đổi trong Imperativ ngôi 'du': 'Nimm!'."
+    },
+    {
+      "id": "gram-a2-07-x4",
+      "kind": "mcq",
+      "question": "Chọn câu Imperativ đúng cho nhóm bạn (ngôi ihr) với 'einsteigen':",
+      "options": [
+        "Steigt schnell ein, der Zug fährt gleich ab!",
+        "Steig schnell ein, der Zug fährt gleich ab!",
+        "Steigen Sie schnell ein, der Zug fährt gleich ab!",
+        "Ihr steigt schnell ein, der Zug fährt gleich ab!"
+      ],
+      "correctIndex": 0,
+      "explanation": "Imperativ ngôi 'ihr' dùng động từ chia theo 'ihr' nhưng bỏ đại từ 'ihr': 'Steigt schnell ein!'."
+    },
+    {
+      "id": "gram-a2-07-x5",
+      "kind": "mcq",
+      "question": "Chọn câu Imperativ lịch sự (ngôi Sie) đúng với 'sein':",
+      "options": [
+        "Sind Sie bitte pünktlich am Bahnhof!",
+        "Seien Sie bitte pünktlich am Bahnhof!",
+        "Seid bitte pünktlich am Bahnhof!",
+        "Sei bitte pünktlich am Bahnhof!"
+      ],
+      "correctIndex": 1,
+      "explanation": "Động từ 'sein' bất quy tắc ở Imperativ: 'Sei!' (du), 'Seid!' (ihr), 'Seien Sie!' (Sie)."
+    },
+    {
+      "id": "gram-a2-07-x6",
+      "kind": "fill_blank",
+      "question": "_____ bitte erst an, bevor du ins Zimmer kommst! (Imperativ ngôi 'du' của 'anklopfen')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Klopf",
+      "acceptableAnswers": ["Klopfe"],
+      "hint": "Imperativ ngôi 'du' của 'anklopfen' (viết hoa đầu câu)",
+      "explanation": "Imperativ ngôi 'du' của 'anklopfen' là 'Klopf ... an!' (hoặc 'Klopfe ... an!')."
+    },
+    {
+      "id": "gram-a2-07-x7",
+      "kind": "fill_blank",
+      "question": "_____ das Doppelzimmer rechtzeitig im Voraus! (Imperativ ngôi 'ihr' của 'reservieren')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Reserviert",
+      "hint": "Chia 'reservieren' ở ngôi 'ihr', bỏ chữ 'ihr'",
+      "explanation": "Imperativ ngôi 'ihr' của 'reservieren' là 'Reserviert'."
+    },
+    {
+      "id": "gram-a2-07-x8",
+      "kind": "fill_blank",
+      "question": "_____ mir bitte eine gute Apotheke in der Nähe! (Imperativ ngôi 'du' của 'empfehlen')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Empfiehl",
+      "hint": "Động từ biến đổi e → ie giữ nguyên 'ie' ở Imperativ ngôi 'du'",
+      "explanation": "'empfehlen' biến đổi 'e → ie' nên Imperativ ngôi 'du' là 'Empfiehl!'."
+    }
+  ],
+  "gram-a2-08": [
+    {
+      "id": "gram-a2-08-x1",
+      "kind": "mcq",
+      "question": "Chọn câu đúng với mệnh đề phụ 'weil' (động từ chia ở cuối câu):",
+      "options": [
+        "Ich gehe in die Apotheke, weil ich habe Kopfschmerzen.",
+        "Ich gehe in die Apotheke, weil habe ich Kopfschmerzen.",
+        "Ich gehe in die Apotheke, weil ich Kopfschmerzen habe.",
+        "Ich gehe in die Apotheke, weil Kopfschmerzen ich habe."
+      ],
+      "correctIndex": 2,
+      "explanation": "Trong mệnh đề phụ bắt đầu bằng 'weil', động từ chia ('habe') luôn bị đẩy xuống cuối cùng."
+    },
+    {
+      "id": "gram-a2-08-x2",
+      "kind": "mcq",
+      "question": "Chọn liên từ phù hợp: „Ich hoffe, _____ unsere Bewerbung erfolgreich ist.“",
+      "options": ["weil", "wenn", "obwohl", "dass"],
+      "correctIndex": 3,
+      "explanation": "Sau 'Ich hoffe, ...' (Tôi hy vọng rằng...) dùng liên từ 'dass' (rằng)."
+    },
+    {
+      "id": "gram-a2-08-x3",
+      "kind": "mcq",
+      "question": "Chọn câu đúng khi mệnh đề 'wenn' đứng đầu câu (động từ – dấu phẩy – động từ):",
+      "options": [
+        "Wenn der Regen aufhört, gehen wir zu den Sehenswürdigkeiten.",
+        "Wenn der Regen aufhört, wir gehen zu den Sehenswürdigkeiten.",
+        "Wenn der Regen hört auf, gehen wir zu den Sehenswürdigkeiten.",
+        "Wenn aufhört der Regen, gehen wir zu den Sehenswürdigkeiten."
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong mệnh đề phụ, động từ tách 'aufhören' ghép lại thành 'aufhört' ở cuối mệnh đề phụ; mệnh đề chính theo sau dấu phẩy bắt đầu ngay bằng động từ chia 'gehen'."
+    },
+    {
+      "id": "gram-a2-08-x4",
+      "kind": "mcq",
+      "question": "Chọn câu đúng với 'weil' và động từ khuyết thiếu:",
+      "options": [
+        "Er bleibt zu Hause, weil er muss seinen Lebenslauf schreiben.",
+        "Er bleibt zu Hause, weil er seinen Lebenslauf schreiben muss.",
+        "Er bleibt zu Hause, weil er muss schreiben seinen Lebenslauf.",
+        "Er bleibt zu Hause, weil schreiben er seinen Lebenslauf muss."
+      ],
+      "correctIndex": 1,
+      "explanation": "Trong mệnh đề phụ có động từ khuyết thiếu, động từ khuyết thiếu chia ('muss') đứng ở vị trí cuối cùng, sau động từ nguyên thể ('schreiben')."
+    },
+    {
+      "id": "gram-a2-08-x5",
+      "kind": "mcq",
+      "question": "Chọn liên từ phù hợp: „Sag mir Bescheid, _____ du am Bahnhof ankommst!“",
+      "options": ["dass", "weil", "wenn", "denn"],
+      "correctIndex": 2,
+      "explanation": "'wenn' mang nghĩa 'khi nào / nếu' cho hành động ở hiện tại hoặc tương lai."
+    },
+    {
+      "id": "gram-a2-08-x6",
+      "kind": "fill_blank",
+      "question": "Wir freuen uns, _____ du heute Abend mitkommst. (rằng)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "dass",
+      "hint": "Liên từ 'rằng' nối mệnh đề phụ",
+      "explanation": "'sich freuen, dass ...' (vui mừng rằng...) dùng liên từ 'dass'."
+    },
+    {
+      "id": "gram-a2-08-x7",
+      "kind": "fill_blank",
+      "question": "Er nimmt den Hustensaft, _____ er starken Husten hat. (bởi vì)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "weil",
+      "hint": "Liên từ 'bởi vì' đẩy động từ 'hat' xuống cuối",
+      "explanation": "Động từ 'hat' đứng cuối mệnh đề nên liên từ chỉ nguyên nhân đúng là 'weil' (không phải 'denn')."
+    },
+    {
+      "id": "gram-a2-08-x8",
+      "kind": "fill_blank",
+      "question": "_____ ich den Führerschein habe, fahre ich selbst in den Urlaub. (Khi / Nếu)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Wenn",
+      "hint": "Liên từ điều kiện/thời gian ở tương lai (viết hoa đầu câu)",
+      "explanation": "'Wenn' (nếu/khi) dùng cho điều kiện hoặc sự việc trong tương lai."
+    }
+  ],
+  "gram-a2-09": [
+    {
+      "id": "gram-a2-09-x1",
+      "kind": "mcq",
+      "question": "Chọn liên từ phù hợp: „Er geht ins Schwimmbad, _____ er leichte Kopfschmerzen hat.“ (mặc dù)",
+      "options": ["als", "ob", "damit", "obwohl"],
+      "correctIndex": 3,
+      "explanation": "'obwohl' (mặc dù) diễn tả sự tương phản và đẩy động từ 'hat' ra cuối câu."
+    },
+    {
+      "id": "gram-a2-09-x2",
+      "kind": "mcq",
+      "question": "Chọn liên từ đúng cho một sự kiện xảy ra 1 lần trong quá khứ: „_____ wir letztes Jahr umgezogen sind, haben uns viele Freunde geholfen.“",
+      "options": ["Als", "Wenn", "Ob", "Damit"],
+      "correctIndex": 0,
+      "explanation": "Với một sự kiện đơn lẻ trong quá khứ ('khi chúng tôi chuyển nhà năm ngoái'), bắt buộc dùng 'Als' (không dùng 'Wenn')."
+    },
+    {
+      "id": "gram-a2-09-x3",
+      "kind": "mcq",
+      "question": "Chọn liên từ cho câu hỏi gián tiếp Ja/Nein: „Ich frage an der Rezeption, _____ noch ein Doppelzimmer frei ist.“",
+      "options": ["dass", "ob", "als", "damit"],
+      "correctIndex": 1,
+      "explanation": "Biến câu hỏi Ja/Nein thành câu hỏi gián tiếp ('liệu xem có... không') luôn dùng liên từ 'ob'."
+    },
+    {
+      "id": "gram-a2-09-x4",
+      "kind": "mcq",
+      "question": "Chọn liên từ chỉ mục đích (2 chủ ngữ khác nhau): „Ich schicke dir meinen Lebenslauf, _____ du ihn korrigieren kannst.“",
+      "options": ["obwohl", "ob", "damit", "als"],
+      "correctIndex": 2,
+      "explanation": "'damit' (để mà) dùng để chỉ mục đích, đặc biệt khi hai mệnh đề có hai chủ ngữ khác nhau ('ich' và 'du')."
+    },
+    {
+      "id": "gram-a2-09-x5",
+      "kind": "mcq",
+      "question": "Chọn câu đúng với 'obwohl' đứng đầu câu:",
+      "options": [
+        "Obwohl die Fahrkarte teuer war, ich habe sie gekauft.",
+        "Obwohl war die Fahrkarte teuer, habe ich sie gekauft.",
+        "Obwohl die Fahrkarte teuer war, gekauft habe ich sie.",
+        "Obwohl die Fahrkarte teuer war, habe ich sie gekauft."
+      ],
+      "correctIndex": 3,
+      "explanation": "Mệnh đề phụ 'Obwohl ... war' đứng đầu, theo sau dấu phẩy là động từ chia 'habe' của mệnh đề chính."
+    },
+    {
+      "id": "gram-a2-09-x6",
+      "kind": "fill_blank",
+      "question": "Weißt du, _____ die Apotheke heute noch geöffnet hat? (liệu xem)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "ob",
+      "hint": "Liên từ dùng trong câu hỏi gián tiếp Ja/Nein",
+      "explanation": "'Weißt du, ob ...?' (Bạn có biết liệu... không?) dùng 'ob'."
+    },
+    {
+      "id": "gram-a2-09-x7",
+      "kind": "fill_blank",
+      "question": "_____ ich 18 Jahre alt war, habe ich den Führerschein gemacht. (Khi - quá khứ 1 lần)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Als",
+      "hint": "Liên từ 'khi' cho mốc thời gian 1 lần trong quá khứ (viết hoa)",
+      "explanation": "Năm 18 tuổi chỉ xảy ra một lần trong quá khứ nên dùng 'Als'."
+    },
+    {
+      "id": "gram-a2-09-x8",
+      "kind": "fill_blank",
+      "question": "Sie lernt fleißig Deutsch, _____ ihre Bewerbung bald Erfolg hat. (để mà)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "damit",
+      "hint": "Liên từ chỉ mục đích ('để mà')",
+      "explanation": "'damit' nối mệnh đề phụ chỉ mục đích khi chủ ngữ khác nhau ('Sie' và 'ihre Bewerbung')."
+    }
+  ],
+  "gram-a2-10": [
+    {
+      "id": "gram-a2-10-x1",
+      "kind": "mcq",
+      "question": "Chọn dạng so sánh hơn (Komparativ) đúng của 'gut': „Das Essen in der neuen Kantine schmeckt _____ als früher.“",
+      "options": ["besser", "guter", "mehr gut", "am besten"],
+      "correctIndex": 0,
+      "explanation": "'gut' có dạng so sánh bất quy tắc: 'gut → besser → am besten'. Đi với 'als' dùng Komparativ 'besser'."
+    },
+    {
+      "id": "gram-a2-10-x2",
+      "kind": "mcq",
+      "question": "Chọn từ nối so sánh đúng: „Der Zug fährt genauso schnell _____ das Auto.“",
+      "options": ["als", "wie", "denn", "ob"],
+      "correctIndex": 1,
+      "explanation": "So sánh bằng ('genauso ... wie' / 'so ... wie') luôn dùng 'wie'; chỉ so sánh hơn mới dùng 'als'."
+    },
+    {
+      "id": "gram-a2-10-x3",
+      "kind": "mcq",
+      "question": "Chọn dạng so sánh hơn nhất (Superlativ) đúng của 'groß': „Der Berliner Hauptbahnhof ist _____ Bahnhof in der Stadt.“",
+      "options": ["der größer", "am größer", "der größte", "der großte"],
+      "correctIndex": 2,
+      "explanation": "'groß → größer → der größte' (vì kết thúc bằng '-ß' nên chỉ thêm '-te', không thêm '-ste')."
+    },
+    {
+      "id": "gram-a2-10-x4",
+      "kind": "mcq",
+      "question": "Chọn dạng so sánh hơn đúng của 'teuer': „Ein Doppelzimmer im Zentrum ist _____ als am Stadtrand.“",
+      "options": ["teuerer", "teurst", "am teuersten", "teurer"],
+      "correctIndex": 3,
+      "explanation": "Tính từ kết thúc bằng '-er' như 'teuer' bỏ chữ 'e' trước 'r' khi thêm '-er' ở Komparativ: 'teurer'."
+    },
+    {
+      "id": "gram-a2-10-x5",
+      "kind": "mcq",
+      "question": "Chọn dạng so sánh nhất đúng của 'gern': „Im Urlaub übernachte ich _____ in einem kleinen Hotel.“",
+      "options": ["am liebsten", "am gernsten", "lieber", "gerner"],
+      "correctIndex": 0,
+      "explanation": "'gern' biến đổi bất quy tắc: 'gern → lieber → am liebsten' (thích nhất)."
+    },
+    {
+      "id": "gram-a2-10-x6",
+      "kind": "fill_blank",
+      "question": "Die Apotheke ist _____ (gần hơn - nah) am Bahnhof als das Schwimmbad.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "näher",
+      "hint": "Komparativ bất quy tắc của 'nah' (biến âm a → ä)",
+      "explanation": "'nah' có dạng so sánh hơn là 'näher' (và so sánh nhất 'am nächsten')."
+    },
+    {
+      "id": "gram-a2-10-x7",
+      "kind": "fill_blank",
+      "question": "Welche Sehenswürdigkeit gefällt dir am _____? (Superlativ của 'gut')",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "besten",
+      "hint": "gut → besser → am ...",
+      "explanation": "Dạng so sánh nhất của 'gut' là 'am besten'."
+    },
+    {
+      "id": "gram-a2-10-x8",
+      "kind": "fill_blank",
+      "question": "Die neue Wohnung ist viel _____ (lớn hơn - groß) als unsere alte Wohnung.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "größer",
+      "hint": "Komparativ của 'groß' (biến âm o → ö)",
+      "explanation": "'groß' biến âm 'o → ö' khi chuyển sang Komparativ: 'größer'."
+    }
+  ],
+  "gram-a2-11": [
+    {
+      "id": "gram-a2-11-x1",
+      "kind": "mcq",
+      "question": "Chọn mạo từ sở hữu đúng (Akkusativ, giống đực): „Ich habe _____ Führerschein zu Hause vergessen.“",
+      "options": ["mein", "meinen", "meinem", "meine"],
+      "correctIndex": 1,
+      "explanation": "'vergessen' đi với Akkusativ. 'der Führerschein' (giống đực) nên 'mein' đổi thành 'meinen'."
+    },
+    {
+      "id": "gram-a2-11-x2",
+      "kind": "mcq",
+      "question": "Chọn mạo từ sở hữu đúng (ngôi 'sie' = cô ấy): „Anna schickt heute _____ Bewerbung per E-Mail ab.“",
+      "options": ["seine", "ihren", "ihre", "eure"],
+      "correctIndex": 2,
+      "explanation": "Của cô ấy ('sie') là 'ihr-'. Danh từ 'die Bewerbung' (giống cái, Akkusativ) nên là 'ihre Bewerbung'."
+    },
+    {
+      "id": "gram-a2-11-x3",
+      "kind": "mcq",
+      "question": "Chọn mạo từ sở hữu đúng ở Dativ: „Nach dem Umzug gefällt es mir in _____ neuen Wohnung sehr gut.“",
+      "options": ["meine", "meinen", "meinem", "meiner"],
+      "correctIndex": 3,
+      "explanation": "Giới từ 'in' (Wo?) đi với Dativ. 'die Wohnung' (giống cái) ở Dativ đổi thành 'meiner neuen Wohnung'."
+    },
+    {
+      "id": "gram-a2-11-x4",
+      "kind": "mcq",
+      "question": "Chọn mạo từ sở hữu đúng (ngôi 'ihr' = các bạn): „Habt ihr _____ Fahrkarten schon gekauft?“",
+      "options": ["eure", "euere", "euer", "euren"],
+      "correctIndex": 0,
+      "explanation": "Mạo từ sở hữu của 'ihr' là 'euer', nhưng khi thêm đuôi '-e' (số nhiều 'Fahrkarten') thì bỏ chữ 'e' giữa: 'eure Fahrkarten'."
+    },
+    {
+      "id": "gram-a2-11-x5",
+      "kind": "mcq",
+      "question": "Chọn mạo từ sở hữu lịch sự đúng (ngôi 'Sie'): „Guten Tag, Herr Klein! Hier ist der Schlüssel für _____ Doppelzimmer.“",
+      "options": ["ihr", "Ihr", "Ihren", "Ihre"],
+      "correctIndex": 1,
+      "explanation": "Mạo từ sở hữu của ngôi lịch sự 'Sie' luôn viết hoa ('Ihr'). 'das Doppelzimmer' (giống trung, Akkusativ sau 'für') nên là 'Ihr Doppelzimmer'."
+    },
+    {
+      "id": "gram-a2-11-x6",
+      "kind": "fill_blank",
+      "question": "Paul sucht _____ Lebenslauf auf dem Schreibtisch. (của anh ấy, Akkusativ)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "seinen",
+      "hint": "Của anh ấy ('sein-') + 'der Lebenslauf' ở Akkusativ",
+      "explanation": "Chủ ngữ 'Paul' (er) dùng 'sein-'; 'der Lebenslauf' là giống đực ở Akkusativ nên là 'seinen'."
+    },
+    {
+      "id": "gram-a2-11-x7",
+      "kind": "fill_blank",
+      "question": "Wir gehen heute Abend mit _____ Freunden ins Schwimmbad. (của chúng tôi, Dativ số nhiều)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "unseren",
+      "acceptableAnswers": ["unsren"],
+      "hint": "Của chúng tôi ('unser-') ở Dativ số nhiều sau 'mit'",
+      "explanation": "Sau 'mit' là Dativ số nhiều ('Freunden'), nên 'unser' thêm đuôi '-en' thành 'unseren'."
+    },
+    {
+      "id": "gram-a2-11-x8",
+      "kind": "fill_blank",
+      "question": "Wie geht es _____ Mutter? Hat sie noch Kopfschmerzen? (của bạn - du, Dativ giống cái)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "deiner",
+      "hint": "Của bạn ('dein-') + 'die Mutter' ở Dativ",
+      "explanation": "'Wie geht es + Dativ'; 'die Mutter' (giống cái) ở Dativ nên 'dein' thêm '-er': 'deiner Mutter'."
+    }
+  ]
+}

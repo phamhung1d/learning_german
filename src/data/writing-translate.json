@@ -1,0 +1,423 @@
+[
+  {
+    "id": "write-trans-a1-01",
+    "level": "A1",
+    "type": "translation",
+    "categoryLabel": "Dịch câu Việt → Đức",
+    "title": "Chào hỏi, Giới thiệu & Gia đình",
+    "promptVi": "Dịch các câu tiếng Việt sau sang tiếng Đức chuẩn trình độ A1. Chú ý chia động từ theo chủ ngữ, vị trí động từ ở vị trí số 2 và dùng đúng quán từ sở hữu (mein/meine).",
+    "vocabHints": [
+      { "de": "kommen aus", "vi": "đến từ" },
+      { "de": "wohnen in", "vi": "sống ở" },
+      { "de": "die Schwester", "vi": "chị / em gái" },
+      { "de": "die Familie", "vi": "gia đình" },
+      { "de": "sprechen", "vi": "nói (ngôn ngữ)" },
+      { "de": "verheiratet", "vi": "đã kết hôn" }
+    ],
+    "translationItems": [
+      {
+        "id": "wt-a1-01-1",
+        "sentenceVi": "Tôi tên là An và tôi đến từ Việt Nam.",
+        "answerDe": "Ich heiße An und ich komme aus Vietnam.",
+        "acceptableAnswers": [
+          "Ich heiße An und komme aus Vietnam.",
+          "Mein Name ist An und ich komme aus Vietnam."
+        ],
+        "hint": "Dùng động từ 'heißen' và 'kommen aus' chia theo ngôi 'ich'.",
+        "explanation": "Với ngôi 'ich', động từ thường thêm đuôi '-e' (heiße, komme). Liên từ 'und' ở vị trí 0 nên không làm đảo ngữ vế sau."
+      },
+      {
+        "id": "wt-a1-01-2",
+        "sentenceVi": "Bây giờ tôi đang sống ở Berlin.",
+        "answerDe": "Ich wohne jetzt in Berlin.",
+        "acceptableAnswers": [
+          "Jetzt wohne ich in Berlin."
+        ],
+        "hint": "Trạng từ thời gian 'jetzt' có thể đứng sau động từ hoặc đầu câu (nếu đầu câu phải đảo ngữ).",
+        "explanation": "Trong câu trần thuật tiếng Đức, động từ chia luôn đứng ở vị trí số 2: 'Ich wohne jetzt...' hoặc 'Jetzt wohne ich...'."
+      },
+      {
+        "id": "wt-a1-01-3",
+        "sentenceVi": "Em gái tôi 20 tuổi và học đại học ở Hà Nội.",
+        "answerDe": "Meine Schwester ist 20 Jahre alt und studiert in Hanoi.",
+        "acceptableAnswers": [
+          "Meine Schwester ist zwanzig Jahre alt und sie studiert in Hanoi.",
+          "Meine Schwester ist 20 Jahre alt und sie studiert in Hanoi."
+        ],
+        "hint": "'Schwester' là giống cái (die) nên dùng 'Meine'. Tuổi dùng cấu trúc 'sein + số + Jahre alt'.",
+        "explanation": "Danh từ 'die Schwester' (giống cái) đi với 'meine'. Động từ 'sein' chia ngôi 'sie' là 'ist', và 'studieren' chia là 'studiert'."
+      },
+      {
+        "id": "wt-a1-01-4",
+        "sentenceVi": "Bạn có nói tiếng Đức và tiếng Anh không?",
+        "answerDe": "Sprichst du Deutsch und Englisch?",
+        "acceptableAnswers": [
+          "Sprechen Sie Deutsch und Englisch?"
+        ],
+        "hint": "Câu hỏi Yes/No đưa động từ lên vị trí số 1. Chú ý 'sprechen' biến âm e → i ở ngôi 'du'.",
+        "explanation": "Câu hỏi không có từ để hỏi đặt động từ chia ở vị trí 1. 'sprechen' là động từ bất quy tắc: du sprichst (hoặc lịch sự: Sprechen Sie)."
+      },
+      {
+        "id": "wt-a1-01-5",
+        "sentenceVi": "Bố mẹ tôi sống ở một ngôi nhà nhỏ.",
+        "answerDe": "Meine Eltern wohnen in einem kleinen Haus.",
+        "acceptableAnswers": [
+          "Meine Eltern leben in einem kleinen Haus."
+        ],
+        "hint": "'Eltern' luôn là số nhiều (meine Eltern). 'in + Dativ' của 'das Haus' là 'in einem kleinen Haus'.",
+        "explanation": "'Eltern' là danh từ số nhiều nên động từ chia là 'wohnen'. Giới từ 'in' chỉ vị trí tĩnh đi với cách Dativ: ein Haus → einem kleinen Haus."
+      }
+    ]
+  },
+  {
+    "id": "write-trans-a1-02",
+    "level": "A1",
+    "type": "translation",
+    "categoryLabel": "Dịch câu Việt → Đức",
+    "title": "Mua sắm, Ăn uống & Nhà hàng",
+    "promptVi": "Thực hành dịch các câu giao tiếp khi đi siêu thị và ăn uống ở nhà hàng. Chú ý biến cách Akkusativ cho tân ngữ trực tiếp (einen/eine/ein) và cấu trúc lịch sự 'ich möchte'.",
+    "vocabHints": [
+      { "de": "möchten", "vi": "muốn (lịch sự)" },
+      { "de": "kosten", "vi": "có giá" },
+      { "de": "kaufen", "vi": "mua" },
+      { "de": "bezahlen", "vi": "thanh toán" },
+      { "de": "der Kaffee", "vi": "cà phê" },
+      { "de": "die Rechnung", "vi": "hóa đơn" }
+    ],
+    "translationItems": [
+      {
+        "id": "wt-a1-02-1",
+        "sentenceVi": "Làm ơn cho tôi một ly cà phê sữa.",
+        "answerDe": "Ich möchte bitte einen Kaffee mit Milch.",
+        "acceptableAnswers": [
+          "Einen Kaffee mit Milch, bitte.",
+          "Ich hätte gern einen Kaffee mit Milch."
+        ],
+        "hint": "'der Kaffee' là giống đực nên ở cách Akkusativ thành 'einen Kaffee'.",
+        "explanation": "Động từ 'möchten' đòi hỏi tân ngữ ở cách Akkusativ. Chỉ giống đực thay đổi: der/ein → den/einen."
+      },
+      {
+        "id": "wt-a1-02-2",
+        "sentenceVi": "Một cân táo giá bao nhiêu tiền?",
+        "answerDe": "Wie viel kostet ein Kilo Äpfel?",
+        "acceptableAnswers": [
+          "Was kostet ein Kilo Äpfel?"
+        ],
+        "hint": "Dùng 'Wie viel kostet...?' với 'ein Kilo' (số ít nên động từ chia 'kostet').",
+        "explanation": "Cụm đơn vị đo lường 'ein Kilo' làm chủ ngữ số ít nên động từ 'kosten' chia là 'kostet'. Số nhiều của 'der Apfel' là 'die Äpfel'."
+      },
+      {
+        "id": "wt-a1-02-3",
+        "sentenceVi": "Hôm nay tôi mua bánh mì, phô mai và cà chua.",
+        "answerDe": "Heute kaufe ich Brot, Käse und Tomaten.",
+        "acceptableAnswers": [
+          "Ich kaufe heute Brot, Käse und Tomaten."
+        ],
+        "hint": "Nếu đặt 'Heute' ở đầu câu thì động từ 'kaufe' phải đứng ngay vị trí thứ 2.",
+        "explanation": "Danh từ không đếm được hoặc số nhiều nói chung (Brot, Käse, Tomaten) không cần quán từ. Chú ý đảo ngữ 'Heute kaufe ich...'."
+      },
+      {
+        "id": "wt-a1-02-4",
+        "sentenceVi": "Tôi không ăn thịt, tôi thích ăn cá hơn.",
+        "answerDe": "Ich esse kein Fleisch, ich esse lieber Fisch.",
+        "acceptableAnswers": [
+          "Ich esse kein Fleisch, ich mag lieber Fisch.",
+          "Ich esse kein Fleisch und esse lieber Fisch."
+        ],
+        "hint": "Phủ định danh từ không có quán từ dùng 'kein' (kein Fleisch). 'Thích... hơn' dùng 'lieber'.",
+        "explanation": "Phủ định danh từ dùng 'kein' chứ không dùng 'nicht'. Trạng từ so sánh hơn của 'gern' là 'lieber'."
+      },
+      {
+        "id": "wt-a1-02-5",
+        "sentenceVi": "Xin lỗi, tôi có thể thanh toán bằng thẻ không?",
+        "answerDe": "Entschuldigung, kann ich mit Karte bezahlen?",
+        "acceptableAnswers": [
+          "Entschuldigung, kann ich mit der Karte bezahlen?",
+          "Entschuldigung, kann ich mit Karte zahlen?"
+        ],
+        "hint": "Động từ khuyết thiếu 'kann' đứng đầu câu hỏi, động từ nguyên thể 'bezahlen' nằm ở cuối câu.",
+        "explanation": "Cấu trúc khung động từ (Satzklammer) với động từ khuyết thiếu: 'kann' (vị trí 1 trong câu hỏi Yes/No) ... 'bezahlen' (cuối câu)."
+      }
+    ]
+  },
+  {
+    "id": "write-trans-a1-03",
+    "level": "A1",
+    "type": "translation",
+    "categoryLabel": "Dịch câu Việt → Đức",
+    "title": "Giải trí, Hẹn gặp & Đi tàu xe (Linie 1 A1.2)",
+    "promptVi": "Luyện dịch các câu về kế hoạch cuối tuần, giờ giấc, động từ tách (abfahren, umsteigen) và giới từ chỉ thời gian (am, um) theo chuẩn Linie 1 A1.2.",
+    "vocabHints": [
+      { "de": "am Wochenende", "vi": "vào cuối tuần" },
+      { "de": "abfahren", "vi": "khởi hành (động từ tách)" },
+      { "de": "umsteigen", "vi": "đổi tàu/xe (động từ tách)" },
+      { "de": "sich treffen", "vi": "gặp nhau" },
+      { "de": "der Zug", "vi": "chuyến tàu" },
+      { "de": "das Kino", "vi": "rạp chiếu phim" }
+    ],
+    "translationItems": [
+      {
+        "id": "wt-a1-03-1",
+        "sentenceVi": "Vào thứ Bảy chúng tôi đi xem phim cùng nhau.",
+        "answerDe": "Am Samstag gehen wir zusammen ins Kino.",
+        "acceptableAnswers": [
+          "Wir gehen am Samstag zusammen ins Kino."
+        ],
+        "hint": "Ngày trong tuần dùng giới từ 'am'. 'Đi vào rạp chiếu phim' là 'ins Kino gehen' (in + das).",
+        "explanation": "'am Samstag' đứng đầu câu nên đảo động từ 'gehen' lên vị trí 2. 'ins' là dạng rút gọn của 'in das' (Akkusativ chỉ hướng chuyển động)."
+      },
+      {
+        "id": "wt-a1-03-2",
+        "sentenceVi": "Chuyến tàu đi Munich khởi hành lúc 8 giờ 30.",
+        "answerDe": "Der Zug nach München fährt um 8:30 Uhr ab.",
+        "acceptableAnswers": [
+          "Der Zug nach München fährt um halb neun ab."
+        ],
+        "hint": "'abfahren' là động từ tách (fährt ... ab) và biến âm a → ä ở ngôi thứ 3 số ít.",
+        "explanation": "Động từ tách 'abfahren' đưa gốc 'fährt' vào vị trí 2 và đẩy tiền tố 'ab' ra cuối câu. Giờ giấc đi với giới từ 'um'."
+      },
+      {
+        "id": "wt-a1-03-3",
+        "sentenceVi": "Tôi phải đổi tàu ở Frankfurt.",
+        "answerDe": "Ich muss in Frankfurt umsteigen.",
+        "acceptableAnswers": [
+          "In Frankfurt muss ich umsteigen."
+        ],
+        "hint": "Khi đi với động từ khuyết thiếu 'muss', động từ tách 'umsteigen' đứng nguyên thể liền nhau ở cuối câu.",
+        "explanation": "Với Modalverb 'müssen', động từ tách không bị tách ra mà giữ nguyên 'umsteigen' ở cuối câu."
+      },
+      {
+        "id": "wt-a1-03-4",
+        "sentenceVi": "Cuối tuần cậu có thời gian không?",
+        "answerDe": "Hast du am Wochenende Zeit?",
+        "acceptableAnswers": [
+          "Haben Sie am Wochenende Zeit?"
+        ],
+        "hint": "Cụm 'vào cuối tuần' là 'am Wochenende'. Đặt động từ 'Hast' ở đầu câu hỏi Yes/No.",
+        "explanation": "Cụm cố định 'Zeit haben' (có thời gian) không dùng quán từ trước 'Zeit'."
+      },
+      {
+        "id": "wt-a1-03-5",
+        "sentenceVi": "Chúng ta gặp nhau lúc 7 giờ trước nhà ga nhé.",
+        "answerDe": "Wir treffen uns um 7 Uhr vor dem Bahnhof.",
+        "acceptableAnswers": [
+          "Wir treffen uns um sieben Uhr vor dem Bahnhof.",
+          "Treffen wir uns um 7 Uhr vor dem Bahnhof?"
+        ],
+        "hint": "'vor + Dativ' của 'der Bahnhof' là 'vor dem Bahnhof'.",
+        "explanation": "Động từ phản thân 'sich treffen' với chủ ngữ 'wir' dùng đại từ 'uns'. Giới từ 'vor' chỉ vị trí đứng yên đi với Dativ (der → dem)."
+      }
+    ]
+  },
+  {
+    "id": "write-trans-a2-01",
+    "level": "A2",
+    "type": "translation",
+    "categoryLabel": "Dịch câu Việt → Đức",
+    "title": "Sức khỏe, Khám bệnh & Hiệu thuốc",
+    "promptVi": "Dịch các câu tình huống đi khám bác sĩ, mô tả triệu chứng và lời khuyên sức khỏe ở trình độ A2. Chú ý giới từ 'seit + Dativ', động từ 'sollen' và Konjunktiv II lịch sự.",
+    "vocabHints": [
+      { "de": "seit gestern", "vi": "từ hôm qua" },
+      { "de": "die Kopfschmerzen (Pl.)", "vi": "đau đầu" },
+      { "de": "sollen", "vi": "nên / phải (theo lời khuyên)" },
+      { "de": "das Rezept", "vi": "đơn thuốc" },
+      { "de": "die Apotheke", "vi": "hiệu thuốc" },
+      { "de": "einnehmen", "vi": "uống (thuốc)" }
+    ],
+    "translationItems": [
+      {
+        "id": "wt-a2-01-1",
+        "sentenceVi": "Từ hai ngày nay tôi bị đau đầu và sốt.",
+        "answerDe": "Ich habe seit zwei Tagen Kopfschmerzen und Fieber.",
+        "acceptableAnswers": [
+          "Seit zwei Tagen habe ich Kopfschmerzen und Fieber."
+        ],
+        "hint": "Giới từ 'seit' luôn đi với Dativ số nhiều → 'zwei Tagen' (thêm '-n').",
+        "explanation": "'seit' chỉ hành động bắt đầu trong quá khứ và còn tiếp diễn nên dùng thì hiện tại (Präsens) kèm Dativ: zwei Tage → seit zwei Tagen."
+      },
+      {
+        "id": "wt-a2-01-2",
+        "sentenceVi": "Bác sĩ nói rằng tôi nên nghỉ ngơi ở nhà ba ngày.",
+        "answerDe": "Der Arzt sagt, dass ich drei Tage zu Hause bleiben soll.",
+        "acceptableAnswers": [
+          "Der Arzt hat gesagt, dass ich drei Tage zu Hause bleiben soll."
+        ],
+        "hint": "Mệnh đề phụ với 'dass' đẩy động từ chia 'soll' ra cuối cùng, đứng sau 'bleiben'.",
+        "explanation": "Trong câu phụ (Nebensatz) mở đầu bằng 'dass', động từ chia 'soll' nằm ở vị trí cuối cùng: '... bleiben soll'."
+      },
+      {
+        "id": "wt-a2-01-3",
+        "sentenceVi": "Tôi phải uống thuốc này ba lần một ngày sau bữa ăn.",
+        "answerDe": "Ich muss diese Tabletten dreimal täglich nach dem Essen einnehmen.",
+        "acceptableAnswers": [
+          "Ich muss dieses Medikament dreimal am Tag nach dem Essen einnehmen.",
+          "Ich muss diese Tabletten dreimal am Tag nach dem Essen nehmen."
+        ],
+        "hint": "Giới từ 'nach' luôn đi với Dativ: das Essen → nach dem Essen.",
+        "explanation": "Với động từ khuyết thiếu 'muss', động từ tách 'einnehmen' không tách mà đứng nguyên ở cuối câu."
+      },
+      {
+        "id": "wt-a2-01-4",
+        "sentenceVi": "Tôi có cần đơn thuốc cho loại si-rô ho này không?",
+        "answerDe": "Brauche ich ein Rezept für diesen Hustensaft?",
+        "acceptableAnswers": [
+          "Brauche ich für diesen Hustensaft ein Rezept?"
+        ],
+        "hint": "Giới từ 'für' luôn đi với Akkusativ: der Hustensaft → für diesen Hustensaft.",
+        "explanation": "'für' đi với Akkusativ nên đại từ chỉ định giống đực 'dieser' đổi thành 'diesen'."
+      },
+      {
+        "id": "wt-a2-01-5",
+        "sentenceVi": "Bạn nên uống nhiều nước và ngủ đủ giấc.",
+        "answerDe": "Du solltest viel Wasser trinken und genug schlafen.",
+        "acceptableAnswers": [
+          "Du sollst viel Wasser trinken und genug schlafen.",
+          "Sie sollten viel Wasser trinken und genug schlafen."
+        ],
+        "hint": "Dùng 'solltest' (Konjunktiv II) để đưa ra lời khuyên nhẹ nhàng, tự nhiên.",
+        "explanation": "Konjunktiv II 'solltest / sollten' là cách khuyên nhủ chuẩn mực ở trình độ A2; hai động từ nguyên thể 'trinken' và 'schlafen' nối bằng 'und'."
+      }
+    ]
+  },
+  {
+    "id": "write-trans-a2-02",
+    "level": "A2",
+    "type": "translation",
+    "categoryLabel": "Dịch câu Việt → Đức",
+    "title": "Công việc, Khách sạn & Lịch hẹn",
+    "promptVi": "Dịch các câu giao tiếp lịch sự trong công việc, đặt phòng khách sạn và dời lịch hẹn. Chú ý Konjunktiv II (könnten, hätten, wäre) và cấu trúc câu lịch sự.",
+    "vocabHints": [
+      { "de": "das Doppelzimmer", "vi": "phòng đôi" },
+      { "de": "reservieren", "vi": "đặt trước" },
+      { "de": "den Termin verschieben", "vi": "dời lịch hẹn" },
+      { "de": "die Besprechung", "vi": "cuộc họp" },
+      { "de": "funktionieren", "vi": "hoạt động" },
+      { "de": "leider", "vi": "tiếc là" }
+    ],
+    "translationItems": [
+      {
+        "id": "wt-a2-02-1",
+        "sentenceVi": "Tôi muốn đặt một phòng đôi có bữa sáng cho hai đêm.",
+        "answerDe": "Ich möchte ein Doppelzimmer mit Frühstück für zwei Nächte reservieren.",
+        "acceptableAnswers": [
+          "Ich würde gern ein Doppelzimmer mit Frühstück für zwei Nächte reservieren."
+        ],
+        "hint": "Số nhiều của 'die Nacht' là 'die Nächte'. 'für' đi với Akkusativ.",
+        "explanation": "Động từ 'möchte' ở vị trí 2 đẩy động từ nguyên thể 'reservieren' xuống cuối câu."
+      },
+      {
+        "id": "wt-a2-02-2",
+        "sentenceVi": "Tiếc là tôi phải dời lịch hẹn của chúng ta sang thứ Sáu.",
+        "answerDe": "Leider muss ich unseren Termin auf Freitag verschieben.",
+        "acceptableAnswers": [
+          "Ich muss unseren Termin leider auf Freitag verschieben."
+        ],
+        "hint": "Cấu trúc 'einen Termin auf + ngày + verschieben' (dời lịch hẹn sang ngày nào).",
+        "explanation": "'der Termin' ở cách Akkusativ thành 'unseren Termin'. Giới từ 'auf' dùng khi nói dời lịch sang một thời điểm mới."
+      },
+      {
+        "id": "wt-a2-02-3",
+        "sentenceVi": "Bạn có thể gửi cho tôi tài liệu qua email trước cuộc họp không?",
+        "answerDe": "Könnten Sie mir die Unterlagen vor der Besprechung per E-Mail schicken?",
+        "acceptableAnswers": [
+          "Kannst du mir die Unterlagen vor der Besprechung per E-Mail schicken?",
+          "Könnten Sie mir vor der Besprechung die Unterlagen per E-Mail schicken?"
+        ],
+        "hint": "Động từ 'schicken' có hai tân ngữ: người nhận ở Dativ (mir) đứng trước vật ở Akkusativ (die Unterlagen).",
+        "explanation": "Quy tắc trật tự tân ngữ: đại từ Dativ ('mir') đứng trước danh từ Akkusativ ('die Unterlagen'). 'vor' chỉ thời gian đi với Dativ (die → der Besprechung)."
+      },
+      {
+        "id": "wt-a2-02-4",
+        "sentenceVi": "Mạng Wi-Fi trong phòng tôi không hoạt động.",
+        "answerDe": "Das WLAN in meinem Zimmer funktioniert nicht.",
+        "acceptableAnswers": [
+          "In meinem Zimmer funktioniert das WLAN nicht."
+        ],
+        "hint": "'in + Dativ' của 'mein Zimmer' (das) là 'in meinem Zimmer'.",
+        "explanation": "Giới từ 'in' chỉ vị trí tĩnh đi với Dativ (mein → meinem). Phủ định động từ 'funktioniert' đặt 'nicht' ngay sau nó."
+      },
+      {
+        "id": "wt-a2-02-5",
+        "sentenceVi": "Sáng thứ Tư lúc 10 giờ có tiện cho bạn không?",
+        "answerDe": "Passt es Ihnen am Mittwochvormittag um 10 Uhr?",
+        "acceptableAnswers": [
+          "Passt es dir am Mittwochvormittag um 10 Uhr?",
+          "Haben Sie am Mittwochvormittag um 10 Uhr Zeit?"
+        ],
+        "hint": "Động từ 'passen' đi với Dativ (Ihnen / dir).",
+        "explanation": "Cấu trúc 'Es passt + Dativ' rất thông dụng khi hỏi giờ hẹn có phù hợp hay không."
+      }
+    ]
+  },
+  {
+    "id": "write-trans-a2-03",
+    "level": "A2",
+    "type": "translation",
+    "categoryLabel": "Dịch câu Việt → Đức",
+    "title": "Quá khứ (Perfekt) & Câu phụ (weil, dass, wenn)",
+    "promptVi": "Tổng hợp ngữ pháp trọng tâm A2: chia thì quá khứ Perfekt (haben/sein + Partizip II) và nối câu với các liên từ phụ thuộc 'weil', 'dass', 'wenn' (động từ chia xuống cuối câu).",
+    "vocabHints": [
+      { "de": "weil", "vi": "bởi vì" },
+      { "de": "wenn", "vi": "nếu / khi" },
+      { "de": "dass", "vi": "rằng" },
+      { "de": "fliegen → ist geflogen", "vi": "đã bay" },
+      { "de": "besuchen → hat besucht", "vi": "đã thăm" },
+      { "de": "regnen → hat geregnet", "vi": "đã mưa" }
+    ],
+    "translationItems": [
+      {
+        "id": "wt-a2-03-1",
+        "sentenceVi": "Hôm qua tôi đã ở nhà vì trời mưa.",
+        "answerDe": "Gestern bin ich zu Hause geblieben, weil es geregnet hat.",
+        "acceptableAnswers": [
+          "Ich bin gestern zu Hause geblieben, weil es geregnet hat.",
+          "Gestern war ich zu Hause, weil es geregnet hat."
+        ],
+        "hint": "'bleiben' chia Perfekt với trợ động từ 'sein' (bin ... geblieben). Trong mệnh đề 'weil', 'hat' đứng cuối.",
+        "explanation": "'bleiben' là ngoại lệ không chỉ sự di chuyển nhưng vẫn dùng trợ động từ 'sein'. Sau 'weil', trợ động từ chia 'hat' đứng cuối cùng sau Partizip II 'geregnet'."
+      },
+      {
+        "id": "wt-a2-03-2",
+        "sentenceVi": "Năm ngoái chúng tôi đã bay sang Áo và thăm thành phố Vienna.",
+        "answerDe": "Letztes Jahr sind wir nach Österreich geflogen und haben Wien besucht.",
+        "acceptableAnswers": [
+          "Wir sind letztes Jahr nach Österreich geflogen und haben Wien besucht."
+        ],
+        "hint": "'fliegen' chỉ di chuyển nên dùng 'sein' (sind ... geflogen); 'besuchen' có tiền tố 'be-' không thêm 'ge-' (besucht).",
+        "explanation": "Động từ có tiền tố không tách như 'be-' (besuchen) tạo Partizip II không có 'ge-' → 'besucht'."
+      },
+      {
+        "id": "wt-a2-03-3",
+        "sentenceVi": "Tôi học tiếng Đức vì tôi muốn làm việc ở Đức.",
+        "answerDe": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+        "acceptableAnswers": [
+          "Ich lerne Deutsch, weil ich in Deutschland arbeiten will."
+        ],
+        "hint": "Mệnh đề phụ 'weil' đặt động từ chia 'möchte' ở cuối cùng, sau động từ nguyên thể 'arbeiten'.",
+        "explanation": "Khi có liên từ 'weil' và động từ khuyết thiếu, trật tự cuối câu là: ... + Infinitiv ('arbeiten') + Modalverb chia ('möchte')."
+      },
+      {
+        "id": "wt-a2-03-4",
+        "sentenceVi": "Nếu ngày mai thời tiết đẹp, chúng tôi sẽ đi dạo trong công viên.",
+        "answerDe": "Wenn das Wetter morgen schön ist, gehen wir im Park spazieren.",
+        "acceptableAnswers": [
+          "Wenn morgen das Wetter schön ist, gehen wir im Park spazieren.",
+          "Wir gehen im Park spazieren, wenn das Wetter morgen schön ist."
+        ],
+        "hint": "Khi mệnh đề phụ 'Wenn...' đứng đầu câu, mệnh đề chính ngay sau dấu phẩy phải đảo động từ lên trước chủ ngữ (Verb-Subjekt).",
+        "explanation": "Quy tắc 'Verb am Komma': mệnh đề phụ 'Wenn ... ist,' chiếm vị trí số 1 của cả câu, nên động từ chính 'gehen' đứng ngay sau dấu phẩy."
+      },
+      {
+        "id": "wt-a2-03-5",
+        "sentenceVi": "Tôi rất vui vì bạn đã mời tôi.",
+        "answerDe": "Ich freue mich sehr, dass du mich eingeladen hast.",
+        "acceptableAnswers": [
+          "Ich freue mich sehr, dass Sie mich eingeladen haben.",
+          "Ich bin sehr froh, dass du mich eingeladen hast."
+        ],
+        "hint": "'einladen' là động từ tách → Partizip II là 'eingeladen' (chèn 'ge' ở giữa).",
+        "explanation": "Động từ tách 'einladen' khi chia Perfekt thành 'eingeladen', và trong mệnh đề phụ 'dass', trợ động từ 'hast' đứng ở cuối câu."
+      }
+    ]
+  }
+]

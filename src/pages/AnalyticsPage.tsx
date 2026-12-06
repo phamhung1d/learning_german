@@ -52,7 +52,8 @@ export const AnalyticsPage: React.FC = () => {
     progress.completedListeningIds.length +
     progress.completedMatchingIds.length +
     progress.completedReadingIds.length +
-    progress.completedWritingIds.length;
+    progress.completedWritingIds.length +
+    (progress.completedSpeakingIds?.length || 0);
 
   const avgQuizScore =
     progress.quizResults.length > 0

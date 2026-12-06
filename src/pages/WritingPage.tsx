@@ -7,9 +7,12 @@ import {
   EyeOff,
   Sparkles,
   PenLine,
+  Languages,
+  Search,
+  Plus,
 } from 'lucide-react';
 import { CEFRLevel, WritingExerciseType } from '../types';
-import { WRITING_EXERCISES } from '../data';
+import { WRITING_EXERCISES, VOCABULARY, formatGermanDisplayWord } from '../data';
 import { useProgress } from '../hooks/useProgress';
 import { isGermanAnswerMatch } from '../utils/germanText';
 import { LevelBadge } from '../components/LevelBadge';
@@ -20,6 +23,7 @@ const TYPE_TABS: { value: 'ALL' | WritingExerciseType; label: string }[] = [
   { value: 'ALL', label: 'Tất cả bài luyện viết' },
   { value: 'fill_blank', label: 'Điền từ còn thiếu' },
   { value: 'word_order', label: 'Sắp xếp từ thành câu' },
+  { value: 'translation', label: 'Dịch câu Việt → Đức' },
   { value: 'guided_writing', label: 'Viết câu, đoạn văn & Email' },
 ];
 
@@ -44,12 +48,30 @@ export const WritingPage: React.FC = () => {
   const [scrambleBuilt, setScrambleBuilt] = useState<Record<string, number[]>>({});
   const [scrambleSubmitted, setScrambleSubmitted] = useState(false);
 
+  // Translation Việt -> Đức state
+  const [transInputs, setTransInputs] = useState<Record<string, string>>({});
+  const [focusedTransId, setFocusedTransId] = useState<string | null>(null);
+  const [transSubmitted, setTransSubmitted] = useState(false);
+
   // Guided / Free writing state
   const [essayText, setEssayText] = useState('');
   const [checkedCriteria, setCheckedCriteria] = useState<Record<number, boolean>>({});
   const [showSample, setShowSample] = useState(false);
   const [draftSavedToast, setDraftSavedToast] = useState(false);
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
+
+  // Mini Vietnamese <-> German Quick Dictionary state
+  const [dictQuery, setDictQuery] = useState('');
+  const dictMatches = useMemo(() => {
+    const q = dictQuery.trim().toLowerCase();
+    if (q.length < 2) return [];
+    return VOCABULARY.filter(
+      (w) =>
+        w.vietnamese.toLowerCase().includes(q) ||
+        w.german.toLowerCase().includes(q) ||
+        formatGermanDisplayWord(w).toLowerCase().includes(q)
+    ).slice(0, 6);
+  }, [dictQuery]);
 
   const filteredExercises = useMemo(() => {
     return WRITING_EXERCISES.filter((w) => {
@@ -68,6 +90,8 @@ export const WritingPage: React.FC = () => {
     setFillSubmitted(false);
     setScrambleBuilt({});
     setScrambleSubmitted(false);
+    setTransInputs({});
+    setTransSubmitted(false);
     setCheckedCriteria({});
     setShowSample(false);
 
@@ -105,6 +129,19 @@ export const WritingPage: React.FC = () => {
       el.focus();
       el.setSelectionRange(start + snippet.length, start + snippet.length);
     }, 0);
+  };
+
+  const insertFromMiniDict = (germanPhrase: string) => {
+    if (activeEx?.type === 'guided_writing') {
+      insertIntoEssay(germanPhrase + ' ');
+    } else if (activeEx?.type === 'translation') {
+      const targetId = focusedTransId || activeEx.translationItems?.[0]?.id;
+      if (!targetId || transSubmitted) return;
+      setTransInputs((prev) => ({
+        ...prev,
+        [targetId]: (prev[targetId] ? prev[targetId].trimEnd() + ' ' : '') + germanPhrase,
+      }));
+    }
   };
 
   const handleCheckFill = () => {
@@ -155,6 +192,30 @@ export const WritingPage: React.FC = () => {
     );
   };
 
+  const handleCheckTranslation = () => {
+    if (!activeEx || !activeEx.translationItems) return;
+    setTransSubmitted(true);
+    const correct = activeEx.translationItems.reduce(
+      (acc, item) =>
+        acc +
+        (isGermanAnswerMatch(
+          transInputs[item.id] || '',
+          item.answerDe,
+          item.acceptableAnswers
+        )
+          ? 1
+          : 0),
+      0
+    );
+    markModuleCompleted(
+      'writing',
+      activeEx.id,
+      `Luyện viết dịch: ${activeEx.title}`,
+      '/luyen-viet',
+      `${correct}/${activeEx.translationItems.length}`
+    );
+  };
+
   const handleCompleteFreeWriting = () => {
     if (!activeEx) return;
     saveWritingDraft(activeEx.id, essayText);
@@ -182,7 +243,7 @@ export const WritingPage: React.FC = () => {
             Luyện viết tiếng Đức – Schreiben ({WRITING_EXERCISES.length} bài)
           </h1>
           <p className="text-sm text-slate-600 mt-1">
-            Từ bài tập điền từ, sắp xếp trật tự câu đến viết đoạn văn, tin nhắn, email đặt lịch, xin nghỉ và lời mời có lưu nháp tự động.
+            Điền từ, sắp xếp câu, <strong>dịch câu Việt → Đức</strong> và viết Email/đoạn văn tích hợp từ điển mini tra cứu nhanh & lưu nháp tự động.
           </p>
         </div>
 
@@ -332,7 +393,9 @@ export const WritingPage: React.FC = () => {
                     <Sparkles className="w-3.5 h-3.5 text-amber-500" />
                     <span>
                       Gợi ý từ vựng & cấu trúc câu{' '}
-                      {activeEx.type === 'guided_writing' && '(Nhấn để chèn nhanh)'}
+                      {(activeEx.type === 'guided_writing' ||
+                        activeEx.type === 'translation') &&
+                        '(Nhấn để chèn nhanh)'}
                     </span>
                   </div>
                   <div className="flex flex-wrap gap-2">
@@ -340,11 +403,7 @@ export const WritingPage: React.FC = () => {
                       <button
                         key={i}
                         type="button"
-                        onClick={() => {
-                          if (activeEx.type === 'guided_writing') {
-                            insertIntoEssay(vh.de + ' ');
-                          }
-                        }}
+                        onClick={() => insertFromMiniDict(vh.de)}
                         className="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-sky-50 border border-slate-200 text-xs text-left transition-colors"
                       >
                         <strong className="text-navy-900">{vh.de}</strong>
@@ -352,6 +411,60 @@ export const WritingPage: React.FC = () => {
                       </button>
                     ))}
                   </div>
+                </div>
+              )}
+
+              {/* Mini Dictionary Việt <-> Đức right inside Writing */}
+              {(activeEx.type === 'guided_writing' ||
+                activeEx.type === 'translation') && (
+                <div className="p-4 rounded-2xl bg-sky-50/70 border border-sky-200/80 space-y-3">
+                  <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-sky-900">
+                    <Languages className="w-4 h-4 text-sky-600" />
+                    <span>Từ điển mini Việt ↔ Đức (Tra nhanh & chèn vào bài viết)</span>
+                  </div>
+                  <div className="relative">
+                    <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+                    <input
+                      type="text"
+                      value={dictQuery}
+                      onChange={(e) => setDictQuery(e.target.value)}
+                      placeholder="Gõ từ tiếng Việt (vd: đặt lịch, cảm ơn, tàu, bệnh) hoặc tiếng Đức..."
+                      className="w-full pl-9 pr-3 py-2 rounded-xl border border-sky-200 bg-white text-xs sm:text-sm outline-none focus:border-navy-600"
+                    />
+                  </div>
+                  {dictMatches.length > 0 && (
+                    <div className="grid sm:grid-cols-2 gap-2">
+                      {dictMatches.map((w) => {
+                        const displayDe = formatGermanDisplayWord(w);
+                        return (
+                          <div
+                            key={w.id}
+                            className="p-2.5 rounded-xl bg-white border border-sky-200/70 flex items-center justify-between gap-2 text-xs"
+                          >
+                            <div className="min-w-0">
+                              <div className="font-bold text-navy-900 truncate">
+                                {displayDe}
+                              </div>
+                              <div className="text-slate-600 truncate">
+                                {w.vietnamese}
+                              </div>
+                            </div>
+                            <div className="flex items-center gap-1 shrink-0">
+                              <AudioButton text={displayDe} size="sm" />
+                              <button
+                                type="button"
+                                onClick={() => insertFromMiniDict(displayDe)}
+                                className="inline-flex items-center gap-0.5 px-2 py-1 rounded-lg bg-navy-800 hover:bg-navy-900 text-white font-bold text-[11px]"
+                              >
+                                <Plus className="w-3 h-3" />
+                                <span>Chèn</span>
+                              </button>
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  )}
                 </div>
               )}
             </div>
@@ -478,7 +591,6 @@ export const WritingPage: React.FC = () => {
                           Câu {idx + 1} — Nghĩa: „{item.translationVi}“
                         </div>
 
-                        {/* Built Sentence Area */}
                         <div
                           className={`min-h-[50px] p-3 rounded-xl border-2 flex flex-wrap items-center gap-2 ${
                             scrambleSubmitted
@@ -514,7 +626,6 @@ export const WritingPage: React.FC = () => {
                           )}
                         </div>
 
-                        {/* Available Word Bank */}
                         <div className="flex flex-wrap gap-2">
                           {item.words.map((w, wordIdx) => {
                             const used = chosenIndices.includes(wordIdx);
@@ -581,7 +692,106 @@ export const WritingPage: React.FC = () => {
               </div>
             )}
 
-            {/* MODE 3: GUIDED / FREE WRITING */}
+            {/* MODE 3: VIETNAMESE -> GERMAN TRANSLATION */}
+            {activeEx.type === 'translation' && activeEx.translationItems && (
+              <div className="card-surface p-6 space-y-5">
+                <GermanCharBar
+                  onInsert={(ch) => {
+                    const id = focusedTransId || activeEx.translationItems?.[0]?.id;
+                    if (!id || transSubmitted) return;
+                    setTransInputs((prev) => ({
+                      ...prev,
+                      [id]: (prev[id] || '') + ch,
+                    }));
+                  }}
+                />
+
+                <div className="space-y-4">
+                  {activeEx.translationItems.map((item, idx) => {
+                    const userVal = transInputs[item.id] || '';
+                    const isOk = isGermanAnswerMatch(
+                      userVal,
+                      item.answerDe,
+                      item.acceptableAnswers
+                    );
+
+                    return (
+                      <div
+                        key={item.id}
+                        className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2.5"
+                      >
+                        <div className="text-sm font-bold text-navy-900">
+                          Câu {idx + 1}: „{item.sentenceVi}“
+                        </div>
+                        <p className="text-xs text-slate-500">
+                          Gợi ý: {item.hint}
+                        </p>
+
+                        <input
+                          type="text"
+                          disabled={transSubmitted}
+                          value={userVal}
+                          onFocus={() => setFocusedTransId(item.id)}
+                          onChange={(e) =>
+                            setTransInputs((prev) => ({
+                              ...prev,
+                              [item.id]: e.target.value,
+                            }))
+                          }
+                          placeholder="Viết bản dịch tiếng Đức của bạn..."
+                          className={`w-full px-3.5 py-2.5 rounded-xl border text-sm font-semibold outline-none ${
+                            transSubmitted
+                              ? isOk
+                                ? 'bg-emerald-50 border-emerald-500 text-emerald-900'
+                                : 'bg-rose-50 border-rose-400 text-rose-900'
+                              : 'bg-white border-slate-300 focus:border-navy-700'
+                          }`}
+                        />
+
+                        {transSubmitted && (
+                          <div className="p-3.5 rounded-xl bg-white border border-slate-200 text-xs space-y-1.5">
+                            <div className="flex items-center justify-between gap-2">
+                              <strong className="text-emerald-700 text-sm">
+                                Đáp án tham khảo: {item.answerDe}
+                              </strong>
+                              <AudioButton text={item.answerDe} size="sm" />
+                            </div>
+                            <p className="text-slate-600">{item.explanation}</p>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+
+                <div className="flex items-center gap-3">
+                  {!transSubmitted ? (
+                    <button
+                      type="button"
+                      onClick={handleCheckTranslation}
+                      className="btn-primary text-sm"
+                    >
+                      <CheckCircle2 className="w-4 h-4" />
+                      <span>Kiểm tra bản dịch</span>
+                    </button>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setTransInputs({});
+                        setTransSubmitted(false);
+                      }}
+                      className="btn-secondary text-sm"
+                    >
+                      <RotateCcw className="w-4 h-4" />
+                      <span>Dịch lại</span>
+                    </button>
+                  )}
+                </div>
+              </div>
+            )}
+
+            {/* MODE 4: GUIDED / FREE WRITING */}
             {activeEx.type === 'guided_writing' && (
               <div className="card-surface p-6 space-y-5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -607,7 +817,6 @@ export const WritingPage: React.FC = () => {
                   Lưu ý: Với bài viết tự do, có nhiều cách diễn đạt đúng khác nhau. Hãy sử dụng bảng tiêu chí tự kiểm tra và đối chiếu với bài mẫu tham khảo bên dưới.
                 </p>
 
-                {/* Self-check Checklist */}
                 {activeEx.checklist && activeEx.checklist.length > 0 && (
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2.5">
                     <div className="text-xs font-bold uppercase tracking-wider text-navy-800">

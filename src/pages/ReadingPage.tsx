@@ -7,11 +7,13 @@ import {
   RotateCcw,
   Sparkles,
   Search,
+  Languages,
+  X,
 } from 'lucide-react';
-import { CEFRLevel, ReadingFormat } from '../types';
-import { READING_PASSAGES } from '../data';
+import { CEFRLevel, ReadingFormat, VocabWord } from '../types';
+import { READING_PASSAGES, VOCABULARY, formatGermanDisplayWord } from '../data';
 import { useProgress } from '../hooks/useProgress';
-import { LevelBadge } from '../components/LevelBadge';
+import { ArticleBadge, LevelBadge } from '../components/LevelBadge';
 import { AudioButton } from '../components/AudioButton';
 
 const FORMAT_LABELS: Record<ReadingFormat, string> = {
@@ -25,6 +27,108 @@ const FORMAT_LABELS: Record<ReadingFormat, string> = {
   story: 'Câu chuyện ngắn',
 };
 
+interface QuickLookupResult {
+  clickedToken: string;
+  german: string;
+  vietnamese: string;
+  article?: VocabWord['article'];
+  plural?: string;
+  pronunciation?: string;
+  exampleDe?: string;
+  found: boolean;
+}
+
+function lookupGermanToken(
+  rawToken: string,
+  passageNewWords: { word: string; meaning: string; note?: string }[]
+): QuickLookupResult {
+  const cleaned = rawToken.replace(/^[^A-Za-zÄÖÜäöüß]+|[^A-Za-zÄÖÜäöüß]+$/g, '');
+  const lower = cleaned.toLowerCase();
+
+  if (!lower) {
+    return {
+      clickedToken: rawToken,
+      german: rawToken,
+      vietnamese: '',
+      found: false,
+    };
+  }
+
+  // 1. Check passage glossary first
+  const inGlossary = passageNewWords.find((nw) => {
+    const parts = nw.word.toLowerCase().split(/\s+/);
+    return parts.some((p) => p.replace(/[^a-zäöüß]/g, '') === lower);
+  });
+  if (inGlossary) {
+    return {
+      clickedToken: cleaned,
+      german: inGlossary.word,
+      vietnamese: inGlossary.meaning,
+      found: true,
+    };
+  }
+
+  // 2. Exact match in VOCABULARY (german, plural, or verb conjugation)
+  const exact = VOCABULARY.find((w) => {
+    if (w.german.toLowerCase() === lower) return true;
+    if (w.plural && w.plural.toLowerCase().split(/\s+/).includes(lower)) return true;
+    if (w.conjugation) {
+      const vals = Object.values(w.conjugation).map((v) =>
+        v.toLowerCase().split(/\s+/)[0]
+      );
+      if (vals.includes(lower)) return true;
+    }
+    return false;
+  });
+
+  if (exact) {
+    return {
+      clickedToken: cleaned,
+      german: formatGermanDisplayWord(exact),
+      vietnamese: exact.vietnamese,
+      article: exact.article,
+      plural: exact.plural,
+      pronunciation: exact.pronunciation,
+      exampleDe: exact.exampleDe,
+      found: true,
+    };
+  }
+
+  // 3. Light inflection stemming (-e, -en, -n, -s, -st, -t, -er, -es)
+  const suffixes = ['en', 'er', 'es', 'st', 'e', 'n', 's', 't'];
+  for (const suf of suffixes) {
+    if (lower.length > suf.length + 2 && lower.endsWith(suf)) {
+      const stem = lower.slice(0, -suf.length);
+      const match = VOCABULARY.find(
+        (w) =>
+          w.german.toLowerCase() === stem ||
+          w.german.toLowerCase() === stem + 'en' ||
+          w.german.toLowerCase() === stem + 'e'
+      );
+      if (match) {
+        return {
+          clickedToken: cleaned,
+          german: formatGermanDisplayWord(match),
+          vietnamese: match.vietnamese,
+          article: match.article,
+          plural: match.plural,
+          pronunciation: match.pronunciation,
+          exampleDe: match.exampleDe,
+          found: true,
+        };
+      }
+    }
+  }
+
+  return {
+    clickedToken: cleaned,
+    german: cleaned,
+    vietnamese:
+      'Chưa có trong từ điển nội bộ — bạn có thể nghe phát âm từ này hoặc bấm "Dịch đoạn này" bên cạnh để xem ngữ cảnh.',
+    found: false,
+  };
+}
+
 export const ReadingPage: React.FC = () => {
   const { progress, markModuleCompleted, setLastVisitedLesson } = useProgress();
 
@@ -33,6 +137,8 @@ export const ReadingPage: React.FC = () => {
   const [selectedId, setSelectedId] = useState<string>(READING_PASSAGES[0]?.id || '');
 
   const [showTranslation, setShowTranslation] = useState(false);
+  const [revealedParagraphs, setRevealedParagraphs] = useState<Record<number, boolean>>({});
+  const [lookupResult, setLookupResult] = useState<QuickLookupResult | null>(null);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
 
@@ -56,6 +162,8 @@ export const ReadingPage: React.FC = () => {
 
   useEffect(() => {
     setShowTranslation(false);
+    setRevealedParagraphs({});
+    setLookupResult(null);
     setAnswers({});
     setSubmitted(false);
     if (activePassage) {
@@ -99,7 +207,7 @@ export const ReadingPage: React.FC = () => {
             Luyện đọc hiểu – Lesen ({READING_PASSAGES.length} bài đọc)
           </h1>
           <p className="text-sm text-slate-600 mt-1">
-            Đa dạng văn bản thực tế: Email, tin nhắn, thực đơn, lịch tàu xe, thông báo, quảng cáo kèm từ vựng mới và dịch song ngữ.
+            Hỗ trợ <strong>chạm vào từng từ tiếng Đức để tra nghĩa ngay</strong>, dịch từng đoạn riêng lẻ và chấm điểm đọc hiểu tự động.
           </p>
         </div>
 
@@ -230,32 +338,130 @@ export const ReadingPage: React.FC = () => {
                     {showTranslation ? (
                       <>
                         <EyeOff className="w-3.5 h-3.5" />
-                        <span>Ẩn dịch tiếng Việt</span>
+                        <span>Ẩn toàn bộ dịch</span>
                       </>
                     ) : (
                       <>
                         <Eye className="w-3.5 h-3.5" />
-                        <span>Hiện dịch tiếng Việt</span>
+                        <span>Hiện toàn bộ dịch</span>
                       </>
                     )}
                   </button>
                 </div>
               </div>
 
-              {/* Passage Paragraphs */}
-              <div className="space-y-3.5 p-5 rounded-2xl bg-slate-50/90 border border-slate-200/80">
-                {activePassage.contentDe.map((para, idx) => (
-                  <div key={idx} className="space-y-1.5">
-                    <p className="text-sm sm:text-base text-slate-800 leading-relaxed font-medium whitespace-pre-line">
-                      {para}
+              {/* Click-to-Translate Quick Popup Banner */}
+              {lookupResult ? (
+                <div className="p-4 rounded-2xl bg-amber-50 border border-amber-300/90 flex items-start justify-between gap-3 shadow-xs">
+                  <div className="space-y-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <Languages className="w-4 h-4 text-amber-700" />
+                      <span className="text-sm font-extrabold text-navy-900">
+                        {lookupResult.german}
+                      </span>
+                      {lookupResult.article && (
+                        <ArticleBadge article={lookupResult.article} />
+                      )}
+                      {lookupResult.pronunciation && (
+                        <span className="text-xs font-mono text-slate-500">
+                          {lookupResult.pronunciation}
+                        </span>
+                      )}
+                    </div>
+                    <p
+                      className={`text-xs sm:text-sm ${
+                        lookupResult.found
+                          ? 'font-bold text-sky-800'
+                          : 'text-slate-600'
+                      }`}
+                    >
+                      {lookupResult.vietnamese}
                     </p>
-                    {showTranslation && activePassage.translationVi[idx] && (
-                      <p className="text-xs sm:text-sm text-sky-800 bg-sky-50/90 px-3.5 py-2 rounded-xl border border-sky-200/60 whitespace-pre-line">
-                        {activePassage.translationVi[idx]}
+                    {lookupResult.plural && (
+                      <p className="text-[11px] text-slate-600">
+                        Số nhiều: <strong>{lookupResult.plural}</strong>
                       </p>
                     )}
                   </div>
-                ))}
+                  <div className="flex items-center gap-1.5 shrink-0">
+                    <AudioButton text={lookupResult.german} size="sm" />
+                    <button
+                      type="button"
+                      onClick={() => setLookupResult(null)}
+                      className="p-1.5 rounded-lg hover:bg-amber-200/70 text-amber-900"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                <div className="px-3.5 py-2 rounded-xl bg-sky-50/70 border border-sky-200/60 text-xs text-sky-900 flex items-center gap-2">
+                  <Languages className="w-4 h-4 text-sky-600 shrink-0" />
+                  <span>
+                    Mẹo: <strong>Bấm trực tiếp vào bất kỳ từ tiếng Đức nào</strong> trong bài đọc bên dưới để tra nghĩa & nghe phát âm ngay lập tức!
+                  </span>
+                </div>
+              )}
+
+              {/* Passage Paragraphs with Clickable Words & Per-Paragraph Translation */}
+              <div className="space-y-4 p-5 rounded-2xl bg-slate-50/90 border border-slate-200/80">
+                {activePassage.contentDe.map((para, idx) => {
+                  const isParaTranslated = showTranslation || Boolean(revealedParagraphs[idx]);
+                  const tokens = para.split(/(\s+)/);
+
+                  return (
+                    <div key={idx} className="space-y-2 pb-3 last:pb-0 border-b last:border-b-0 border-slate-200/70">
+                      <div className="flex items-start justify-between gap-3">
+                        <p className="text-sm sm:text-base text-slate-800 leading-relaxed font-medium">
+                          {tokens.map((tok, tIdx) => {
+                            if (/^\s+$/.test(tok)) return tok;
+                            return (
+                              <span
+                                key={tIdx}
+                                onClick={() =>
+                                  setLookupResult(
+                                    lookupGermanToken(tok, activePassage.newWords)
+                                  )
+                                }
+                                title="Bấm để tra nghĩa từ này"
+                                className="hover:bg-amber-200/80 hover:text-navy-950 rounded px-0.5 cursor-pointer transition-colors"
+                              >
+                                {tok}
+                              </span>
+                            );
+                          })}
+                        </p>
+
+                        {activePassage.translationVi[idx] && (
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setRevealedParagraphs((prev) => ({
+                                ...prev,
+                                [idx]: !prev[idx],
+                              }))
+                            }
+                            title="Dịch riêng đoạn này"
+                            className={`shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-bold border transition-colors inline-flex items-center gap-1 ${
+                              isParaTranslated
+                                ? 'bg-sky-600 text-white border-sky-600'
+                                : 'bg-white text-sky-700 border-sky-200 hover:bg-sky-50'
+                            }`}
+                          >
+                            <Languages className="w-3 h-3" />
+                            <span>{isParaTranslated ? 'Ẩn dịch' : 'Dịch'}</span>
+                          </button>
+                        )}
+                      </div>
+
+                      {isParaTranslated && activePassage.translationVi[idx] && (
+                        <p className="text-xs sm:text-sm text-sky-900 bg-sky-50/90 px-3.5 py-2 rounded-xl border border-sky-200/60 whitespace-pre-line">
+                          {activePassage.translationVi[idx]}
+                        </p>
+                      )}
+                    </div>
+                  );
+                })}
               </div>
 
               {/* Glossary / New Words */}

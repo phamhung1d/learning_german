@@ -1,0 +1,650 @@
+[
+  {
+    "id": "speak-a1-01",
+    "level": "A1",
+    "topic": "Vorstellung",
+    "title": "Tự giới thiệu bản thân (Vorstellung)",
+    "description": "Luyện nói các câu chào hỏi, giới thiệu tên, quê quán, nơi ở, nghề nghiệp và ngôn ngữ trong tình huống làm quen lần đầu.",
+    "lines": [
+      {
+        "id": "sp-a1-01-1",
+        "contextSpeakerPromptDe": "Guten Tag! Wie heißen Sie und woher kommen Sie?",
+        "contextSpeakerPromptVi": "Xin chào! Bạn tên là gì và bạn đến từ đâu?",
+        "de": "Guten Tag! Ich heiße Minh und ich komme aus Vietnam.",
+        "ipa": "/ˈɡuːtn̩ taːk | ɪç ˈhaɪ̯sə mɪn ʊnt ɪç ˈkɔmə aʊ̯s vi̯ɛtˈnam/",
+        "vi": "Xin chào! Tôi tên là Minh và tôi đến từ Việt Nam.",
+        "tip": "Chú ý âm 'ch' trong 'ich' đọc nhẹ bằng mặt lưỡi (Ich-Laut /ç/, gần như 'h' nhẹ bật hơi), và 'ei' trong 'heiße' đọc là /aɪ̯/ ('hai-xơ')."
+      },
+      {
+        "id": "sp-a1-01-2",
+        "contextSpeakerPromptDe": "Wo wohnen Sie jetzt in Deutschland?",
+        "contextSpeakerPromptVi": "Bây giờ bạn đang sống ở đâu tại Đức?",
+        "de": "Ich wohne seit drei Monaten in München.",
+        "ipa": "/ɪç ˈvoːnə zaɪ̯t dʁaɪ̯ ˈmoːnatn̩ ɪn ˈmʏnçn̩/",
+        "vi": "Tôi đã sống ở Munich được ba tháng rồi.",
+        "tip": "Chữ 'w' trong 'wohne' đọc như /v/ tiếng Việt, 's' đứng trước nguyên âm trong 'seit' đọc là /z/, và 'ü' trong 'München' chu môi tròn như chữ 'u' nhưng đọc âm 'i'."
+      },
+      {
+        "id": "sp-a1-01-3",
+        "contextSpeakerPromptDe": "Was machen Sie beruflich oder studieren Sie?",
+        "contextSpeakerPromptVi": "Bạn làm nghề gì hay bạn đang đi học đại học?",
+        "de": "Ich studiere Informatik und arbeite Teilzeit im Café.",
+        "ipa": "/ɪç ʃtuˈdiːʁə ɪnfɔʁˈmaːtɪk ʊnt ˈaʁbaɪ̯tə ˈtaɪ̯lt͡saɪ̯t ɪm kaˈfeː/",
+        "vi": "Tôi học ngành Công nghệ thông tin và làm bán thời gian ở quán cà phê.",
+        "tip": "Tổ hợp 'st' ở đầu từ 'studiere' đọc là /ʃt/ ('sờ-tu-đi-rơ'). Chữ 'z' trong 'Teilzeit' luôn đọc là /ts/ ('t-xai-t')."
+      },
+      {
+        "id": "sp-a1-01-4",
+        "contextSpeakerPromptDe": "Welche Sprachen sprechen Sie?",
+        "contextSpeakerPromptVi": "Bạn nói được những ngôn ngữ nào?",
+        "de": "Ich spreche Vietnamesisch, Englisch und ein bisschen Deutsch.",
+        "ipa": "/ɪç ˈʃpʁɛçə vi̯ɛtnaˈmeːzɪʃ | ˈɛŋlɪʃ ʊnt aɪ̯n ˈbɪsçən dɔʏ̯t͡ʃ/",
+        "vi": "Tôi nói tiếng Việt, tiếng Anh và một chút tiếng Đức.",
+        "tip": "Tổ hợp 'sp' ở đầu từ 'spreche' đọc là /ʃp/, và 'eu' trong 'Deutsch' đọc là /ɔʏ̯/ ('đoi-ch')."
+      },
+      {
+        "id": "sp-a1-01-5",
+        "contextSpeakerPromptDe": "Freut mich, Sie kennenzulernen! Haben Sie Hobbys?",
+        "contextSpeakerPromptVi": "Rất vui được làm quen với bạn! Bạn có sở thích gì không?",
+        "de": "Freut mich auch! In meiner Freizeit höre ich gern Musik und koche.",
+        "ipa": "/fʁɔʏ̯t mɪç aʊ̯x | ɪn ˈmaɪ̯nɐ ˈfʁaɪ̯t͡saɪ̯t ˈhøːʁə ɪç ɡɛʁn muˈziːk ʊnt ˈkɔxə/",
+        "vi": "Tôi cũng rất vui! Trong thời gian rảnh tôi thích nghe nhạc và nấu ăn.",
+        "tip": "Phân biệt hai âm 'ch': trong 'mich' là Ich-Laut (/ç/ nhẹ), còn trong 'auch' và 'koche' (sau a, o, u) là Ach-Laut (/x/ khàn ở cuống họng). Chữ 'ö' trong 'höre' chu môi đọc 'ê'."
+      }
+    ]
+  },
+  {
+    "id": "speak-a1-02",
+    "level": "A1",
+    "topic": "Im Restaurant & Café",
+    "title": "Gọi món ở nhà hàng & quán cà phê (Im Restaurant & Café)",
+    "description": "Thực hành đặt bàn, gọi đồ ăn thức uống lịch sự với 'möchte' và yêu cầu thanh toán tại quán ăn Đức.",
+    "lines": [
+      {
+        "id": "sp-a1-02-1",
+        "contextSpeakerPromptDe": "Hallo! Haben Sie einen Tisch reserviert?",
+        "contextSpeakerPromptVi": "Xin chào! Bạn đã đặt bàn trước chưa?",
+        "de": "Nein, leider nicht. Haben Sie noch einen Tisch für zwei Personen?",
+        "ipa": "/naɪ̯n | ˈlaɪ̯dɐ nɪçt | ˈhaːbn̩ ziː nɔx ˈaɪ̯nən tɪʃ fyːɐ̯ t͡svaɪ̯ pɛʁˈzoːnən/",
+        "vi": "Không, tiếc là chưa. Quán còn bàn cho hai người không ạ?",
+        "tip": "Lên giọng ở cuối câu hỏi Yes/No ('Personen?'). Chú ý âm 'sch' trong 'Tisch' chu môi rõ (/ʃ/) và 'z' trong 'zwei' đọc /ts/."
+      },
+      {
+        "id": "sp-a1-02-2",
+        "contextSpeakerPromptDe": "Hier ist die Speisekarte. Was möchten Sie gern trinken?",
+        "contextSpeakerPromptVi": "Đây là thực đơn ạ. Bạn muốn uống gì?",
+        "de": "Ich möchte bitte eine Apfelschorle und einen Kaffee mit Milch.",
+        "ipa": "/ɪç ˈmœçtə ˈbɪtə ˈaɪ̯nə ˈap͡fl̩ˌʃɔʁlə ʊnt ˈaɪ̯nən ˈkafe mɪt mɪlç/",
+        "vi": "Làm ơn cho tôi một ly nước táo có ga và một ly cà phê sữa.",
+        "tip": "Âm 'ö' ngắn trong 'möchte' phát âm gọn, tròn môi. Cụm 'pf' trong 'Apfelschorle' khép môi bật cả hai âm /p/ và /f/ nhanh."
+      },
+      {
+        "id": "sp-a1-02-3",
+        "contextSpeakerPromptDe": "Und was darf ich Ihnen zu essen bringen?",
+        "contextSpeakerPromptVi": "Và tôi có thể mang đồ ăn gì cho bạn?",
+        "de": "Für mich bitte die Gemüsesuppe und ein Käsebrot.",
+        "ipa": "/fyːɐ̯ mɪç ˈbɪtə diː ɡəˈmyːzəˌzʊpə ʊnt aɪ̯n ˈkɛːzəˌbʁoːt/",
+        "vi": "Cho tôi món súp rau củ và một lát bánh mì phô mai nhé.",
+        "tip": "Chú ý nguyên âm dài 'ü' trong 'Gemüse' (/yː/) và 'ä' dài trong 'Käse' (/ɛː/ đọc giống 'e' kéo dài). Chữ 's' giữa hai nguyên âm đọc là /z/."
+      },
+      {
+        "id": "sp-a1-02-4",
+        "contextSpeakerPromptDe": "Hat es Ihnen geschmeckt? Möchten Sie noch ein Dessert?",
+        "contextSpeakerPromptVi": "Món ăn có hợp khẩu vị bạn không? Bạn có muốn dùng thêm tráng miệng không?",
+        "de": "Es war sehr lecker, danke! Aber ich bin schon satt.",
+        "ipa": "/ɛs vaːɐ̯ zeːɐ̯ ˈlɛkɐ | ˈdaŋkə | ˈaːbɐ ɪç bɪn ʃoːn zat/",
+        "vi": "Món ăn rất ngon, cảm ơn! Nhưng tôi no rồi ạ.",
+        "tip": "Chữ 'r' ở cuối từ 'war', 'sehr', 'lecker', 'aber' thường đọc nhẹ thành âm nguyên âm /ɐ/ (giống 'ơ' ngắn), không rung mạnh."
+      },
+      {
+        "id": "sp-a1-02-5",
+        "contextSpeakerPromptDe": "Zahlen Sie zusammen oder getrennt?",
+        "contextSpeakerPromptVi": "Các bạn thanh toán chung hay tách riêng?",
+        "de": "Wir zahlen zusammen, bitte. Kann ich mit Karte bezahlen?",
+        "ipa": "/viːɐ̯ ˈt͡saːlən t͡suˈzamən | ˈbɪtə | kan ɪç mɪt ˈkaʁtə bəˈt͡saːlən/",
+        "vi": "Làm ơn cho chúng tôi thanh toán chung. Tôi có thể trả bằng thẻ không?",
+        "tip": "Chữ 'h' trong 'zahlen' và 'bezahlen' là 'h' câm, chỉ có tác dụng kéo dài nguyên âm 'a' phía trước (/t͡saːlən/)."
+      }
+    ]
+  },
+  {
+    "id": "speak-a1-03",
+    "level": "A1",
+    "topic": "Einkaufen",
+    "title": "Mua sắm & Hỏi giá cả (Einkaufen)",
+    "description": "Giao tiếp tại siêu thị, tiệm bánh và cửa hàng quần áo: hỏi vị trí hàng, hỏi giá, hỏi size và cảm ơn.",
+    "lines": [
+      {
+        "id": "sp-a1-03-1",
+        "contextSpeakerPromptDe": "Guten Morgen! Wie kann ich Ihnen helfen?",
+        "contextSpeakerPromptVi": "Chào buổi sáng! Tôi có thể giúp gì cho bạn?",
+        "de": "Entschuldigung, wo finde ich hier frisches Obst und Gemüse?",
+        "ipa": "/ɛntˈʃʊldɪɡʊŋ | voː ˈfɪndə ɪç hiːɐ̯ ˈfʁɪʃəs oːpst ʊnt ɡəˈmyːzə/",
+        "vi": "Xin lỗi, tôi có thể tìm trái cây và rau củ tươi ở đâu trong này ạ?",
+        "tip": "Nhấn trọng âm vào âm tiết thứ hai của 'Ent-SCHUL-di-gung', đuôi '-ng' đọc mũi gọn (/ŋ/), không bật âm 'g' ở cuối."
+      },
+      {
+        "id": "sp-a1-03-2",
+        "contextSpeakerPromptDe": "Möchten Sie diese Jacke anprobieren?",
+        "contextSpeakerPromptVi": "Bạn có muốn mặc thử chiếc áo khoác này không?",
+        "de": "Ja, gern! Aber sie ist mir zu klein. Haben Sie Größe M?",
+        "ipa": "/jaː | ɡɛʁn | ˈaːbɐ ziː ɪst miːɐ̯ t͡suː klaɪ̯n | ˈhaːbn̩ ziː ˈɡʁøːsə ɛm/",
+        "vi": "Vâng, rất sẵn lòng! Nhưng nó hơi chật với tôi. Cửa hàng có cỡ M không?",
+        "tip": "Chữ 'ß' trong 'Größe' đọc là /s/ vô thanh (không rung), đi sau nguyên âm dài 'ö' (/øː/)."
+      },
+      {
+        "id": "sp-a1-03-3",
+        "contextSpeakerPromptDe": "Ja, wir haben Größe M in Blau und Schwarz.",
+        "contextSpeakerPromptVi": "Có ạ, chúng tôi có cỡ M màu xanh dương và màu đen.",
+        "de": "Wie viel kostet die blaue Jacke?",
+        "ipa": "/viː fiːl ˈkɔstət diː ˈblaʊ̯ə ˈjakə/",
+        "vi": "Chiếc áo khoác màu xanh dương giá bao nhiêu ạ?",
+        "tip": "Chữ 'v' trong 'viel' đọc là /f/ (giống chữ 'ph' tiếng Việt), và 'ie' đọc là /iː/ kéo dài. Câu hỏi có từ để hỏi (W-Frage) xuống giọng ở cuối câu."
+      },
+      {
+        "id": "sp-a1-03-4",
+        "contextSpeakerPromptDe": "Die Jacke kostet heute im Angebot nur 39 Euro.",
+        "contextSpeakerPromptVi": "Chiếc áo khoác hôm nay đang giảm giá chỉ còn 39 Euro.",
+        "de": "Das ist wirklich günstig! Ich nehme sie.",
+        "ipa": "/das ɪst ˈvɪʁklɪç ˈɡʏnstɪç | ɪç ˈneːmə ziː/",
+        "vi": "Giá thực sự rất hời! Tôi lấy chiếc này.",
+        "tip": "Đuôi '-ig' ở cuối từ 'günstig' trong tiếng Đức chuẩn được đọc giống '-ich' (/ɪç/). Chữ 'h' trong 'nehme' làm kéo dài âm 'e'."
+      },
+      {
+        "id": "sp-a1-03-5",
+        "contextSpeakerPromptDe": "Brauchen Sie eine Tüte oder einen Kassenbon?",
+        "contextSpeakerPromptVi": "Bạn có cần túi đựng hay hóa đơn không?",
+        "de": "Nein, danke, ich habe eine Tasche dabei. Den Kassenbon bitte schon.",
+        "ipa": "/naɪ̯n | ˈdaŋkə | ɪç ˈhaːbə ˈaɪ̯nə ˈtaʃə daˈbaɪ̯ | deːn ˈkasn̩ˌbɔŋ ˈbɪtə ʃoːn/",
+        "vi": "Không, cảm ơn, tôi có mang theo túi rồi. Nhưng cho tôi xin hóa đơn nhé.",
+        "tip": "Chữ 'o' trong 'schon' đọc dài và tròn môi (/ʃoːn/), khác với 'schön' (/ʃøːn/)."
+      }
+    ]
+  },
+  {
+    "id": "speak-a1-04",
+    "level": "A1",
+    "topic": "Unterwegs & Bahnhof",
+    "title": "Hỏi đường & Đi tàu xe (Unterwegs & Bahnhof)",
+    "description": "Luyện hỏi đường đến ga tàu, mua vé, hỏi sân ga (Gleis) và giờ khởi hành khi di chuyển bằng phương tiện công cộng.",
+    "lines": [
+      {
+        "id": "sp-a1-04-1",
+        "contextSpeakerPromptDe": "Ja bitte? Suchen Sie etwas Bestimmtes?",
+        "contextSpeakerPromptVi": "Vâng ạ? Bạn đang tìm địa điểm nào đó phải không?",
+        "de": "Entschuldigung, wie komme ich von hier zum Hauptbahnhof?",
+        "ipa": "/ɛntˈʃʊldɪɡʊŋ | viː ˈkɔmə ɪç fɔn hiːɐ̯ t͡sʊm ˈhaʊ̯ptbaːnˌhoːf/",
+        "vi": "Xin lỗi, từ đây tôi đi đến nhà ga trung tâm bằng cách nào ạ?",
+        "tip": "Từ ghép 'Hauptbahnhof' nhấn trọng âm ở phần đầu 'HAUPT-'. Chữ 'v' trong 'von' đọc là /f/."
+      },
+      {
+        "id": "sp-a1-04-2",
+        "contextSpeakerPromptDe": "Gehen Sie geradeaus und dann an der Ampel links.",
+        "contextSpeakerPromptVi": "Bạn đi thẳng rồi rẽ trái ở đèn giao thông nhé.",
+        "de": "Ist es weit zu Fuß oder soll ich die U-Bahn nehmen?",
+        "ipa": "/ɪst ɛs vaɪ̯t t͡suː fuːs ˈoːdɐ zɔl ɪç diː ˈuːbaːn ˈneːmən/",
+        "vi": "Đi bộ có xa không hay tôi nên đi tàu điện ngầm?",
+        "tip": "Chữ 'ß' trong 'Fuß' đi sau nguyên âm 'u' dài (/fuːs/). Chữ 'z' trong 'zu' bật rõ âm /ts/."
+      },
+      {
+        "id": "sp-a1-04-3",
+        "contextSpeakerPromptDe": "Guten Tag am Fahrkartenschalter! Wohin möchten Sie fahren?",
+        "contextSpeakerPromptVi": "Xin chào tại quầy bán vé! Bạn muốn đi đâu?",
+        "de": "Ich brauche eine Fahrkarte nach Hamburg, hin und zurück.",
+        "ipa": "/ɪç ˈbʁaʊ̯xə ˈaɪ̯nə ˈfaːɐ̯ˌkaʁtə naːx ˈhambʊʁk | hɪn ʊnt t͡suˈʁʏk/",
+        "vi": "Tôi cần một vé tàu đi Hamburg, loại khứ hồi.",
+        "tip": "Âm 'ch' trong 'brauche' và 'nach' là Ach-Laut (/x/) vì đứng sau 'au' và 'a'. Chữ 'g' ở cuối 'Hamburg' đọc vô thanh hóa thành /k/."
+      },
+      {
+        "id": "sp-a1-04-4",
+        "contextSpeakerPromptDe": "Der nächste ICE fährt um 14:15 Uhr ab.",
+        "contextSpeakerPromptVi": "Chuyến tàu ICE tiếp theo khởi hành lúc 14 giờ 15.",
+        "de": "Von welchem Gleis fährt der Zug ab und muss ich umsteigen?",
+        "ipa": "/fɔn ˈvɛlçəm ɡlaɪ̯s fɛːɐ̯t deːɐ̯ t͡suːk ap ʊnt mʊs ɪç ˈʊmˌʃtaɪ̯ɡn̩/",
+        "vi": "Tàu chạy từ sân ga nào và tôi có phải đổi tàu không?",
+        "tip": "Động từ tách 'umsteigen' nhấn mạnh vào tiền tố 'UM-'. Chữ 'g' ở cuối 'Zug' đọc thành /k/ (/t͡suːk/)."
+      },
+      {
+        "id": "sp-a1-04-5",
+        "contextSpeakerPromptDe": "Auf Gleis sieben, und der Zug fährt direkt ohne Umstieg.",
+        "contextSpeakerPromptVi": "Ở sân ga số 7, và tàu chạy thẳng không cần đổi chuyến.",
+        "de": "Super, vielen Dank für die schnelle Hilfe!",
+        "ipa": "/ˈzuːpɐ | ˈfiːlən daŋk fyːɐ̯ diː ˈʃnɛlə ˈhɪlfə/",
+        "vi": "Tuyệt quá, cảm ơn rất nhiều vì sự giúp đỡ nhanh chóng!",
+        "tip": "Chữ 's' đầu từ 'Super' đọc thành /z/ ('zu-pơ'). Đừng quên đọc rõ âm /ʃ/ trong 'schnelle'."
+      }
+    ]
+  },
+  {
+    "id": "speak-a1-05",
+    "level": "A1",
+    "topic": "Endlich Freizeit!",
+    "title": "Hẹn gặp bạn bè cuối tuần (Endlich Freizeit!)",
+    "description": "Đề xuất kế hoạch đi chơi cuối tuần, hỏi lịch rảnh, thống nhất thời gian và địa điểm gặp gỡ.",
+    "lines": [
+      {
+        "id": "sp-a1-05-1",
+        "contextSpeakerPromptDe": "Hey! Hast du am Wochenende schon etwas vor?",
+        "contextSpeakerPromptVi": "Này! Cuối tuần này cậu đã có dự định gì chưa?",
+        "de": "Am Samstag habe ich frei. Wollen wir zusammen ins Kino gehen?",
+        "ipa": "/am ˈzamstaːk ˈhaːbə ɪç fʁaɪ̯ | ˈvɔlən viːɐ̯ t͡suˈzamən ɪns ˈkiːno ˈɡeːən/",
+        "vi": "Thứ Bảy tớ rảnh. Chúng mình cùng đi xem phim nhé?",
+        "tip": "Chữ 's' trong 'Samstag' đọc là /z/, chữ 'g' cuối đọc vô thanh thành /k/. Câu đề nghị 'Wollen wir...?' lên giọng nhẹ ở cuối."
+      },
+      {
+        "id": "sp-a1-05-2",
+        "contextSpeakerPromptDe": "Gute Idee! Welchen Film möchtest du sehen?",
+        "contextSpeakerPromptVi": "Ý hay đấy! Cậu muốn xem bộ phim nào?",
+        "de": "Es gibt eine neue Komödie. Sie fängt um 19 Uhr an.",
+        "ipa": "/ɛs ɡiːpt ˈaɪ̯nə ˈnɔʏ̯ə koˈmøːdi̯ə | ziː fɛŋt ʊm ˈnɔʏ̯nt͡seːn uːɐ̯ an/",
+        "vi": "Có một bộ phim hài mới. Phim bắt đầu lúc 19 giờ.",
+        "tip": "Tổ hợp 'eu' trong 'neue' và 'neunzehn' đọc là /ɔʏ̯/ ('noi-ơ'). Chú ý 'ä' trong 'fängt' đọc ngắn gọn như 'e' (/fɛŋt/)."
+      },
+      {
+        "id": "sp-a1-05-3",
+        "contextSpeakerPromptDe": "19 Uhr passt perfekt! Wo sollen wir uns treffen?",
+        "contextSpeakerPromptVi": "19 giờ quá chuẩn luôn! Chúng mình gặp nhau ở đâu nhỉ?",
+        "de": "Lass uns um halb sieben vor dem Kino treffen.",
+        "ipa": "/las ʊns ʊm halp ˈziːbn̩ foːɐ̯ deːm ˈkiːno ˈtʁɛfn̩/",
+        "vi": "Chúng mình gặp nhau lúc 6 giờ rưỡi trước rạp chiếu phim nhé.",
+        "tip": "Trong tiếng Đức 'halb sieben' là 6 giờ rưỡi (nửa đường đến 7 giờ). Chữ 'b' cuối từ 'halb' đọc vô thanh thành /p/."
+      },
+      {
+        "id": "sp-a1-05-4",
+        "contextSpeakerPromptDe": "Sollen wir vor dem Film noch etwas essen?",
+        "contextSpeakerPromptVi": "Trước khi xem phim chúng mình ăn gì đó nhé?",
+        "de": "Ja, sehr gern! Neben dem Kino gibt es eine tolle Pizzeria.",
+        "ipa": "/jaː | zeːɐ̯ ɡɛʁn | ˈneːbn̩ deːm ˈkiːno ɡiːpt ɛs ˈaɪ̯nə ˈtɔlə pɪt͡səˈʁiːa/",
+        "vi": "Ừ, thích quá! Bên cạnh rạp chiếu phim có một quán pizza rất ngon.",
+        "tip": "Chữ 'b' trong 'gibt' đứng trước 't' đọc thành /p/ (/ɡiːpt/). Nhấn mạnh từ 'tolle' để thể hiện sự hào hứng."
+      },
+      {
+        "id": "sp-a1-05-5",
+        "contextSpeakerPromptDe": "Alles klar, ich reserviere die Tickets online. Bis Samstag!",
+        "contextSpeakerPromptVi": "Rõ rồi, tớ sẽ đặt vé online. Hẹn gặp thứ Bảy nhé!",
+        "de": "Danke dir! Ich freue mich schon. Bis Samstag!",
+        "ipa": "/ˈdaŋkə diːɐ̯ | ɪç ˈfʁɔʏ̯ə mɪç ʃoːn | bɪs ˈzamstaːk/",
+        "vi": "Cảm ơn cậu nhé! Tớ mong đến hôm đó quá. Hẹn gặp thứ Bảy!",
+        "tip": "Cụm 'Ich freue mich' có âm 'eu' (/ɔʏ̯/) nối mượt sang 'mich' (/mɪç/). Đọc tự nhiên, thân mật."
+      }
+    ]
+  },
+  {
+    "id": "speak-a1-06",
+    "level": "A1",
+    "topic": "Alles Gute!",
+    "title": "Chúc mừng & Tặng quà (Alles Gute!)",
+    "description": "Biết cách chúc mừng sinh nhật, tặng quà, khen ngợi và cảm ơn ấm áp trong các buổi tiệc cùng bạn bè người Đức.",
+    "lines": [
+      {
+        "id": "sp-a1-06-1",
+        "contextSpeakerPromptDe": "Hallo! Schön, dass du zu meiner Geburtstagsparty gekommen bist!",
+        "contextSpeakerPromptVi": "Chào cậu! Vui quá vì cậu đã đến dự tiệc sinh nhật của tớ!",
+        "de": "Alles Gute zum Geburtstag! Ich wünsche dir viel Glück und Gesundheit.",
+        "ipa": "/ˈaləs ˈɡuːtə t͡sʊm ɡəˈbʊʁt͡staːk | ɪç ˈvʏnʃə diːɐ̯ fiːl ɡlʏk ʊnt ɡəˈzʊnthaɪ̯t/",
+        "vi": "Chúc mừng sinh nhật! Tớ chúc cậu thật nhiều may mắn và sức khỏe.",
+        "tip": "Chú ý hai âm 'ü' ngắn trong 'wünsche' và 'Glück' (/ʏ/), không kéo dài mà bật gọn với môi tròn."
+      },
+      {
+        "id": "sp-a1-06-2",
+        "contextSpeakerPromptDe": "Oh, vielen Dank! Kommst du rein?",
+        "contextSpeakerPromptVi": "Ồ, cảm ơn cậu nhiều lắm! Cậu vào nhà đi!",
+        "de": "Hier ist ein kleines Geschenk für dich. Ich hoffe, es gefällt dir.",
+        "ipa": "/hiːɐ̯ ɪst aɪ̯n ˈklaɪ̯nəs ɡəˈʃɛŋk fyːɐ̯ dɪç | ɪç ˈhɔfə | ɛs ɡəˈfɛlt diːɐ̯/",
+        "vi": "Đây là một món quà nhỏ tặng cậu. Tớ hy vọng cậu sẽ thích nó.",
+        "tip": "Trong 'Geschenk' nhấn âm tiết thứ hai '-SCHENK', âm cuối '-nk' đọc là /ŋk/."
+      },
+      {
+        "id": "sp-a1-06-3",
+        "contextSpeakerPromptDe": "Das ist ja ein wunderschönes Buch! Woher wusstest du, dass ich es mag?",
+        "contextSpeakerPromptVi": "Ôi, đây là một cuốn sách tuyệt đẹp! Sao cậu biết tớ thích nó vậy?",
+        "de": "Du hast letzte Woche davon erzählt, und ich habe es mir gemerkt.",
+        "ipa": "/duː hast ˈlɛt͡stə ˈvɔxə daˈfɔn ɛɐ̯ˈt͡sɛːlt | ʊnt ɪç ˈhaːbə ɛs miːɐ̯ ɡəˈmɛʁkt/",
+        "vi": "Tuần trước cậu có kể về nó, nên tớ đã ghi nhớ đấy.",
+        "tip": "Tổ hợp 'tz' trong 'letzte' đọc dứt khoát /ts/. Tiền tố 'er-' trong 'erzählt' không nhận trọng âm, đọc nhẹ thành /ɛɐ̯/."
+      },
+      {
+        "id": "sp-a1-06-4",
+        "contextSpeakerPromptDe": "Möchtest du ein Stück Geburtstagskuchen oder ein Glas Sekt?",
+        "contextSpeakerPromptVi": "Cậu có muốn một miếng bánh sinh nhật hay một ly rượu vang nổ không?",
+        "de": "Gern ein Stück Kuchen! Der sieht wirklich fantastisch aus.",
+        "ipa": "/ɡɛʁn aɪ̯n ʃtʏk ˈkuːxn̩ | deːɐ̯ ziːt ˈvɪʁklɪç fanˈtastɪʃ aʊ̯s/",
+        "vi": "Cho tớ một miếng bánh nhé! Trông nó thực sự tuyệt vời đấy.",
+        "tip": "Chữ 'h' trong 'sieht' câm, kéo dài âm 'ie' (/ziːt/). Âm 'ch' trong 'Kuchen' đọc khàn nhẹ /x/ sau 'u'."
+      },
+      {
+        "id": "sp-a1-06-5",
+        "contextSpeakerPromptDe": "Danke, dass du da bist! Lass uns auf das neue Lebensjahr anstoßen!",
+        "contextSpeakerPromptVi": "Cảm ơn vì cậu đã có mặt! Nào chúng ta cùng nâng ly chúc mừng tuổi mới!",
+        "de": "Zum Wohl! Auf dich und eine wunderbare Party!",
+        "ipa": "/t͡sʊm voːl | aʊ̯f dɪç ʊnt ˈaɪ̯nə ˈvʊndɐbaːʁə ˈpaːɐ̯ti/",
+        "vi": "Chúc sức khỏe! Nâng ly vì cậu và một bữa tiệc thật tuyệt vời!",
+        "tip": "Trong 'Wohl', chữ 'h' kéo dài âm 'o' (/voːl/). Đọc giọng tươi vui, rõ ràng khi cụng ly."
+      }
+    ]
+  },
+  {
+    "id": "speak-a2-01",
+    "level": "A2",
+    "topic": "Gute Besserung! – Arztbesuch",
+    "title": "Đi khám bác sĩ & Mua thuốc (Gute Besserung! – Arztbesuch)",
+    "description": "Mô tả triệu chứng bệnh, thời gian bị ốm, xin giấy nghỉ ốm (Krankschreibung) và hỏi cách dùng thuốc tại hiệu thuốc.",
+    "lines": [
+      {
+        "id": "sp-a2-01-1",
+        "contextSpeakerPromptDe": "Guten Tag! Was fehlt Ihnen denn heute?",
+        "contextSpeakerPromptVi": "Xin chào! Hôm nay bạn cảm thấy không khỏe ở đâu?",
+        "de": "Ich habe seit gestern starke Halsschmerzen, Husten und leichtes Fieber.",
+        "ipa": "/ɪç ˈhaːbə zaɪ̯t ˈɡɛstɐn ˈʃtaʁkə ˈhalsˌʃmɛʁt͡sn̩ | ˈhuːstn̩ ʊnt ˈlaɪ̯çtəs ˈfiːbɐ/",
+        "vi": "Từ hôm qua tôi bị đau họng nặng, ho và sốt nhẹ.",
+        "tip": "Từ ghép 'Halsschmerzen' nối âm /s/ và /ʃ/ khá sát nhau, hãy tách nhẹ 'Hals-schmerzen' để phát âm rõ ràng."
+      },
+      {
+        "id": "sp-a2-01-2",
+        "contextSpeakerPromptDe": "Haben Sie schon Medikamente genommen oder haben Sie Allergien?",
+        "contextSpeakerPromptVi": "Bạn đã uống thuốc gì chưa hay bạn có bị dị ứng gì không?",
+        "de": "Nein, ich habe noch nichts genommen und ich habe keine Allergien.",
+        "ipa": "/naɪ̯n | ɪç ˈhaːbə nɔx nɪçt͡s ɡəˈnɔmən ʊnt ɪç ˈhaːbə ˈkaɪ̯nə alɛʁˈɡiːən/",
+        "vi": "Chưa ạ, tôi chưa uống gì cả và tôi không bị dị ứng thuốc nào.",
+        "tip": "Nhấn trọng âm vào âm tiết cuối '-GI-' trong 'Allergien' (/alɛʁˈɡiːən/). Đọc rõ cụm phụ âm '-chts' trong 'nichts'."
+      },
+      {
+        "id": "sp-a2-01-3",
+        "contextSpeakerPromptDe": "Es ist eine starke Erkältung. Sie sollten drei Tage im Bett bleiben.",
+        "contextSpeakerPromptVi": "Bạn bị cảm lạnh khá nặng. Bạn nên nghỉ ngơi trên giường ba ngày.",
+        "de": "Könnten Sie mir bitte eine Krankschreibung für meinen Arbeitgeber ausstellen?",
+        "ipa": "/ˈkœntn̩ ziː miːɐ̯ ˈbɪtə ˈaɪ̯nə ˈkʁaŋkˌʃʁaɪ̯bʊŋ fyːɐ̯ ˈmaɪ̯nən ˈaʁbaɪ̯tˌɡeːbɐ ˈaʊ̯sˌʃtɛlən/",
+        "vi": "Bác sĩ có thể cấp cho tôi giấy chứng nhận nghỉ ốm để nộp cho công ty được không ạ?",
+        "tip": "Dùng Konjunktiv II 'Könnten Sie...' nghe rất lịch sự. Nhấn âm đầu của các từ ghép 'KRANK-schreibung' và 'AR-beit-geber'."
+      },
+      {
+        "id": "sp-a2-01-4",
+        "contextSpeakerPromptDe": "In der Apotheke: Hier sind Ihre Tabletten gegen die Schmerzen.",
+        "contextSpeakerPromptVi": "Tại hiệu thuốc: Đây là thuốc viên giảm đau của bạn.",
+        "de": "Wie oft am Tag muss ich die Tabletten einnehmen? Vor oder nach dem Essen?",
+        "ipa": "/viː ɔft am taːk mʊs ɪç diː taˈblɛtn̩ ˈaɪ̯nˌneːmən | foːɐ̯ ˈoːdɐ naːx deːm ˈɛsn̩/",
+        "vi": "Mỗi ngày tôi phải uống thuốc này mấy lần ạ? Uống trước hay sau bữa ăn?",
+        "tip": "Ngắt nhịp nhẹ ở câu hỏi thứ hai, lên giọng ở 'Vor' và xuống giọng ở 'nach dem Essen' theo ngữ điệu câu hỏi lựa chọn."
+      },
+      {
+        "id": "sp-a2-01-5",
+        "contextSpeakerPromptDe": "Dreimal täglich eine Tablette nach dem Essen. Gute Besserung!",
+        "contextSpeakerPromptVi": "Mỗi ngày ba lần, mỗi lần một viên sau bữa ăn. Chúc bạn mau khỏe!",
+        "de": "Vielen Dank für die Beratung! Ich trinke auch viel warmen Tee.",
+        "ipa": "/ˈfiːlən daŋk fyːɐ̯ diː bəˈʁaːtʊŋ | ɪç ˈtʁɪŋkə aʊ̯x fiːl ˈvaʁmən teː/",
+        "vi": "Cảm ơn rất nhiều vì lời tư vấn! Tôi cũng sẽ uống nhiều trà ấm.",
+        "tip": "Âm 'r' trong 'Beratung' và 'trinke' có thể đọc nhẹ ở cuống họng (/ʁ/). Đuôi '-ung' đọc mũi /ʊŋ/."
+      }
+    ]
+  },
+  {
+    "id": "speak-a2-02",
+    "level": "A2",
+    "topic": "Im Hotel – Rezeption",
+    "title": "Đặt phòng & Nhận phòng khách sạn (Im Hotel – Rezeption)",
+    "description": "Giao tiếp tại quầy lễ tân khách sạn: làm thủ tục nhận phòng, hỏi giờ ăn sáng, mật khẩu Wi-Fi và báo sự cố phòng.",
+    "lines": [
+      {
+        "id": "sp-a2-02-1",
+        "contextSpeakerPromptDe": "Guten Abend und herzlich willkommen im Hotel Sonne! Wie kann ich Ihnen helfen?",
+        "contextSpeakerPromptVi": "Chào buổi tối và chào mừng đến khách sạn Sonne! Tôi có thể giúp gì cho bạn?",
+        "de": "Guten Abend! Ich habe ein Einzelzimmer für drei Nächte auf den Namen Nguyen reserviert.",
+        "ipa": "/ˈɡuːtn̩ ˈaːbn̩t | ɪç ˈhaːbə aɪ̯n ˈaɪ̯nt͡sl̩ˌt͡sɪmɐ fyːɐ̯ dʁaɪ̯ ˈnɛçtə aʊ̯f deːn ˈnaːmən ŋwiˈɛn ʁezɛʁˈviːɐ̯t/",
+        "vi": "Chào buổi tối! Tôi đã đặt một phòng đơn cho ba đêm dưới tên Nguyễn.",
+        "tip": "Tất cả động từ đuôi '-ieren' như 'reserviert' đều nhấn trọng âm ở âm tiết '-VIERT'. Chú ý đọc rõ 'ä' ngắn trong 'Nächte'."
+      },
+      {
+        "id": "sp-a2-02-2",
+        "contextSpeakerPromptDe": "Ja, ich sehe Ihre Buchung. Darf ich bitte Ihren Ausweis sehen?",
+        "contextSpeakerPromptVi": "Vâng, tôi thấy đơn đặt phòng của bạn rồi. Cho tôi xem giấy tờ tùy thân được không ạ?",
+        "de": "Natürlich, hier ist mein Reisepass. Ist das Frühstück im Preis inbegriffen?",
+        "ipa": "/naˈtyːɐ̯lɪç | hiːɐ̯ ɪst maɪ̯n ˈʁaɪ̯zəˌpas | ɪst das ˈfʁyːʃtʏk ɪm pʁaɪ̯s ˈɪnbəˌɡʁɪfn̩/",
+        "vi": "Tất nhiên rồi, đây là hộ chiếu của tôi. Bữa sáng đã bao gồm trong giá phòng chưa ạ?",
+        "tip": "Từ 'Frühstück' có cả 'ü' dài (/fʁyː/) ở âm đầu và 'ü' ngắn (/ʃtʏk/) ở âm sau — đây là từ rất tốt để luyện Umlaut."
+      },
+      {
+        "id": "sp-a2-02-3",
+        "contextSpeakerPromptDe": "Ja, das Frühstücksbuffet ist von 7 bis 10 Uhr im Erdgeschoss.",
+        "contextSpeakerPromptVi": "Vâng, buffet sáng phục vụ từ 7 đến 10 giờ ở tầng trệt ạ.",
+        "de": "Wunderbar! Könnten Sie mir noch sagen, wie das WLAN-Passwort lautet?",
+        "ipa": "/ˈvʊndɐbaːɐ̯ | ˈkœntn̩ ziː miːɐ̯ nɔx ˈzaːɡn̩ | viː das ˈveːlan ˈpasvɔʁt ˈlaʊ̯tət/",
+        "vi": "Tuyệt vời! Bạn có thể cho tôi biết thêm mật khẩu Wi-Fi là gì không?",
+        "tip": "Trong tiếng Đức, 'WLAN' được đọc theo tên chữ cái tiếng Đức là 'Vê-lan' (/ˈveːlan/)."
+      },
+      {
+        "id": "sp-a2-02-4",
+        "contextSpeakerPromptDe": "Rezeption, guten Abend! Gibt es ein Problem in Zimmer 304?",
+        "contextSpeakerPromptVi": "Lễ tân xin nghe, chào buổi tối! Phòng 304 có vấn đề gì sao ạ?",
+        "de": "Entschuldigung, die Heizung funktioniert leider nicht und es ist ziemlich kalt.",
+        "ipa": "/ɛntˈʃʊldɪɡʊŋ | diː ˈhaɪ̯t͡sʊŋ fʊŋkt͡si̯oˈniːɐ̯t ˈlaɪ̯dɐ nɪçt ʊnt ɛs ɪst ˈt͡siːmlɪç kalt/",
+        "vi": "Xin lỗi, máy sưởi tiếc là không hoạt động và trong phòng khá lạnh.",
+        "tip": "Động từ 'funktioniert' nhấn trọng âm vào '-NIERT'. Chữ 'ie' trong 'ziemlich' đọc là /iː/ kéo dài."
+      },
+      {
+        "id": "sp-a2-02-5",
+        "contextSpeakerPromptDe": "Das tut mir sehr leid! Unser Techniker kommt sofort, oder möchten Sie ein anderes Zimmer?",
+        "contextSpeakerPromptVi": "Tôi rất xin lỗi! Kỹ thuật viên sẽ lên ngay, hay bạn muốn đổi sang phòng khác ạ?",
+        "de": "Wenn der Techniker das schnell reparieren kann, bleibe ich gern hier. Vielen Dank!",
+        "ipa": "/vɛn deːɐ̯ ˈtɛçnɪkɐ das ʃnɛl ʁepaˈʁiːʁən kan | ˈblaɪ̯bə ɪç ɡɛʁn hiːɐ̯ | ˈfiːlən daŋk/",
+        "vi": "Nếu kỹ thuật viên có thể sửa nhanh thì tôi vẫn muốn ở lại phòng này. Cảm ơn nhiều!",
+        "tip": "Ngắt nhịp rõ sau mệnh đề phụ 'Wenn ... kann,' rồi hạ giọng tự nhiên ở mệnh đề chính 'bleibe ich gern hier'."
+      }
+    ]
+  },
+  {
+    "id": "speak-a2-03",
+    "level": "A2",
+    "topic": "Neu im Betrieb",
+    "title": "Giao tiếp tại văn phòng & Công việc (Neu im Betrieb)",
+    "description": "Hỏi đồng nghiệp về quy trình làm việc, nhờ hỗ trợ kỹ thuật, trao đổi lịch họp và giao tiếp lịch sự nơi công sở.",
+    "lines": [
+      {
+        "id": "sp-a2-03-1",
+        "contextSpeakerPromptDe": "Willkommen im Team! Hast du dich schon ein bisschen eingelebt?",
+        "contextSpeakerPromptVi": "Chào mừng bạn gia nhập nhóm! Bạn đã dần quen với môi trường mới chưa?",
+        "de": "Ja, alle Kolleginnen und Kollegen sind sehr hilfsbereit. Ich fühle mich schon wohl.",
+        "ipa": "/jaː | ˈalə kɔˈleːɡɪnən ʊnt kɔˈleːɡn̩ zɪnt zeːɐ̯ ˈhɪlfsbəˌʁaɪ̯t | ɪç ˈfyːlə mɪç ʃoːn voːl/",
+        "vi": "Vâng, tất cả đồng nghiệp đều rất nhiệt tình giúp đỡ. Tôi đã cảm thấy khá thoải mái rồi.",
+        "tip": "Chú ý nguyên âm dài 'ü' trong 'fühle' (/ˈfyːlə/) và 'o' dài trong 'wohl' (/voːl/) đều có chữ 'h' câm đứng sau."
+      },
+      {
+        "id": "sp-a2-03-2",
+        "contextSpeakerPromptDe": "Sag einfach Bescheid, wenn du Hilfe mit dem Computer brauchst.",
+        "contextSpeakerPromptVi": "Cứ báo cho mình biết nếu bạn cần hỗ trợ về máy tính nhé.",
+        "de": "Danke! Könntest du mir kurz zeigen, wie ich mich am Drucker anmelde?",
+        "ipa": "/ˈdaŋkə | ˈkœntəst duː miːɐ̯ kʊʁt͡s ˈt͡saɪ̯ɡn̩ | viː ɪç mɪç am ˈdʁʊkɐ ˈanˌmɛldə/",
+        "vi": "Cảm ơn nhé! Cậu có thể chỉ nhanh giúp mình cách đăng nhập vào máy in không?",
+        "tip": "Phân biệt 'du' thân mật giữa đồng nghiệp: 'Könntest du...' có đuôi '-test' cần đọc gọn, không nuốt âm."
+      },
+      {
+        "id": "sp-a2-03-3",
+        "contextSpeakerPromptDe": "Übrigens, unser Wochenmeeting beginnt heute schon um 10 Uhr.",
+        "contextSpeakerPromptVi": "À nhân tiện, cuộc họp tuần của chúng ta hôm nay bắt đầu sớm lúc 10 giờ đấy.",
+        "de": "Gut, dass du es sagst! Soll ich meinen Laptop und die Notizen mitbringen?",
+        "ipa": "/ɡuːt | das duː ɛs zaːkst | zɔl ɪç ˈmaɪ̯nən ˈlɛptɔp ʊnt diː noˈtiːt͡sn̩ ˈmɪtˌbʁɪŋən/",
+        "vi": "May quá cậu nhắc! Mình có cần mang theo laptop và sổ ghi chú không?",
+        "tip": "Chữ 'g' trong 'sagst' đứng trước 's' đọc thành /k/ (/zaːkst/). Từ 'Notizen' nhấn âm tiết thứ hai '-TI-'."
+      },
+      {
+        "id": "sp-a2-03-4",
+        "contextSpeakerPromptDe": "Schaffst du den Bericht bis heute Nachmittag um 16 Uhr?",
+        "contextSpeakerPromptVi": "Bạn có hoàn thành kịp bản báo cáo trước 16 giờ chiều nay không?",
+        "de": "Kein Problem, ich schicke dir den Bericht spätestens um 15 Uhr per E-Mail.",
+        "ipa": "/kaɪ̯n pʁoˈbleːm | ɪç ˈʃɪkə diːɐ̯ deːn bəˈʁɪçt ˈʃpɛːtəstn̩s ʊm ˈfʏnft͡seːn uːɐ̯ pɛʁ ˈiːmeːl/",
+        "vi": "Không vấn đề gì, chậm nhất 15 giờ mình sẽ gửi báo cáo qua email cho cậu.",
+        "tip": "Tổ hợp 'sp' đầu từ 'spätestens' đọc là /ʃp/, đi kèm âm 'ä' dài (/ʃpɛːtəstn̩s/)."
+      },
+      {
+        "id": "sp-a2-03-5",
+        "contextSpeakerPromptDe": "Gehen wir um halb eins zusammen in die Kantine?",
+        "contextSpeakerPromptVi": "12 giờ rưỡi chúng mình cùng xuống căng-tin ăn trưa nhé?",
+        "de": "Sehr gern! Ich mache noch schnell diese Aufgabe fertig und komme dann rüber.",
+        "ipa": "/zeːɐ̯ ɡɛʁn | ɪç ˈmaxə nɔx ʃnɛl ˈdiːzə ˈaʊ̯fˌɡaːbə ˈfɛʁtɪç ʊnt ˈkɔmə dan ˈʁyːbɐ/",
+        "vi": "Rất sẵn lòng! Mình làm nốt nhanh việc này rồi sang chỗ cậu ngay.",
+        "tip": "Đuôi '-ig' trong 'fertig' đọc như '-ich' (/ˈfɛʁtɪç/). Chú ý 'ü' dài trong 'rüber' (/ˈʁyːbɐ/)."
+      }
+    ]
+  },
+  {
+    "id": "speak-a2-04",
+    "level": "A2",
+    "topic": "Termine vereinbaren",
+    "title": "Đặt lịch & Dời lịch hẹn lịch sự (Termine vereinbaren)",
+    "description": "Gọi điện đặt lịch hẹn, xin lỗi vì bận đột xuất, đề xuất khung giờ thay thế và xác nhận lịch hẹn mới.",
+    "lines": [
+      {
+        "id": "sp-a2-04-1",
+        "contextSpeakerPromptDe": "Praxis Dr. Weber, guten Tag! Was kann ich für Sie tun?",
+        "contextSpeakerPromptVi": "Phòng khám Bác sĩ Weber xin chào! Tôi có thể giúp gì cho bạn?",
+        "de": "Guten Tag, hier spricht Lan Tran. Ich möchte gern einen Termin für nächste Woche vereinbaren.",
+        "ipa": "/ˈɡuːtn̩ taːk | hiːɐ̯ ʃpʁɪçt lan tʁan | ɪç ˈmœçtə ɡɛʁn ˈaɪ̯nən tɛʁˈmiːn fyːɐ̯ ˈnɛːçstə ˈvɔxə fɛɐ̯ˈaɪ̯nbaːʁən/",
+        "vi": "Xin chào, tôi là Lan Trần. Tôi muốn đặt một lịch hẹn vào tuần tới ạ.",
+        "tip": "Từ 'Termin' nhấn trọng âm âm cuối '-MIN' (/tɛʁˈmiːn/). Chữ 'ch' trong 'nächste' đọc là /ç/ nhẹ, không đọc thành /k/."
+      },
+      {
+        "id": "sp-a2-04-2",
+        "contextSpeakerPromptDe": "Passt es Ihnen am Dienstagvormittag um 10 Uhr?",
+        "contextSpeakerPromptVi": "Sáng thứ Ba lúc 10 giờ có tiện cho bạn không?",
+        "de": "Am Dienstagvormittag muss ich leider arbeiten. Geht es vielleicht am Donnerstagnachmittag?",
+        "ipa": "/am ˈdiːnstaːkˌfoːɐ̯mɪtaːk mʊs ɪç ˈlaɪ̯dɐ ˈaʁbaɪ̯tn̩ | ɡeːt ɛs fiˈlaɪ̯çt am ˈdɔnɐstaːkˌnaːxmɪtaːk/",
+        "vi": "Sáng thứ Ba tiếc là tôi phải đi làm. Liệu chiều thứ Năm có được không ạ?",
+        "tip": "Từ 'vielleicht' có 'v' đọc là /f/ và nhấn âm tiết thứ hai '-LEICHT' (/fiˈlaɪ̯çt/)."
+      },
+      {
+        "id": "sp-a2-04-3",
+        "contextSpeakerPromptDe": "Am Donnerstag um 15:30 Uhr wäre noch etwas frei.",
+        "contextSpeakerPromptVi": "Thứ Năm lúc 15 giờ 30 vẫn còn lịch trống ạ.",
+        "de": "Donnerstag um 15:30 Uhr passt mir ausgezeichnet. Vielen Dank!",
+        "ipa": "/ˈdɔnɐstaːk ʊm ˈfʏnft͡seːn uːɐ̯ ˈdʁaɪ̯sɪç past miːɐ̯ ˈaʊ̯sɡəˌt͡saɪ̯çnət | ˈfiːlən daŋk/",
+        "vi": "Thứ Năm lúc 15 giờ 30 rất phù hợp với tôi. Cảm ơn nhiều ạ!",
+        "tip": "Từ 'ausgezeichnet' có hai âm 'ei' và 'z' (/t͡saɪ̯ç/), đọc chậm từng âm tiết 'aus-ge-zeich-net' rồi ghép mượt."
+      },
+      {
+        "id": "sp-a2-04-4",
+        "contextSpeakerPromptDe": "Hallo Frau Tran! Wir hatten doch morgen um 14 Uhr ein Gespräch.",
+        "contextSpeakerPromptVi": "Chào cô Trần! Ngày mai lúc 14 giờ chúng ta có buổi trao đổi phải không nhỉ?",
+        "de": "Es tut mir sehr leid, aber ich muss unseren Termin leider kurzfristig verschieben.",
+        "ipa": "/ɛs tuːt miːɐ̯ zeːɐ̯ laɪ̯t | ˈaːbɐ ɪç mʊs ˈʊnzəʁən tɛʁˈmiːn ˈlaɪ̯dɐ ˈkʊʁt͡sfʁɪstɪç fɛɐ̯ˈʃiːbn̩/",
+        "vi": "Tôi rất xin lỗi, nhưng tiếc là tôi phải dời lịch hẹn của chúng ta khá gấp.",
+        "tip": "Từ 'verschieben' nhấn âm tiết '-SCHIE-' (/fɛɐ̯ˈʃiːbn̩/), tiền tố 'ver-' đọc lướt nhẹ."
+      },
+      {
+        "id": "sp-a2-04-5",
+        "contextSpeakerPromptDe": "Kein Problem! Wann hätten Sie denn stattdessen Zeit?",
+        "contextSpeakerPromptVi": "Không sao đâu! Vậy thay vào đó khi nào bạn có thời gian?",
+        "de": "Wäre es möglich, das Treffen auf Freitagvormittag um 11 Uhr zu verlegen?",
+        "ipa": "/ˈvɛːʁə ɛs ˈmøːklɪç | das ˈtʁɛfn̩ aʊ̯f ˈfʁaɪ̯taːkˌfoːɐ̯mɪtaːk ʊm ɛlf uːɐ̯ t͡suː fɛɐ̯ˈleːɡn̩/",
+        "vi": "Liệu có thể dời buổi gặp sang sáng thứ Sáu lúc 11 giờ được không ạ?",
+        "tip": "Cấu trúc 'Wäre es möglich, ... zu + Infinitiv?' cực kỳ lịch sự ở trình độ A2. Đọc 'ä' dài trong 'Wäre' (/ˈvɛːʁə/) và 'ö' dài trong 'möglich' (/ˈmøːklɪç/)."
+      }
+    ]
+  },
+  {
+    "id": "speak-a2-05",
+    "level": "A2",
+    "topic": "Bewerbungsgespräch",
+    "title": "Phỏng vấn xin việc cơ bản (Bewerbungsgespräch)",
+    "description": "Tự tin trả lời các câu hỏi phỏng vấn phổ biến: giới thiệu kinh nghiệm, điểm mạnh, lý do ứng tuyển và mức độ sẵn sàng.",
+    "lines": [
+      {
+        "id": "sp-a2-05-1",
+        "contextSpeakerPromptDe": "Schön, dass Sie heute da sind! Erzählen Sie bitte kurz etwas über sich.",
+        "contextSpeakerPromptVi": "Rất vui vì bạn đã đến hôm nay! Bạn hãy giới thiệu ngắn gọn về bản thân nhé.",
+        "de": "Vielen Dank für die Einladung! Ich habe Betriebswirtschaft studiert und zwei Jahre im Kundenservice gearbeitet.",
+        "ipa": "/ˈfiːlən daŋk fyːɐ̯ diː ˈaɪ̯nˌlaːdʊŋ | ɪç ˈhaːbə bəˈtʁiːpsˌvɪʁtʃaft ʃtuˈdiːɐ̯t ʊnt t͡svaɪ̯ ˈjaːʁə ɪm ˈkʊndn̩ˌsœːɐ̯vɪs ɡəˈaʁbaɪ̯tət/",
+        "vi": "Cảm ơn rất nhiều vì lời mời! Tôi đã học Quản trị kinh doanh và làm hai năm trong mảng chăm sóc khách hàng.",
+        "tip": "Ngắt hơi nhẹ sau 'studiert' để câu dài nghe tự tin và có nhịp điệu. Đọc rõ âm 'p' và 's' trong 'Betriebswirtschaft'."
+      },
+      {
+        "id": "sp-a2-05-2",
+        "contextSpeakerPromptDe": "Warum möchten Sie gern in unserer Firma arbeiten?",
+        "contextSpeakerPromptVi": "Tại sao bạn muốn làm việc tại công ty chúng tôi?",
+        "de": "Ich finde Ihre internationalen Projekte sehr spannend und möchte mich beruflich weiterentwickeln.",
+        "ipa": "/ɪç ˈfɪndə ˈiːʁə ɪntɐnat͡si̯oˈnaːlən pʁoˈjɛktə zeːɐ̯ ˈʃpanənt ʊnt ˈmœçtə mɪç bəˈʁuːflɪç ˈvaɪ̯tɐʔɛntˌvɪkl̩n/",
+        "vi": "Tôi thấy các dự án quốc tế của công ty rất thú vị và tôi muốn phát triển thêm về chuyên môn.",
+        "tip": "Từ 'weiterentwickeln' có dấu ngắt thanh hầu (Glottal Stop) nhẹ giữa 'weiter' và 'entwickeln' để không bị dính âm."
+      },
+      {
+        "id": "sp-a2-05-3",
+        "contextSpeakerPromptDe": "Was sind Ihrer Meinung nach Ihre größten Stärken?",
+        "contextSpeakerPromptVi": "Theo bạn thì những điểm mạnh lớn nhất của bạn là gì?",
+        "de": "Ich arbeite sehr zuverlässig, lerne schnell Neues und komme gut mit Menschen klar.",
+        "ipa": "/ɪç ˈaʁbaɪ̯tə zeːɐ̯ ˈt͡suːfɛɐ̯ˌlɛsɪç | ˈlɛʁnə ʃnɛl ˈnɔʏ̯əs ʊnt ˈkɔmə ɡuːt mɪt ˈmɛnʃn̩ klaːɐ̯/",
+        "vi": "Tôi làm việc rất đáng tin cậy, học cái mới nhanh và hòa đồng tốt với mọi người.",
+        "tip": "Nhấn âm đầu 'ZU-' trong 'zuverlässig', đuôi '-ig' đọc nhẹ thành /ɪç/. Ngữ điệu liệt kê giữ cao nhẹ ở hai ý đầu và hạ giọng ở 'klar'."
+      },
+      {
+        "id": "sp-a2-05-4",
+        "contextSpeakerPromptDe": "Ab wann könnten Sie bei uns anfangen?",
+        "contextSpeakerPromptVi": "Từ khi nào bạn có thể bắt đầu làm việc tại công ty chúng tôi?",
+        "de": "Ich könnte ab dem ersten nächsten Monats in Vollzeit anfangen.",
+        "ipa": "/ɪç ˈkœntə ap deːm ˈeːɐ̯stn̩ ˈnɛːçstn̩ ˈmoːnat͡s ɪn ˈfɔlt͡saɪ̯t ˈanˌfaŋən/",
+        "vi": "Tôi có thể bắt đầu làm toàn thời gian từ mùng một tháng tới.",
+        "tip": "Đọc rõ tổ hợp 'ts' ở cuối 'Monats' và 'Vollzeit'. Chữ 'v' trong 'Vollzeit' đọc là /f/."
+      },
+      {
+        "id": "sp-a2-05-5",
+        "contextSpeakerPromptDe": "Haben Sie noch Fragen an uns?",
+        "contextSpeakerPromptVi": "Bạn còn câu hỏi nào muốn hỏi chúng tôi không?",
+        "de": "Ja, wie sieht ein typischer Arbeitstag in dieser Position aus?",
+        "ipa": "/jaː | viː ziːt aɪ̯n ˈtyːpɪʃɐ ˈaʁbaɪ̯t͡sˌtaːk ɪn ˈdiːzɐ poziˈt͡si̯oːn aʊ̯s/",
+        "vi": "Vâng, một ngày làm việc điển hình ở vị trí này diễn ra như thế nào ạ?",
+        "tip": "Chữ 'y' trong 'typischer' đọc giống 'ü' dài (/ˈtyːpɪʃɐ/). Đuôi '-tion' trong 'Position' đọc là /t͡si̯oːn/ ('-xi-ôn')."
+      }
+    ]
+  },
+  {
+    "id": "speak-a2-06",
+    "level": "A2",
+    "topic": "Reisen & Urlaub",
+    "title": "Xử lý sự cố khi đi du lịch & Kể về kỳ nghỉ (Reisen & Urlaub)",
+    "description": "Hỏi thông tin khi chuyến tàu bị trễ, báo thất lạc hành lý và kể lại trải nghiệm kỳ nghỉ bằng thì quá khứ Perfekt.",
+    "lines": [
+      {
+        "id": "sp-a2-06-1",
+        "contextSpeakerPromptDe": "DB Information, guten Tag! Wie kann ich Ihnen weiterhelfen?",
+        "contextSpeakerPromptVi": "Quầy thông tin đường sắt DB xin chào! Tôi có thể giúp gì cho bạn?",
+        "de": "Mein Zug nach Frankfurt hat 40 Minuten Verspätung. Erreiche ich meinen Anschlusszug noch?",
+        "ipa": "/maɪ̯n t͡suːk naːx ˈfʁaŋkfʊʁt hat ˈfɪʁt͡sɪç miˈnuːtn̩ fɛɐ̯ˈʃpɛːtʊŋ | ɛɐ̯ˈʁaɪ̯çə ɪç ˈmaɪ̯nən ˈanʃlʊsˌt͡suːk nɔx/",
+        "vi": "Chuyến tàu đi Frankfurt của tôi bị trễ 40 phút. Tôi có còn bắt kịp chuyến tàu nối không ạ?",
+        "tip": "Nhấn trọng âm vào '-SPÄ-' trong 'Verspätung' và 'AN-' trong từ ghép 'Anschlusszug'."
+      },
+      {
+        "id": "sp-a2-06-2",
+        "contextSpeakerPromptDe": "Flughafen-Schalter: Guten Tag! Vermissen Sie Ihr Gepäck?",
+        "contextSpeakerPromptVi": "Quầy sân bay: Xin chào! Bạn bị thất lạc hành lý phải không?",
+        "de": "Ja, mein schwarzer Koffer ist leider nicht auf dem Gepäckband angekommen.",
+        "ipa": "/jaː | maɪ̯n ˈʃvaʁt͡sɐ ˈkɔfɐ ɪst ˈlaɪ̯dɐ nɪçt aʊ̯f deːm ɡəˈpɛkbant ˈanɡəˌkɔmən/",
+        "vi": "Vâng, chiếc vali màu đen của tôi tiếc là không xuất hiện trên băng chuyền hành lý.",
+        "tip": "Chú ý cụm phụ âm 'schw' trong 'schwarzer' (/ʃv/) và âm 'ä' ngắn trong 'Gepäckband'."
+      },
+      {
+        "id": "sp-a2-06-3",
+        "contextSpeakerPromptDe": "Willkommen zurück! Wie war dein Urlaub in Italien?",
+        "contextSpeakerPromptVi": "Chào mừng trở về! Kỳ nghỉ của cậu ở Ý thế nào?",
+        "de": "Es war traumhaft! Das Wetter war sonnig und wir haben jeden Tag am Meer verbracht.",
+        "ipa": "/ɛs vaːɐ̯ ˈtʁaʊ̯mhaft | das ˈvɛtɐ vaːɐ̯ ˈzɔnɪç ʊnt viːɐ̯ ˈhaːbn̩ ˈjeːdn̩ taːk am meːɐ̯ fɛɐ̯ˈbʁaxt/",
+        "vi": "Tuyệt như mơ luôn! Trời nắng đẹp và ngày nào chúng mình cũng ra biển.",
+        "tip": "Phân biệt 'ch' sau 'a' trong 'verbracht' (Ach-Laut /x/) và đuôi '-ig' trong 'sonnig' (đọc như /ɪç/)."
+      },
+      {
+        "id": "sp-a2-06-4",
+        "contextSpeakerPromptDe": "Was habt ihr dort außer Schwimmen noch unternommen?",
+        "contextSpeakerPromptVi": "Ngoài bơi lội ra các cậu còn làm hoạt động gì khác ở đó nữa?",
+        "de": "Wir haben die Altstadt besichtigt, ein Museum besucht und unglaublich gut gegessen.",
+        "ipa": "/viːɐ̯ ˈhaːbn̩ diː ˈaltʃtat bəˈzɪçtɪçt | aɪ̯n muˈzeːʊm bəˈzuːxt ʊnt ˈʊnɡlaʊ̯plɪç ɡuːt ɡəˈɡɛsn̩/",
+        "vi": "Chúng mình đã tham quan phố cổ, đi bảo tàng và ăn uống ngon không tả nổi.",
+        "tip": "Động từ 'besichtigt' có hai âm /ç/ khá gần nhau (/bəˈzɪçtɪçt/), hãy đọc chậm trước rồi tăng tốc dần."
+      },
+      {
+        "id": "sp-a2-06-5",
+        "contextSpeakerPromptDe": "Würdest du noch einmal dorthin reisen?",
+        "contextSpeakerPromptVi": "Cậu có muốn quay lại đó du lịch thêm lần nữa không?",
+        "de": "Auf jeden Fall! Nächstes Jahr möchte ich aber lieber in die Berge fahren.",
+        "ipa": "/aʊ̯f ˈjeːdn̩ fal | ˈnɛːçstəs jaːɐ̯ ˈmœçtə ɪç ˈaːbɐ ˈliːbɐ ɪn diː ˈbɛʁɡə ˈfaːʁən/",
+        "vi": "Chắc chắn rồi! Nhưng năm sau mình lại muốn đi du lịch vùng núi hơn.",
+        "tip": "Cụm 'Auf jeden Fall!' đọc dứt khoát, nhấn vào 'JE-den'. Đừng quên chữ 'h' câm làm dài nguyên âm 'a' trong 'Jahr' và 'fahren'."
+      }
+    ]
+  }
+]

@@ -28,7 +28,7 @@ interface ProgressContextValue {
   toggleWordReviewQueue: (wordId: string) => void;
   reviewFlashcard: (wordId: string, remembered: boolean, wordLabel?: string) => void;
   markModuleCompleted: (
-    moduleType: 'grammar' | 'listening' | 'matching' | 'reading' | 'writing',
+    moduleType: 'grammar' | 'listening' | 'matching' | 'reading' | 'writing' | 'speaking',
     id: string,
     title: string,
     path: string,
@@ -208,7 +208,7 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   const markModuleCompleted = useCallback(
     (
-      moduleType: 'grammar' | 'listening' | 'matching' | 'reading' | 'writing',
+      moduleType: 'grammar' | 'listening' | 'matching' | 'reading' | 'writing' | 'speaking',
       id: string,
       title: string,
       path: string,
@@ -222,6 +222,7 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
           matching: 'completedMatchingIds',
           reading: 'completedReadingIds',
           writing: 'completedWritingIds',
+          speaking: 'completedSpeakingIds',
         };
         const field = mapField[moduleType];
         const currentIds = touched[field] as string[];

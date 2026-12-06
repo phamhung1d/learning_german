@@ -1,0 +1,998 @@
+{
+  "gram-a1-01": [
+    {
+      "id": "gram-a1-01-x1",
+      "kind": "mcq",
+      "question": "Chọn đại từ thay thế đúng: „Der Bahnhof ist sehr groß. _____ liegt im Zentrum.“",
+      "options": ["Er", "Sie", "Es", "Wir"],
+      "correctIndex": 0,
+      "explanation": "Danh từ 'der Bahnhof' (nhà ga) mang giống đực (der), nên đại từ nhân xưng thay thế ở câu sau là 'Er'."
+    },
+    {
+      "id": "gram-a1-01-x2",
+      "kind": "mcq",
+      "question": "Chọn đại từ phù hợp: „Die Fahrkarte ist teuer. _____ kostet 25 Euro.“",
+      "options": ["Er", "Sie", "Es", "Ihr"],
+      "correctIndex": 1,
+      "explanation": "'die Fahrkarte' (vé tàu/xe) mang giống cái (die), vì vậy đại từ thay thế là 'Sie'."
+    },
+    {
+      "id": "gram-a1-01-x3",
+      "kind": "mcq",
+      "question": "Điền đại từ đúng: „Das Doppelzimmer ist hell und ruhig. _____ hat einen Balkon.“",
+      "options": ["Er", "Sie", "Es", "Sie (họ)"],
+      "correctIndex": 2,
+      "explanation": "'das Doppelzimmer' (phòng đôi) là danh từ giống trung (das), do đó ta thay bằng đại từ 'Es'."
+    },
+    {
+      "id": "gram-a1-01-x4",
+      "kind": "mcq",
+      "question": "Ở quầy lễ tân, nhân viên hỏi vị khách mới đến: „Guten Tag, Herr Weber! Bleiben _____ drei Nächte?“",
+      "options": ["du", "ihr", "wir", "Sie"],
+      "correctIndex": 3,
+      "explanation": "Khi giao tiếp lịch sự với khách ở Rezeption (có danh xưng 'Herr Weber'), bắt buộc dùng 'Sie' viết hoa."
+    },
+    {
+      "id": "gram-a1-01-x5",
+      "kind": "mcq",
+      "question": "Chọn đại từ đúng: „Anna und ich haben heute eine Verabredung. _____ gehen ins Schwimmbad.“",
+      "options": ["Wir", "Ihr", "Sie", "Es"],
+      "correctIndex": 0,
+      "explanation": "'Anna und ich' (Anna và tôi) tương đương ngôi thứ nhất số nhiều 'Wir' (chúng tôi)."
+    },
+    {
+      "id": "gram-a1-01-x6",
+      "kind": "fill_blank",
+      "question": "Die Kantine ist im Erdgeschoss. _____ öffnet um 11:30 Uhr.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Sie",
+      "hint": "Đại từ thay thế cho 'die Kantine' (viết hoa đầu câu)",
+      "explanation": "'die Kantine' (căng-tin) mang giống cái nên dùng 'Sie' (đứng đầu câu viết hoa chữ S)."
+    },
+    {
+      "id": "gram-a1-01-x7",
+      "kind": "fill_blank",
+      "question": "Hallo Mia und Paul, kommt _____ heute Abend mit ins Kino?",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "ihr",
+      "hint": "Đại từ 'các bạn' (thân mật, giữa câu viết thường)",
+      "explanation": "Nói chuyện thân mật với hai người bạn (Mia und Paul) thì dùng ngôi thứ hai số nhiều 'ihr'."
+    },
+    {
+      "id": "gram-a1-01-x8",
+      "kind": "fill_blank",
+      "question": "Der Lebenslauf ist fertig. _____ liegt schon auf dem Schreibtisch.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Er",
+      "hint": "Đại từ thay thế cho 'der Lebenslauf' (giống đực)",
+      "explanation": "'der Lebenslauf' (sơ yếu lý lịch) mang giống đực (der) nên thay bằng 'Er'."
+    }
+  ],
+  "gram-a1-02": [
+    {
+      "id": "gram-a1-02-x1",
+      "kind": "mcq",
+      "question": "Chọn dạng đúng của 'sein': „Wir _____ heute um 8 Uhr am Bahnhof.“",
+      "options": ["bist", "sind", "seid", "ist"],
+      "correctIndex": 1,
+      "explanation": "Với chủ ngữ 'wir', động từ 'sein' chia là 'sind' (Wir sind am Bahnhof)."
+    },
+    {
+      "id": "gram-a1-02-x2",
+      "kind": "mcq",
+      "question": "Chọn dạng đúng của 'haben': „Ich _____ leider starke Kopfschmerzen.“",
+      "options": ["hat", "hast", "habe", "haben"],
+      "correctIndex": 2,
+      "explanation": "Với chủ ngữ 'ich', động từ 'haben' chia là 'habe' (Ich habe Kopfschmerzen = Tôi bị đau đầu)."
+    },
+    {
+      "id": "gram-a1-02-x3",
+      "kind": "mcq",
+      "question": "Chọn động từ đúng: „_____ du schon einen Führerschein?“",
+      "options": ["Bist", "Hat", "Haben", "Hast"],
+      "correctIndex": 3,
+      "explanation": "'có bằng lái xe' dùng 'haben', chia theo ngôi 'du' là 'Hast' (bất quy tắc mất chữ b)."
+    },
+    {
+      "id": "gram-a1-02-x4",
+      "kind": "mcq",
+      "question": "Chọn dạng đúng: „Die Apotheke _____ direkt neben der Rezeption.“",
+      "options": ["ist", "sind", "hat", "bist"],
+      "correctIndex": 0,
+      "explanation": "Miêu tả vị trí của 'die Apotheke' (ngôi thứ 3 số ít) dùng 'sein' chia là 'ist'."
+    },
+    {
+      "id": "gram-a1-02-x5",
+      "kind": "mcq",
+      "question": "Chọn dạng đúng: „Ihr _____ heute eine wichtige Verabredung, oder?“",
+      "options": ["seid", "habt", "haben", "hat"],
+      "correctIndex": 1,
+      "explanation": "'có một cuộc hẹn' dùng 'haben', chia với ngôi 'ihr' là 'habt'."
+    },
+    {
+      "id": "gram-a1-02-x6",
+      "kind": "fill_blank",
+      "question": "Guten Tag, _____ Sie noch ein Doppelzimmer frei?",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "haben",
+      "hint": "Chia động từ 'haben' với ngôi 'Sie'",
+      "explanation": "Với ngôi lịch sự 'Sie', động từ 'haben' giữ nguyên là 'haben'."
+    },
+    {
+      "id": "gram-a1-02-x7",
+      "kind": "fill_blank",
+      "question": "Lukas _____ heute krank und bleibt zu Hause.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "ist",
+      "hint": "Chia động từ 'sein' với ngôi 'er' (Lukas)",
+      "explanation": "Lukas là ngôi thứ 3 số ít (er), nên 'sein' chia là 'ist'."
+    },
+    {
+      "id": "gram-a1-02-x8",
+      "kind": "fill_blank",
+      "question": "Meine Schwester _____ schon viel Erfahrung und schreibt heute eine Bewerbung.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "hat",
+      "hint": "Chia động từ 'haben' với 'sie' (cô ấy)",
+      "explanation": "Chủ ngữ 'meine Schwester' / 'sie' (ngôi thứ 3 số ít) đi với 'hat'."
+    }
+  ],
+  "gram-a1-03": [
+    {
+      "id": "gram-a1-03-x1",
+      "kind": "mcq",
+      "question": "Chọn dạng chia đúng: „Ich _____ ein Doppelzimmer für zwei Nächte.“ (reservieren)",
+      "options": ["reserviert", "reservierst", "reserviere", "reservieren"],
+      "correctIndex": 2,
+      "explanation": "Động từ có quy tắc 'reservieren' chia ở ngôi 'ich' có đuôi '-e': 'reserviere'."
+    },
+    {
+      "id": "gram-a1-03-x2",
+      "kind": "mcq",
+      "question": "Chọn dạng chia đúng: „Wo _____ ihr im Urlaub?“ (übernachten)",
+      "options": ["übernachtet", "übernachtest", "übernachten", "übernachte"],
+      "correctIndex": 0,
+      "explanation": "Gốc động từ 'übernacht-' kết thúc bằng '-t', nên ở ngôi 'ihr' phải thêm '-et': 'übernachtet'."
+    },
+    {
+      "id": "gram-a1-03-x3",
+      "kind": "mcq",
+      "question": "Chọn dạng chia đúng: „Wir _____ dir zum Geburtstag!“ (gratulieren)",
+      "options": ["gratuliert", "gratuliere", "gratulierst", "gratulieren"],
+      "correctIndex": 3,
+      "explanation": "Với chủ ngữ 'wir', động từ chia đuôi '-en': 'gratulieren'."
+    },
+    {
+      "id": "gram-a1-03-x4",
+      "kind": "mcq",
+      "question": "Chọn dạng chia đúng: „Jonas _____ seiner Mutter Blumen zum Muttertag.“ (schenken)",
+      "options": ["schenke", "schenkt", "schenkst", "schenken"],
+      "correctIndex": 1,
+      "explanation": "Jonas là ngôi thứ 3 số ít (er), động từ có quy tắc 'schenken' thêm đuôi '-t': 'schenkt'."
+    },
+    {
+      "id": "gram-a1-03-x5",
+      "kind": "mcq",
+      "question": "Chọn dạng chia đúng: „_____ du mir für den Tipp?“ (danken)",
+      "options": ["Dankt", "Danke", "Dankst", "Danken"],
+      "correctIndex": 2,
+      "explanation": "Với ngôi 'du', động từ có quy tắc 'danken' thêm đuôi '-st': 'Dankst'."
+    },
+    {
+      "id": "gram-a1-03-x6",
+      "kind": "fill_blank",
+      "question": "Die Fahrkarte _____ nicht mir, sie liegt nur hier. (gehören)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "gehört",
+      "hint": "Chia 'gehören' ở ngôi thứ 3 số ít",
+      "explanation": "'Die Fahrkarte' là ngôi thứ 3 số ít (sie), động từ 'gehören' chia là 'gehört'."
+    },
+    {
+      "id": "gram-a1-03-x7",
+      "kind": "fill_blank",
+      "question": "Wann _____ du in dem kleinen Hotel am Bahnhof? (übernachten)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "übernachtest",
+      "hint": "Gốc kết thúc bằng -t, chia với 'du'",
+      "explanation": "Gốc 'übernacht-' kết thúc bằng '-t', nên chia với 'du' phải chèn thêm 'e': 'übernachtest'."
+    },
+    {
+      "id": "gram-a1-03-x8",
+      "kind": "fill_blank",
+      "question": "Meine Eltern _____ immer pünktlich ein Zimmer an der Rezeption. (reservieren)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "reservieren",
+      "hint": "Chia 'reservieren' với số nhiều 'meine Eltern'",
+      "explanation": "'Meine Eltern' (bố mẹ tôi) là ngôi thứ 3 số nhiều (sie), động từ giữ đuôi '-en': 'reservieren'."
+    }
+  ],
+  "gram-a1-04": [
+    {
+      "id": "gram-a1-04-x1",
+      "kind": "mcq",
+      "question": "Chọn dạng chia đúng (biến đổi nguyên âm e → ie): „Der Kellner _____ uns die Tagessuppe.“ (empfehlen)",
+      "options": ["empfehlt", "empfiehlt", "empfehle", "empfiehlst"],
+      "correctIndex": 1,
+      "explanation": "Động từ 'empfehlen' biến đổi nguyên âm 'e → ie' ở ngôi du và er/sie/es: 'er empfiehlt'."
+    },
+    {
+      "id": "gram-a1-04-x2",
+      "kind": "mcq",
+      "question": "Chọn dạng chia đúng (a → ä): „Das neue Schwimmbad _____ den Kindern sehr gut.“ (gefallen)",
+      "options": ["gefallt", "gefallen", "gefällt", "gefällst"],
+      "correctIndex": 2,
+      "explanation": "Động từ 'gefallen' biến đổi nguyên âm 'a → ä' ở ngôi thứ 3 số ít: 'es gefällt'."
+    },
+    {
+      "id": "gram-a1-04-x3",
+      "kind": "mcq",
+      "question": "Chọn dạng chia đúng: „Wann _____ du heute nach München?“ (fahren)",
+      "options": ["fahrst", "fahrt", "fahren", "fährst"],
+      "correctIndex": 3,
+      "explanation": "'fahren' biến đổi 'a → ä' ở ngôi 'du': 'du fährst'."
+    },
+    {
+      "id": "gram-a1-04-x4",
+      "kind": "mcq",
+      "question": "Chọn dạng chia đúng: „In der Kantine _____ Paula heute nur einen Salat.“ (essen)",
+      "options": ["isst", "esst", "essen", "esse"],
+      "correctIndex": 0,
+      "explanation": "'essen' biến đổi 'e → i' ở ngôi thứ 3 số ít: 'sie isst'."
+    },
+    {
+      "id": "gram-a1-04-x5",
+      "kind": "mcq",
+      "question": "Chọn dạng chia đúng: „_____ du meinen Lebenslauf noch einmal?“ (lesen)",
+      "options": ["Lesest", "Liest", "Lest", "Liesst"],
+      "correctIndex": 1,
+      "explanation": "'lesen' biến đổi 'e → ie', gốc kết thúc bằng '-s' nên ngôi 'du' chỉ thêm '-t': 'Liest'."
+    },
+    {
+      "id": "gram-a1-04-x6",
+      "kind": "fill_blank",
+      "question": "Welches Hotel _____ du für unsere Reise? (empfehlen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "empfiehlst",
+      "hint": "Biến đổi e → ie với ngôi 'du'",
+      "explanation": "'empfehlen' biến đổi 'e → ie' ở ngôi 'du' và thêm đuôi '-st': 'empfiehlst'."
+    },
+    {
+      "id": "gram-a1-04-x7",
+      "kind": "fill_blank",
+      "question": "Wie _____ dir die neue Wohnung nach dem Umzug? (gefallen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "gefällt",
+      "hint": "Biến đổi a → ä với 'die neue Wohnung' (ngôi 3 số ít)",
+      "explanation": "Chủ ngữ là 'die neue Wohnung' (ngôi thứ 3 số ít), 'gefallen' chia là 'gefällt'."
+    },
+    {
+      "id": "gram-a1-04-x8",
+      "kind": "fill_blank",
+      "question": "Er _____ den Hustensaft dreimal am Tag nach dem Essen. (nehmen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "nimmt",
+      "hint": "Động từ 'nehmen' biến đổi bất quy tắc ở ngôi 'er'",
+      "explanation": "'nehmen' biến đổi 'e → i' và gấp đôi chữ m ở ngôi 'er': 'er nimmt'."
+    }
+  ],
+  "gram-a1-05": [
+    {
+      "id": "gram-a1-05-x1",
+      "kind": "mcq",
+      "question": "Chọn mạo từ xác định đúng: „_____ Bahnhof ist nur fünf Minuten zu Fuß entfernt.“",
+      "options": ["Die", "Das", "Der", "Ein"],
+      "correctIndex": 2,
+      "explanation": "'Bahnhof' là danh từ giống đực (der Bahnhof) ở cách Nominativ."
+    },
+    {
+      "id": "gram-a1-05-x2",
+      "kind": "mcq",
+      "question": "Chọn mạo từ xác định đúng: „_____ Apotheke hat heute bis 19 Uhr geöffnet.“",
+      "options": ["Der", "Das", "Ein", "Die"],
+      "correctIndex": 3,
+      "explanation": "'Apotheke' (hiệu thuốc) là danh từ giống cái (die Apotheke)."
+    },
+    {
+      "id": "gram-a1-05-x3",
+      "kind": "mcq",
+      "question": "Chọn mạo từ không xác định đúng: „Hier im Hotel gibt es _____ modernes Schwimmbad.“",
+      "options": ["ein", "eine", "einen", "der"],
+      "correctIndex": 0,
+      "explanation": "'das Schwimmbad' (bể bơi) là giống trung, mạo từ không xác định ở cả Nominativ và Akkusativ đều là 'ein'."
+    },
+    {
+      "id": "gram-a1-05-x4",
+      "kind": "mcq",
+      "question": "Chọn mạo từ không xác định đúng: „Das ist _____ wichtige Bewerbung für meinen Traumjob.“",
+      "options": ["ein", "eine", "der", "das"],
+      "correctIndex": 1,
+      "explanation": "Mọi danh từ có đuôi '-ung' (như 'Bewerbung', 'Verabredung') đều mang giống cái (die), nên mạo từ không xác định là 'eine'."
+    },
+    {
+      "id": "gram-a1-05-x5",
+      "kind": "mcq",
+      "question": "Chọn mạo từ xác định đúng: „_____ Sehenswürdigkeit im Zentrum ist sehr berühmt.“",
+      "options": ["Der", "Das", "Die", "Ein"],
+      "correctIndex": 2,
+      "explanation": "Mọi danh từ kết thúc bằng đuôi '-keit' (như 'Sehenswürdigkeit') đều mang giống cái: 'Die Sehenswürdigkeit'."
+    },
+    {
+      "id": "gram-a1-05-x6",
+      "kind": "fill_blank",
+      "question": "_____ Doppelzimmer Nummer 204 ist schon bezugsfertig.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Das",
+      "hint": "Mạo từ xác định của 'Doppelzimmer' (giống trung)",
+      "explanation": "Từ ghép 'Doppelzimmer' lấy giống của từ cuối 'das Zimmer', nên là 'Das Doppelzimmer'."
+    },
+    {
+      "id": "gram-a1-05-x7",
+      "kind": "fill_blank",
+      "question": "Am Eingang wartet _____ Rezeption auf die Gäste. (mạo từ không xác định)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "eine",
+      "hint": "Mạo từ không xác định của 'Rezeption' (đuôi -ion → giống cái)",
+      "explanation": "Danh từ đuôi '-ion' (die Rezeption) luôn là giống cái, nên mạo từ không xác định ở Nominativ là 'eine'."
+    },
+    {
+      "id": "gram-a1-05-x8",
+      "kind": "fill_blank",
+      "question": "_____ Hustensaft schmeckt ein bisschen süß, aber er hilft schnell.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Der",
+      "hint": "Mạo từ xác định của 'Hustensaft' (theo 'der Saft')",
+      "explanation": "'Hustensaft' ghép từ 'Husten' + 'der Saft' nên mang giống đực: 'Der Hustensaft'."
+    }
+  ],
+  "gram-a1-06": [
+    {
+      "id": "gram-a1-06-x1",
+      "kind": "mcq",
+      "question": "Chọn dạng số nhiều đúng của 'die Fahrkarte': „Ich kaufe zwei _____ am Automaten.“",
+      "options": ["Fahrkarten", "Fahrkartes", "Fahrkärte", "Fahrkarte"],
+      "correctIndex": 0,
+      "explanation": "Hầu hết danh từ giống cái kết thúc bằng '-e' tạo số nhiều bằng cách thêm '-n': 'die Fahrkarte → die Fahrkarten'."
+    },
+    {
+      "id": "gram-a1-06-x2",
+      "kind": "mcq",
+      "question": "Chọn dạng số nhiều đúng của 'die Sehenswürdigkeit': „In Wien gibt es viele tolle _____.“",
+      "options": ["Sehenswürdigkeite", "Sehenswürdigkeiten", "Sehenswürdigkeits", "Sehenswürdigkeit"],
+      "correctIndex": 1,
+      "explanation": "Danh từ kết thúc bằng '-keit' tạo số nhiều bằng cách thêm '-en': 'die Sehenswürdigkeiten'."
+    },
+    {
+      "id": "gram-a1-06-x3",
+      "kind": "mcq",
+      "question": "Chọn dạng số nhiều đúng của 'der Bahnhof': „Die großen _____ in Deutschland sind sehr modern.“",
+      "options": ["Bahnhofs", "Bahnhofen", "Bahnhöfe", "Bahnhofe"],
+      "correctIndex": 2,
+      "explanation": "'der Bahnhof' (theo 'der Hof → die Höfe') có số nhiều biến âm 'o → ö' và thêm '-e': 'die Bahnhöfe'."
+    },
+    {
+      "id": "gram-a1-06-x4",
+      "kind": "mcq",
+      "question": "Chọn dạng số nhiều đúng của 'das Doppelzimmer': „Alle _____ im Hotel sind heute ausgebucht.“",
+      "options": ["Doppelzimmern", "Doppelzimmers", "Doppelzimmere", "Doppelzimmer"],
+      "correctIndex": 3,
+      "explanation": "Danh từ giống trung kết thúc bằng '-er' (như 'das Zimmer / Doppelzimmer') giữ nguyên hình thức ở số nhiều: 'die Doppelzimmer'."
+    },
+    {
+      "id": "gram-a1-06-x5",
+      "kind": "mcq",
+      "question": "Chọn dạng số nhiều đúng của 'die Bewerbung': „Tim schreibt diese Woche fünf _____.“",
+      "options": ["Bewerbungen", "Bewerbungs", "Bewerbunge", "Bewerbung"],
+      "correctIndex": 0,
+      "explanation": "Danh từ đuôi '-ung' luôn thêm '-en' ở số nhiều: 'die Bewerbungen'."
+    },
+    {
+      "id": "gram-a1-06-x6",
+      "kind": "fill_blank",
+      "question": "In unserer Stadt gibt es drei große _____ (das Schwimmbad, số nhiều).",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Schwimmbäder",
+      "hint": "Số nhiều của 'Bad' biến âm a → ä + er",
+      "explanation": "'das Bad → die Bäder', do đó 'das Schwimmbad' ở số nhiều là 'die Schwimmbäder'."
+    },
+    {
+      "id": "gram-a1-06-x7",
+      "kind": "fill_blank",
+      "question": "In der Nähe vom Bahnhof sind zwei _____ geöffnet. (die Apotheke, số nhiều)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Apotheken",
+      "hint": "Thêm -n vào danh từ giống cái kết thúc bằng -e",
+      "explanation": "'die Apotheke' thêm '-n' ở số nhiều thành 'die Apotheken'."
+    },
+    {
+      "id": "gram-a1-06-x8",
+      "kind": "fill_blank",
+      "question": "Am Wochenende habe ich schon zwei _____ mit Freunden. (die Verabredung, số nhiều)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Verabredungen",
+      "hint": "Danh từ đuôi -ung thêm -en",
+      "explanation": "'die Verabredung' có đuôi '-ung' nên số nhiều là 'die Verabredungen'."
+    }
+  ],
+  "gram-a1-07": [
+    {
+      "id": "gram-a1-07-x1",
+      "kind": "mcq",
+      "question": "Chọn từ phủ định đúng: „Ich habe leider _____ Führerschein.“",
+      "options": ["nicht", "keinen", "keine", "kein"],
+      "correctIndex": 1,
+      "explanation": "Phủ định danh từ không xác định 'einen Führerschein' (giống đực, Akkusativ) phải dùng 'keinen'."
+    },
+    {
+      "id": "gram-a1-07-x2",
+      "kind": "mcq",
+      "question": "Chọn từ phủ định đúng: „Heute habe ich _____ Kopfschmerzen mehr.“",
+      "options": ["nicht", "kein", "keine", "keinen"],
+      "correctIndex": 2,
+      "explanation": "'Kopfschmerzen' là danh từ số nhiều không có mạo từ, nên phủ định bằng 'keine'."
+    },
+    {
+      "id": "gram-a1-07-x3",
+      "kind": "mcq",
+      "question": "Chọn từ phủ định đúng: „Der Zug fährt heute _____ um 9 Uhr ab.“",
+      "options": ["kein", "keine", "keinen", "nicht"],
+      "correctIndex": 3,
+      "explanation": "Phủ định thời gian/động từ ('không khởi hành lúc 9 giờ') dùng 'nicht', không dùng 'kein'."
+    },
+    {
+      "id": "gram-a1-07-x4",
+      "kind": "mcq",
+      "question": "Chọn từ phủ định đúng: „Wir haben im Hotel leider _____ Doppelzimmer mehr frei.“",
+      "options": ["kein", "nicht", "keinen", "keiner"],
+      "correctIndex": 0,
+      "explanation": "'ein Doppelzimmer' (giống trung, Akkusativ) được phủ định bằng 'kein'."
+    },
+    {
+      "id": "gram-a1-07-x5",
+      "kind": "mcq",
+      "question": "Chọn vị trí đúng của 'nicht': „Die neue Kantine gefällt mir _____.“",
+      "options": ["kein", "nicht", "keine", "nichts"],
+      "correctIndex": 1,
+      "explanation": "Để phủ định cả động từ/câu ('Tôi không thích căng-tin mới'), đặt 'nicht' ở cuối câu."
+    },
+    {
+      "id": "gram-a1-07-x6",
+      "kind": "fill_blank",
+      "question": "Tut mir leid, heute habe ich _____ Verabredung, ich habe Zeit.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "keine",
+      "hint": "Phủ định 'eine Verabredung' (giống cái)",
+      "explanation": "'die Verabredung' là giống cái ở Akkusativ nên phủ định bằng 'keine'."
+    },
+    {
+      "id": "gram-a1-07-x7",
+      "kind": "fill_blank",
+      "question": "Er kommt heute _____ mit ins Schwimmbad, weil er müde ist.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "nicht",
+      "hint": "Phủ định hành động 'mitkommen'",
+      "explanation": "Phủ định động từ tách 'mitkommen' dùng 'nicht' đứng trước tiền tố tách 'mit'."
+    },
+    {
+      "id": "gram-a1-07-x8",
+      "kind": "fill_blank",
+      "question": "Brauchst du _____ Hustensaft aus der Apotheke?",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "keinen",
+      "hint": "Phủ định 'der Hustensaft' ở Akkusativ",
+      "explanation": "'der Hustensaft' là giống đực, làm tân ngữ trực tiếp (Akkusativ) nên phủ định là 'keinen'."
+    }
+  ],
+  "gram-a1-08": [
+    {
+      "id": "gram-a1-08-x1",
+      "kind": "mcq",
+      "question": "Chọn từ để hỏi đúng: „_____ fährt der Zug nach Hamburg ab?“ – „Um 14:20 Uhr.“",
+      "options": ["Wo", "Wer", "Wann", "Was"],
+      "correctIndex": 2,
+      "explanation": "Câu trả lời chỉ thời gian ('Um 14:20 Uhr') nên dùng từ để hỏi 'Wann' (Khi nào)."
+    },
+    {
+      "id": "gram-a1-08-x2",
+      "kind": "mcq",
+      "question": "Chọn từ để hỏi đúng: „_____ ist die Rezeption?“ – „Gleich links am Eingang.“",
+      "options": ["Wohin", "Woher", "Wann", "Wo"],
+      "correctIndex": 3,
+      "explanation": "Hỏi vị trí cố định ('Ở đâu?') dùng 'Wo'."
+    },
+    {
+      "id": "gram-a1-08-x3",
+      "kind": "mcq",
+      "question": "Chọn từ để hỏi đúng: „_____ steigen wir aus?“ – „Am Hauptbahnhof.“",
+      "options": ["Wo", "Wie", "Wer", "Warum"],
+      "correctIndex": 0,
+      "explanation": "Hỏi địa điểm xuống tàu/xe ('Ở đâu?') dùng 'Wo'."
+    },
+    {
+      "id": "gram-a1-08-x4",
+      "kind": "mcq",
+      "question": "Chọn từ để hỏi đúng: „_____ kostet eine Fahrkarte ins Zentrum?“ – „3,20 Euro.“",
+      "options": ["Was", "Wie viel", "Wo", "Wann"],
+      "correctIndex": 1,
+      "explanation": "Hỏi giá tiền dùng 'Wie viel' (Bao nhiêu)."
+    },
+    {
+      "id": "gram-a1-08-x5",
+      "kind": "mcq",
+      "question": "Chọn từ để hỏi đúng: „_____ gefällt dir die neue Kantine?“ – „Sehr gut, das Essen ist lecker!“",
+      "options": ["Was", "Wo", "Wie", "Wer"],
+      "correctIndex": 2,
+      "explanation": "Hỏi cảm nhận/đánh giá ('Như thế nào?') dùng 'Wie'."
+    },
+    {
+      "id": "gram-a1-08-x6",
+      "kind": "fill_blank",
+      "question": "_____ zieht deine Familie nächste Woche um? – Nach Köln.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Wohin",
+      "hint": "Hỏi phương hướng 'chuyển đi đâu?'",
+      "explanation": "Câu trả lời 'Nach Köln' chỉ hướng di chuyển, nên dùng từ để hỏi 'Wohin'."
+    },
+    {
+      "id": "gram-a1-08-x7",
+      "kind": "fill_blank",
+      "question": "_____ hilft mir bei der Bewerbung? – Meine Freundin Sarah.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Wer",
+      "hint": "Hỏi chủ ngữ là người ('Ai?')",
+      "explanation": "Hỏi về người làm chủ ngữ trong câu ('Ai giúp tôi?') dùng 'Wer'."
+    },
+    {
+      "id": "gram-a1-08-x8",
+      "kind": "fill_blank",
+      "question": "_____ gehst du in die Apotheke? – Weil ich Kopfschmerzen habe.",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Warum",
+      "hint": "Hỏi lý do ('Tại sao?')",
+      "explanation": "Câu trả lời có 'Weil...' (Bởi vì...) nên câu hỏi dùng 'Warum'."
+    }
+  ],
+  "gram-a1-09": [
+    {
+      "id": "gram-a1-09-x1",
+      "kind": "mcq",
+      "question": "Chọn câu hỏi Ja/Nein đúng trật tự từ:",
+      "options": [
+        "Du kommst heute mit ins Schwimmbad?",
+        "Kommst du heute mit ins Schwimmbad?",
+        "Mitkommst du heute ins Schwimmbad?",
+        "Heute kommst du mit ins Schwimmbad?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trong câu hỏi Ja/Nein, động từ chia ('Kommst') đứng ở vị trí số 1, chủ ngữ ('du') đứng ngay sau, tiền tố tách ('mit') ở cuối."
+    },
+    {
+      "id": "gram-a1-09-x2",
+      "kind": "mcq",
+      "question": "Chọn câu trả lời phù hợp cho câu hỏi phủ định: „Hast du keinen Führerschein?“ – „_____, ich habe ihn seit zwei Jahren!“",
+      "options": ["Ja", "Nein", "Doch", "Nicht"],
+      "correctIndex": 2,
+      "explanation": "Để phản bác lại một câu hỏi có chứa yếu tố phủ định ('keinen'), tiếng Đức dùng 'Doch' (Có chứ!)."
+    },
+    {
+      "id": "gram-a1-09-x3",
+      "kind": "mcq",
+      "question": "Chọn câu hỏi Ja/Nein đúng:",
+      "options": [
+        "Das Doppelzimmer reservierst du?",
+        "Du reservierst das Doppelzimmer?",
+        "Reservieren du das Doppelzimmer?",
+        "Reservierst du das Doppelzimmer?"
+      ],
+      "correctIndex": 3,
+      "explanation": "Động từ chia theo ngôi 'du' là 'Reservierst' đứng ở vị trí đầu câu, tiếp theo là chủ ngữ 'du'."
+    },
+    {
+      "id": "gram-a1-09-x4",
+      "kind": "mcq",
+      "question": "Chọn câu hỏi Ja/Nein đúng với động từ 'ankommen':",
+      "options": [
+        "Kommt der Zug pünktlich am Bahnhof an?",
+        "Ankommt der Zug pünktlich am Bahnhof?",
+        "Der Zug kommt pünktlich am Bahnhof an?",
+        "Kommt an der Zug pünktlich am Bahnhof?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong câu hỏi Ja/Nein với động từ tách 'ankommen', phần gốc 'Kommt' đứng vị trí 1 và tiền tố 'an' đứng cuối câu."
+    },
+    {
+      "id": "gram-a1-09-x5",
+      "kind": "mcq",
+      "question": "Chọn câu trả lời đúng: „Übernachten Sie zwei Nächte bei uns?“ – „_____, von Freitag bis Sonntag.“",
+      "options": ["Doch", "Ja", "Kein", "Nicht"],
+      "correctIndex": 1,
+      "explanation": "Đây là câu hỏi khẳng định bình thường, nên đồng ý ta trả lời 'Ja'."
+    },
+    {
+      "id": "gram-a1-09-x6",
+      "kind": "fill_blank",
+      "question": "_____ dir mein neues Fahrrad? (gefallen) – Ja, sehr!",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Gefällt",
+      "hint": "Chia 'gefallen' ở vị trí 1 (viết hoa chữ đầu)",
+      "explanation": "Câu hỏi Ja/Nein bắt đầu bằng động từ chia 'Gefällt' (theo chủ ngữ 'mein neues Fahrrad')."
+    },
+    {
+      "id": "gram-a1-09-x7",
+      "kind": "fill_blank",
+      "question": "Fährst du nicht mit dem Zug? – _____, ich nehme den ICE um 10 Uhr!",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Doch",
+      "hint": "Từ dùng để phủ nhận lại câu hỏi có 'nicht' ('Có chứ!')",
+      "explanation": "Câu hỏi có 'nicht' nhưng thực tế người trả lời có đi tàu, nên bắt buộc dùng 'Doch'."
+    },
+    {
+      "id": "gram-a1-09-x8",
+      "kind": "fill_blank",
+      "question": "_____ wir heute in der Kantine essen? (können)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "Können",
+      "hint": "Chia động từ khuyết thiếu 'können' với 'wir' ở đầu câu",
+      "explanation": "Động từ khuyết thiếu 'Können' đứng vị trí 1 trong câu hỏi Ja/Nein, động từ nguyên thể 'essen' ở cuối câu."
+    }
+  ],
+  "gram-a1-10": [
+    {
+      "id": "gram-a1-10-x1",
+      "kind": "mcq",
+      "question": "Chọn mạo từ ở cách Akkusativ: „Ich suche _____ Bahnhof. Können Sie mir helfen?“",
+      "options": ["der", "dem", "den", "das"],
+      "correctIndex": 2,
+      "explanation": "Động từ 'suchen' đi với cách Akkusativ. 'der Bahnhof' (giống đực) đổi từ 'der' sang 'den'."
+    },
+    {
+      "id": "gram-a1-10-x2",
+      "kind": "mcq",
+      "question": "Chọn mạo từ đúng ở Akkusativ: „Lisa füllt _____ Lebenslauf sorgfältig aus.“",
+      "options": ["der", "dem", "ein", "den"],
+      "correctIndex": 3,
+      "explanation": "'ausfüllen' đi với Akkusativ. 'der Lebenslauf' (giống đực) đổi thành 'den Lebenslauf'."
+    },
+    {
+      "id": "gram-a1-10-x3",
+      "kind": "mcq",
+      "question": "Chọn mạo từ không xác định ở Akkusativ: „Er kauft _____ Hustensaft in der Apotheke.“",
+      "options": ["einen", "ein", "eine", "einem"],
+      "correctIndex": 0,
+      "explanation": "'kaufen' đi với Akkusativ. 'der Hustensaft' (giống đực) dùng mạo từ không xác định 'einen'."
+    },
+    {
+      "id": "gram-a1-10-x4",
+      "kind": "mcq",
+      "question": "Chọn mạo từ đúng: „Wir reservieren _____ Doppelzimmer mit Frühstück.“",
+      "options": ["einen", "ein", "eine", "einem"],
+      "correctIndex": 1,
+      "explanation": "'das Doppelzimmer' (giống trung) ở cách Akkusativ giữ nguyên mạo từ không xác định là 'ein'."
+    },
+    {
+      "id": "gram-a1-10-x5",
+      "kind": "mcq",
+      "question": "Chọn mạo từ đúng: „Ich kaufe _____ Fahrkarte am Schalter.“",
+      "options": ["einen", "ein", "eine", "einem"],
+      "correctIndex": 2,
+      "explanation": "'die Fahrkarte' (giống cái) ở cách Akkusativ vẫn là 'eine'."
+    },
+    {
+      "id": "gram-a1-10-x6",
+      "kind": "fill_blank",
+      "question": "Nächstes Jahr mache ich _____ Führerschein. (mạo từ xác định)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "den",
+      "hint": "Akkusativ của 'der Führerschein'",
+      "explanation": "'der Führerschein' (giống đực) làm tân ngữ Akkusativ của 'machen' nên đổi thành 'den'."
+    },
+    {
+      "id": "gram-a1-10-x7",
+      "kind": "fill_blank",
+      "question": "Heute lerne ich _____ neuen Kollegen in der Kantine kennen. (mạo từ xác định)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "den",
+      "hint": "Akkusativ của 'der Kollege' (giống đực)",
+      "explanation": "'kennenlernen' đi với Akkusativ; 'der Kollege' (giống đực) dùng mạo từ 'den'."
+    },
+    {
+      "id": "gram-a1-10-x8",
+      "kind": "fill_blank",
+      "question": "Wir besuchen morgen _____ berühmte Sehenswürdigkeit in Berlin. (mạo từ không xác định)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "eine",
+      "hint": "Akkusativ của 'die Sehenswürdigkeit' (giống cái)",
+      "explanation": "'die Sehenswürdigkeit' là giống cái, ở Akkusativ mạo từ không xác định là 'eine'."
+    }
+  ],
+  "gram-a1-11": [
+    {
+      "id": "gram-a1-11-x1",
+      "kind": "mcq",
+      "question": "Chọn câu đúng với động từ tách 'abfahren':",
+      "options": [
+        "Der Zug abfährt um 10:15 Uhr.",
+        "Der Zug fährt um 10:15 Uhr ab.",
+        "Der Zug fährt ab um 10:15 Uhr.",
+        "Um 10:15 Uhr abfährt der Zug."
+      ],
+      "correctIndex": 1,
+      "explanation": "Động từ tách 'abfahren' tách tiền tố 'ab' ra cuối câu, còn phần gốc 'fährt' đứng ở vị trí số 2."
+    },
+    {
+      "id": "gram-a1-11-x2",
+      "kind": "mcq",
+      "question": "Điền phần còn thiếu cho động từ 'ausfüllen': „An der Rezeption fülle ich das Formular _____.“",
+      "options": ["ab", "an", "aus", "ein"],
+      "correctIndex": 2,
+      "explanation": "'ausfüllen' (điền vào đơn/biểu mẫu) có tiền tố tách là 'aus' đặt ở cuối câu."
+    },
+    {
+      "id": "gram-a1-11-x3",
+      "kind": "mcq",
+      "question": "Chọn tiền tố đúng: „Bitte klopf erst _____, bevor du ins Büro kommst.“ (anklopfen)",
+      "options": ["aus", "um", "auf", "an"],
+      "correctIndex": 3,
+      "explanation": "'anklopfen' (gõ cửa) tách tiền tố 'an' ra sau."
+    },
+    {
+      "id": "gram-a1-11-x4",
+      "kind": "mcq",
+      "question": "Chọn câu đúng với 'umziehen' (chuyển nhà):",
+      "options": [
+        "Nächsten Monat ziehen wir nach München um.",
+        "Nächsten Monat umziehen wir nach München.",
+        "Nächsten Monat wir ziehen nach München um.",
+        "Wir umziehen nächsten Monat nach München."
+      ],
+      "correctIndex": 0,
+      "explanation": "Khi 'Nächsten Monat' đứng vị trí 1, động từ chia 'ziehen' đứng vị trí 2 và tiền tố 'um' ở cuối câu."
+    },
+    {
+      "id": "gram-a1-11-x5",
+      "kind": "mcq",
+      "question": "Điền động từ tách đúng: „Wir _____ am Bahnhof ein und am Schwimmbad wieder _____.“",
+      "options": [
+        "fahren ... an",
+        "steigen ... aus",
+        "kommen ... mit",
+        "hören ... auf"
+      ],
+      "correctIndex": 1,
+      "explanation": "'einsteigen' (lên xe/tàu) và 'aussteigen' (xuống xe/tàu) ghép thành 'Wir steigen ... ein und ... aus'."
+    },
+    {
+      "id": "gram-a1-11-x6",
+      "kind": "fill_blank",
+      "question": "Der Regen hört endlich _____ und wir können spazieren gehen. (aufhören)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "auf",
+      "hint": "Tiền tố tách của 'aufhören' (ngừng, tạnh)",
+      "explanation": "'aufhören' là động từ tách, tiền tố 'auf' đứng cuối mệnh đề."
+    },
+    {
+      "id": "gram-a1-11-x7",
+      "kind": "fill_blank",
+      "question": "In der neuen Firma _____ ich viele nette Kollegen kennen. (kennenlernen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "lerne",
+      "hint": "Phần gốc của 'kennenlernen' chia với 'ich'",
+      "explanation": "'kennenlernen' tách 'kennen' ra cuối câu, còn 'lernen' chia ở vị trí 2 với 'ich' là 'lerne'."
+    },
+    {
+      "id": "gram-a1-11-x8",
+      "kind": "fill_blank",
+      "question": "Der Bus _____ pünktlich um 18:00 Uhr am Bahnhof an. (ankommen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "kommt",
+      "hint": "Phần gốc của 'ankommen' chia với 'der Bus'",
+      "explanation": "'ankommen' chia theo ngôi thứ 3 số ít ('der Bus') có 'kommt' ở vị trí 2 và 'an' ở cuối câu."
+    }
+  ],
+  "gram-a1-12": [
+    {
+      "id": "gram-a1-12-x1",
+      "kind": "mcq",
+      "question": "Chọn động từ khuyết thiếu phù hợp: „Du _____ vor der Fahrt eine Fahrkarte kaufen.“ (nghĩa vụ)",
+      "options": ["darfst", "willst", "musst", "kannst"],
+      "correctIndex": 2,
+      "explanation": "Diễn tả sự bắt buộc/nghĩa vụ ('phải mua vé') dùng 'müssen', chia với 'du' là 'musst'."
+    },
+    {
+      "id": "gram-a1-12-x2",
+      "kind": "mcq",
+      "question": "Chọn dạng đúng của 'dürfen': „Hier in der Kantine _____ man nicht rauchen.“",
+      "options": ["dürft", "darfst", "dürfen", "darf"],
+      "correctIndex": 3,
+      "explanation": "Đại từ 'man' chia giống ngôi thứ 3 số ít (er/sie/es), nên 'dürfen' chia là 'darf'."
+    },
+    {
+      "id": "gram-a1-12-x3",
+      "kind": "mcq",
+      "question": "Chọn câu đúng trật tự từ với động từ khuyết thiếu và động từ tách 'mitkommen':",
+      "options": [
+        "Ich möchte heute Abend gern mitkommen.",
+        "Ich möchte heute Abend gern komme mit.",
+        "Ich mitkommen möchte heute Abend gern.",
+        "Ich möchte mit heute Abend gern kommen."
+      ],
+      "correctIndex": 0,
+      "explanation": "Khi đi với động từ khuyết thiếu ('möchte'), động từ tách ('mitkommen') KHÔNG tách mà đứng nguyên thể ở cuối câu."
+    },
+    {
+      "id": "gram-a1-12-x4",
+      "kind": "mcq",
+      "question": "Chọn động từ đúng: „Der Arzt sagt, ich _____ den Hustensaft dreimal täglich nehmen.“ (lời khuyên)",
+      "options": ["darf", "soll", "kann", "will"],
+      "correctIndex": 1,
+      "explanation": "Truyền đạt lời khuyên hoặc chỉ dẫn của bác sĩ ('nên uống siro ho') dùng 'sollen' → 'ich soll'."
+    },
+    {
+      "id": "gram-a1-12-x5",
+      "kind": "mcq",
+      "question": "Chọn dạng đúng của 'können': „_____ Sie mir eine gute Apotheke empfehlen?“",
+      "options": ["Kann", "Kannst", "Können", "Könnt"],
+      "correctIndex": 2,
+      "explanation": "Câu nhờ vả lịch sự với 'Sie' dùng 'Können Sie ... empfehlen?'."
+    },
+    {
+      "id": "gram-a1-12-x6",
+      "kind": "fill_blank",
+      "question": "Wir _____ morgen ein Doppelzimmer an der Rezeption reservieren. (wollen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "wollen",
+      "hint": "Chia 'wollen' với 'wir'",
+      "explanation": "Với chủ ngữ 'wir', động từ khuyết thiếu 'wollen' giữ nguyên là 'wollen'."
+    },
+    {
+      "id": "gram-a1-12-x7",
+      "kind": "fill_blank",
+      "question": "Marie _____ schon sehr gut Auto fahren, sie hat den Führerschein. (können)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "kann",
+      "hint": "Chia 'können' với ngôi thứ 3 số ít 'Marie'",
+      "explanation": "Ngôi thứ 3 số ít của 'können' là 'kann' (không có đuôi -t)."
+    },
+    {
+      "id": "gram-a1-12-x8",
+      "kind": "fill_blank",
+      "question": "Ich _____ heute noch meine Bewerbung fertig schreiben. (müssen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "muss",
+      "hint": "Chia 'müssen' với 'ich'",
+      "explanation": "Động từ 'müssen' ở ngôi 'ich' chia là 'muss' (không có umlaut và không có đuôi -e)."
+    }
+  ],
+  "gram-a1-13": [
+    {
+      "id": "gram-a1-13-x1",
+      "kind": "mcq",
+      "question": "Chọn câu có trật tự từ đúng (quy tắc V2 – động từ ở vị trí số 2):",
+      "options": [
+        "Morgen ich fahre zum Bahnhof.",
+        "Morgen zum Bahnhof fahre ich.",
+        "Morgen fahre ich zum Bahnhof.",
+        "Fahre morgen ich zum Bahnhof."
+      ],
+      "correctIndex": 2,
+      "explanation": "Khi trạng từ thời gian 'Morgen' đứng vị trí 1, động từ chia 'fahre' bắt buộc đứng vị trí 2 và chủ ngữ 'ich' đảo ra vị trí 3."
+    },
+    {
+      "id": "gram-a1-13-x2",
+      "kind": "mcq",
+      "question": "Chọn câu đúng trật tự với liên từ vị trí 0 ('und', 'aber', 'oder', 'denn'):",
+      "options": [
+        "Ich habe Kopfschmerzen, aber gehe ich heute zur Arbeit.",
+        "Ich habe Kopfschmerzen, aber zur Arbeit ich gehe.",
+        "Ich habe Kopfschmerzen, aber ich zur Arbeit gehe.",
+        "Ich habe Kopfschmerzen, aber ich gehe heute zur Arbeit."
+      ],
+      "correctIndex": 3,
+      "explanation": "Liên từ 'aber' chiếm vị trí 0 (không làm đảo ngữ), nên sau 'aber' là chủ ngữ 'ich' (vị trí 1) rồi đến động từ 'gehe' (vị trí 2)."
+    },
+    {
+      "id": "gram-a1-13-x3",
+      "kind": "mcq",
+      "question": "Chọn câu đúng theo quy tắc Satzklammer (khung câu):",
+      "options": [
+        "Am Samstag wollen wir alle Sehenswürdigkeiten besichtigen.",
+        "Am Samstag wir wollen besichtigen alle Sehenswürdigkeiten.",
+        "Am Samstag wollen besichtigen wir alle Sehenswürdigkeiten.",
+        "Am Samstag wollen wir besichtigen alle Sehenswürdigkeiten."
+      ],
+      "correctIndex": 0,
+      "explanation": "Động từ chia 'wollen' đứng vị trí 2, còn động từ nguyên thể 'besichtigen' đứng cuối cùng tạo thành khung câu."
+    },
+    {
+      "id": "gram-a1-13-x4",
+      "kind": "mcq",
+      "question": "Chọn câu đúng trật tự (TeKaMoLo – Thời gian trước Địa điểm):",
+      "options": [
+        "Ich treffe im Schwimmbad um 16 Uhr meine Freunde.",
+        "Ich treffe heute um 16 Uhr im Schwimmbad meine Freunde.",
+        "Heute um 16 Uhr ich treffe meine Freunde im Schwimmbad.",
+        "Ich um 16 Uhr treffe heute meine Freunde im Schwimmbad."
+      ],
+      "correctIndex": 1,
+      "explanation": "Trong câu trần thuật, động từ 'treffe' ở vị trí 2, và yếu tố Thời gian ('heute um 16 Uhr') đứng trước Địa điểm ('im Schwimmbad')."
+    },
+    {
+      "id": "gram-a1-13-x5",
+      "kind": "mcq",
+      "question": "Chọn câu đúng với trạng từ 'deshalb' (chiếm vị trí 1):",
+      "options": [
+        "Es regnet stark, deshalb wir übernachten im Hotel.",
+        "Es regnet stark, deshalb im Hotel übernachten wir.",
+        "Es regnet stark, deshalb übernachten wir im Hotel.",
+        "Es regnet stark, deshalb wir im Hotel übernachten."
+      ],
+      "correctIndex": 2,
+      "explanation": "'deshalb' là trạng từ nối chiếm vị trí 1, vì vậy động từ 'übernachten' phải đứng ngay ở vị trí 2 trước chủ ngữ 'wir'."
+    },
+    {
+      "id": "gram-a1-13-x6",
+      "kind": "fill_blank",
+      "question": "Um 12 Uhr _____ wir gemeinsam in der Kantine. (essen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "essen",
+      "hint": "Động từ chia ở vị trí 2 sau 'Um 12 Uhr'",
+      "explanation": "'Um 12 Uhr' ở vị trí 1 nên động từ chia 'essen' đứng ngay vị trí 2 trước chủ ngữ 'wir'."
+    },
+    {
+      "id": "gram-a1-13-x7",
+      "kind": "fill_blank",
+      "question": "Ich bleibe zu Hause, _____ ich muss meine Bewerbung schreiben. (liên từ 'vì' ở vị trí 0)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "denn",
+      "hint": "Liên từ chỉ nguyên nhân đứng ở vị trí 0 (không đẩy động từ ra cuối)",
+      "explanation": "Vì mệnh đề sau có động từ 'muss' ở vị trí 2 (không ở cuối câu), liên từ chỉ nguyên nhân đúng là 'denn'."
+    },
+    {
+      "id": "gram-a1-13-x8",
+      "kind": "fill_blank",
+      "question": "Nach der Arbeit _____ ich schnell in die Apotheke. (gehen)",
+      "options": [],
+      "correctIndex": 0,
+      "correctText": "gehe",
+      "hint": "Chia 'gehen' ở vị trí 2 sau 'Nach der Arbeit'",
+      "explanation": "Cụm thời gian 'Nach der Arbeit' đứng vị trí 1 nên động từ 'gehe' đứng ở vị trí 2."
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import {
   GitCompareArrows,
   BookOpenText,
   PenLine,
+  Mic,
   ClipboardCheck,
   BarChart3,
   Menu,
@@ -37,6 +38,7 @@ export const NAV_ITEMS: NavItem[] = [
   { to: '/luyen-noi', label: 'Luyện nối', subDe: 'Zuordnen', icon: GitCompareArrows },
   { to: '/luyen-doc', label: 'Luyện đọc', subDe: 'Lesen', icon: BookOpenText },
   { to: '/luyen-viet', label: 'Luyện viết', subDe: 'Schreiben', icon: PenLine },
+  { to: '/sprechen', label: 'Luyện nói', subDe: 'Sprechen', icon: Mic },
   { to: '/kiem-tra', label: 'Kiểm tra', subDe: 'Prüfung', icon: ClipboardCheck },
   { to: '/thong-ke', label: 'Thống kê học tập', subDe: 'Statistik', icon: BarChart3 },
 ];

@@ -1,0 +1,2087 @@
+[
+  {
+    "id": "v-ev-001",
+    "german": "Steckdose",
+    "vietnamese": "ổ cắm điện",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Steckdosen",
+    "pronunciation": "/ˈʃtɛkˌdoːzə/",
+    "exampleDe": "Gibt es hier eine freie Steckdose für meinen Laptop?",
+    "exampleVi": "Ở đây có ổ cắm điện nào còn trống cho máy tính xách tay của tôi không?",
+    "relatedWords": [
+      "Strom",
+      "Stecker",
+      "Ladegerät"
+    ],
+    "emoji": "🔌"
+  },
+  {
+    "id": "v-ev-002",
+    "german": "Ladegerät",
+    "vietnamese": "bộ sạc (điện thoại, thiết bị)",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "das",
+    "plural": "die Ladegeräte",
+    "pronunciation": "/ˈlaːdəɡəˌʁɛːt/",
+    "exampleDe": "Ich habe mein Ladegerät zu Hause vergessen.",
+    "exampleVi": "Tôi đã quên bộ sạc ở nhà mất rồi.",
+    "relatedWords": [
+      "Akku",
+      "Handy",
+      "Steckdose"
+    ],
+    "emoji": "🔋"
+  },
+  {
+    "id": "v-ev-003",
+    "german": "Wasserkocher",
+    "vietnamese": "ấm đun nước siêu tốc",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Wasserkocher",
+    "pronunciation": "/ˈvasɐˌkɔxɐ/",
+    "exampleDe": "Mach bitte den Wasserkocher an, ich möchte Tee trinken.",
+    "exampleVi": "Làm ơn bật ấm đun nước lên nhé, tôi muốn uống trà.",
+    "relatedWords": [
+      "Küche",
+      "kochen",
+      "Tee"
+    ],
+    "emoji": "🫖"
+  },
+  {
+    "id": "v-ev-004",
+    "german": "Mikrowelle",
+    "vietnamese": "lò vi sóng",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Mikrowellen",
+    "pronunciation": "/ˈmiːkʁoˌvɛlə/",
+    "exampleDe": "Ich mache die Suppe schnell in der Mikrowelle warm.",
+    "exampleVi": "Tôi hâm nóng món súp nhanh trong lò vi sóng.",
+    "relatedWords": [
+      "Herd",
+      "Kühlschrank",
+      "warmmachen"
+    ],
+    "emoji": "♨️"
+  },
+  {
+    "id": "v-ev-005",
+    "german": "Klimaanlage",
+    "vietnamese": "máy điều hòa không khí",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Klimaanlagen",
+    "pronunciation": "/ˈkliːmaˌʔanlaːɡə/",
+    "exampleDe": "Im Sommer brauchen wir im Büro die Klimaanlage.",
+    "exampleVi": "Vào mùa hè chúng tôi cần máy điều hòa trong văn phòng.",
+    "relatedWords": [
+      "Heizung",
+      "kühl",
+      "Temperatur"
+    ],
+    "emoji": "❄️"
+  },
+  {
+    "id": "v-ev-006",
+    "german": "Heizung",
+    "vietnamese": "hệ thống sưởi, lò sưởi",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Heizungen",
+    "pronunciation": "/ˈhaɪ̯tsʊŋ/",
+    "exampleDe": "Es ist kalt im Zimmer, ich drehe die Heizung auf.",
+    "exampleVi": "Trong phòng lạnh quá, tôi vặn máy sưởi lên.",
+    "relatedWords": [
+      "heizen",
+      "warm",
+      "Winter"
+    ],
+    "emoji": "🔥"
+  },
+  {
+    "id": "v-ev-007",
+    "german": "Handtuch",
+    "vietnamese": "khăn tắm, khăn lau tay",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "das",
+    "plural": "die Handtücher",
+    "pronunciation": "/ˈhantˌtuːx/",
+    "exampleDe": "Im Badezimmer liegen frische Handtücher für dich.",
+    "exampleVi": "Trong phòng tắm có sẵn khăn sạch cho bạn đó.",
+    "relatedWords": [
+      "Bad",
+      "duschen",
+      "Seife"
+    ],
+    "emoji": "🛁"
+  },
+  {
+    "id": "v-ev-008",
+    "german": "Föhn",
+    "vietnamese": "máy sấy tóc",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Föhne",
+    "pronunciation": "/føːn/",
+    "exampleDe": "Hast du einen Föhn? Meine Haare sind noch nass.",
+    "exampleVi": "Bạn có máy sấy tóc không? Tóc tôi vẫn còn ướt.",
+    "relatedWords": [
+      "Haare",
+      "trocknen",
+      "Badezimmer"
+    ],
+    "emoji": "💨"
+  },
+  {
+    "id": "v-ev-009",
+    "german": "Kissen",
+    "vietnamese": "cái gối",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "das",
+    "plural": "die Kissen",
+    "pronunciation": "/ˈkɪsn̩/",
+    "exampleDe": "Dieses Kissen ist sehr weich und bequem.",
+    "exampleVi": "Chiếc gối này rất mềm và êm ái.",
+    "relatedWords": [
+      "Bett",
+      "Decke",
+      "schlafen"
+    ],
+    "emoji": "🛏️"
+  },
+  {
+    "id": "v-ev-010",
+    "german": "Decke",
+    "vietnamese": "cái chăn; trần nhà",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Decken",
+    "pronunciation": "/ˈdɛkə/",
+    "exampleDe": "Im Winter schlafe ich gern unter einer warmen Decke.",
+    "exampleVi": "Vào mùa đông tôi thích ngủ dưới một chiếc chăn ấm.",
+    "relatedWords": [
+      "Kissen",
+      "Bett",
+      "warm"
+    ],
+    "emoji": "🛌"
+  },
+  {
+    "id": "v-ev-011",
+    "german": "Schlüsselbund",
+    "vietnamese": "chùm chìa khóa",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Schlüsselbunde",
+    "pronunciation": "/ˈʃlʏsl̩ˌbʊnt/",
+    "exampleDe": "Mein Schlüsselbund liegt immer auf dem Tisch im Flur.",
+    "exampleVi": "Chùm chìa khóa của tôi luôn nằm trên bàn ở hành lang.",
+    "relatedWords": [
+      "Schlüssel",
+      "Tür",
+      "abschließen"
+    ],
+    "emoji": "🔑"
+  },
+  {
+    "id": "v-ev-012",
+    "german": "Müll",
+    "vietnamese": "rác thải",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "kein Plural",
+    "pronunciation": "/mʏl/",
+    "exampleDe": "Kannst du bitte heute Abend den Müll rausbringen?",
+    "exampleVi": "Tối nay bạn mang rác ra ngoài đổ giúp nhé?",
+    "relatedWords": [
+      "Mülleimer",
+      "Mülltrennung",
+      "Tonne"
+    ],
+    "emoji": "🗑️"
+  },
+  {
+    "id": "v-ev-013",
+    "german": "Spülmaschine",
+    "vietnamese": "máy rửa bát",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Spülmaschinen",
+    "pronunciation": "/ˈʃpyːlmaˌʃiːnə/",
+    "exampleDe": "Nach dem Essen räumen wir das Geschirr in die Spülmaschine.",
+    "exampleVi": "Sau bữa ăn chúng tôi xếp bát đĩa vào máy rửa bát.",
+    "relatedWords": [
+      "Geschirr",
+      "abwaschen",
+      "Küche"
+    ],
+    "emoji": "🍽️"
+  },
+  {
+    "id": "v-ev-014",
+    "german": "Mülleimer",
+    "vietnamese": "thùng rác",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Mülleimer",
+    "pronunciation": "/ˈmʏlˌʔaɪ̯mɐ/",
+    "exampleDe": "Der Mülleimer in der Küche ist schon voll.",
+    "exampleVi": "Thùng rác trong bếp đã đầy rồi.",
+    "relatedWords": [
+      "Müll",
+      "Küche",
+      "wegwerfen"
+    ],
+    "emoji": "🗑️"
+  },
+  {
+    "id": "v-ev-015",
+    "german": "Klingel",
+    "vietnamese": "chuông cửa",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Klingeln",
+    "pronunciation": "/ˈklɪŋl̩/",
+    "exampleDe": "Unser Name steht ganz oben an der Klingel.",
+    "exampleVi": "Tên của chúng tôi ghi ở trên cùng bên chuông cửa.",
+    "relatedWords": [
+      "klingeln",
+      "Haustür",
+      "Briefkasten"
+    ],
+    "emoji": "🔔"
+  },
+  {
+    "id": "v-ev-016",
+    "german": "Briefkasten",
+    "vietnamese": "hộp thư",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Briefkästen",
+    "pronunciation": "/ˈbʁiːfˌkastn̩/",
+    "exampleDe": "Ich schaue jeden Tag in den Briefkasten.",
+    "exampleVi": "Ngày nào tôi cũng kiểm tra hộp thư.",
+    "relatedWords": [
+      "Brief",
+      "Post",
+      "Klingel"
+    ],
+    "emoji": "📬"
+  },
+  {
+    "id": "v-ev-017",
+    "german": "bequem",
+    "vietnamese": "thoải mái, êm ái",
+    "level": "A1",
+    "topicId": "a1-wohnen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/bəˈkveːm/",
+    "exampleDe": "Das neue Sofa im Wohnzimmer ist sehr bequem.",
+    "exampleVi": "Chiếc ghế sofa mới trong phòng khách rất êm ái.",
+    "relatedWords": [
+      "Sofa",
+      "Schuhe",
+      "gemütlich"
+    ],
+    "antonym": "unbequem",
+    "emoji": "🛋️"
+  },
+  {
+    "id": "v-ev-018",
+    "german": "abwaschen",
+    "vietnamese": "rửa bát đĩa",
+    "level": "A1",
+    "topicId": "a1-tagesablauf",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈapˌvaʃn̩/",
+    "exampleDe": "Nach dem Abendessen wasche ich das Geschirr ab.",
+    "exampleVi": "Sau bữa tối tôi rửa bát đĩa.",
+    "relatedWords": [
+      "Geschirr",
+      "Spülmaschine",
+      "Küche"
+    ],
+    "infinitive": "abwaschen",
+    "conjugation": {
+      "ich": "wasche ab",
+      "du": "wäschst ab",
+      "erSieEs": "wäscht ab",
+      "wir": "waschen ab",
+      "ihr": "wascht ab",
+      "sieSie": "waschen ab"
+    },
+    "emoji": "🧼"
+  },
+  {
+    "id": "v-ev-019",
+    "german": "bügeln",
+    "vietnamese": "là (ủi) quần áo",
+    "level": "A1",
+    "topicId": "a1-tagesablauf",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈbyːɡl̩n/",
+    "exampleDe": "Am Sonntag bügle ich meine Hemden für die Woche.",
+    "exampleVi": "Vào Chủ nhật tôi là áo sơ mi cho cả tuần.",
+    "relatedWords": [
+      "Wäsche",
+      "Hemd",
+      "waschen"
+    ],
+    "infinitive": "bügeln",
+    "conjugation": {
+      "ich": "bügle",
+      "du": "bügelst",
+      "erSieEs": "bügelt",
+      "wir": "bügeln",
+      "ihr": "bügelt",
+      "sieSie": "bügeln"
+    },
+    "emoji": "👔"
+  },
+  {
+    "id": "v-ev-020",
+    "german": "staubsaugen",
+    "vietnamese": "hút bụi",
+    "level": "A1",
+    "topicId": "a1-tagesablauf",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈʃtaʊ̯pˌzaʊ̯ɡn̩/",
+    "exampleDe": "Am Samstagvormittag staubsauge ich die ganze Wohnung.",
+    "exampleVi": "Sáng thứ Bảy tôi hút bụi toàn bộ căn hộ.",
+    "relatedWords": [
+      "putzen",
+      "Teppich",
+      "sauber"
+    ],
+    "infinitive": "staubsaugen",
+    "conjugation": {
+      "ich": "staubsauge",
+      "du": "staubsaugst",
+      "erSieEs": "staubsaugt",
+      "wir": "staubsaugen",
+      "ihr": "staubsaugt",
+      "sieSie": "staubsaugen"
+    },
+    "emoji": "🧹"
+  },
+  {
+    "id": "v-ev-021",
+    "german": "gießen",
+    "vietnamese": "tưới (cây), rót",
+    "level": "A1",
+    "topicId": "a1-tagesablauf",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈɡiːsn̩/",
+    "exampleDe": "Im Sommer gieße ich die Blumen auf dem Balkon jeden Abend.",
+    "exampleVi": "Vào mùa hè tối nào tôi cũng tưới hoa ngoài ban công.",
+    "relatedWords": [
+      "Blumen",
+      "Pflanze",
+      "Wasser"
+    ],
+    "infinitive": "gießen",
+    "conjugation": {
+      "ich": "gieße",
+      "du": "gießt",
+      "erSieEs": "gießt",
+      "wir": "gießen",
+      "ihr": "gießt",
+      "sieSie": "gießen"
+    },
+    "emoji": "🪴"
+  },
+  {
+    "id": "v-ev-022",
+    "german": "lüften",
+    "vietnamese": "mở cửa thông gió",
+    "level": "A1",
+    "topicId": "a1-tagesablauf",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈlʏftn̩/",
+    "exampleDe": "Morgens lüfte ich das Schlafzimmer für zehn Minuten.",
+    "exampleVi": "Buổi sáng tôi mở cửa thông gió phòng ngủ trong mười phút.",
+    "relatedWords": [
+      "Fenster",
+      "Luft",
+      "frisch"
+    ],
+    "infinitive": "lüften",
+    "conjugation": {
+      "ich": "lüfte",
+      "du": "lüftest",
+      "erSieEs": "lüftet",
+      "wir": "lüften",
+      "ihr": "lüftet",
+      "sieSie": "lüften"
+    },
+    "emoji": "🪟"
+  },
+  {
+    "id": "v-ev-023",
+    "german": "abschließen",
+    "vietnamese": "khóa cửa lại",
+    "level": "A1",
+    "topicId": "a1-tagesablauf",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈapˌʃliːsn̩/",
+    "exampleDe": "Vergiss nicht, die Haustür abzuschließen!",
+    "exampleVi": "Đừng quên khóa cửa chính lại nhé!",
+    "relatedWords": [
+      "Schlüssel",
+      "aufschließen",
+      "Tür"
+    ],
+    "infinitive": "abschließen",
+    "conjugation": {
+      "ich": "schließe ab",
+      "du": "schließt ab",
+      "erSieEs": "schließt ab",
+      "wir": "schließen ab",
+      "ihr": "schließt ab",
+      "sieSie": "schließen ab"
+    },
+    "emoji": "🔒"
+  },
+  {
+    "id": "v-ev-024",
+    "german": "aufschließen",
+    "vietnamese": "mở khóa cửa",
+    "level": "A1",
+    "topicId": "a1-tagesablauf",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈaʊ̯fˌʃliːsn̩/",
+    "exampleDe": "Kannst du bitte die Tür aufschließen? Meine Hände sind voll.",
+    "exampleVi": "Bạn mở khóa cửa giúp tôi với? Hai tay tôi đang bận xách đồ.",
+    "relatedWords": [
+      "Schlüssel",
+      "abschließen",
+      "öffnen"
+    ],
+    "infinitive": "aufschließen",
+    "conjugation": {
+      "ich": "schließe auf",
+      "du": "schließt auf",
+      "erSieEs": "schließt auf",
+      "wir": "schließen auf",
+      "ihr": "schließt auf",
+      "sieSie": "schließen auf"
+    },
+    "emoji": "🔓"
+  },
+  {
+    "id": "v-ev-025",
+    "german": "müde",
+    "vietnamese": "mệt mỏi, buồn ngủ",
+    "level": "A1",
+    "topicId": "a1-tagesablauf",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈmyːdə/",
+    "exampleDe": "Nach einem langen Arbeitstag bin ich sehr müde.",
+    "exampleVi": "Sau một ngày làm việc dài tôi thấy rất mệt mỏi.",
+    "relatedWords": [
+      "schlafen",
+      "Bett",
+      "Abend"
+    ],
+    "antonym": "wach",
+    "emoji": "😴"
+  },
+  {
+    "id": "v-ev-026",
+    "german": "wach",
+    "vietnamese": "tỉnh táo, đã thức giấc",
+    "level": "A1",
+    "topicId": "a1-tagesablauf",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/vax/",
+    "exampleDe": "Nach einer Tasse Kaffee bin ich endlich richtig wach.",
+    "exampleVi": "Sau một tách cà phê cuối cùng tôi cũng tỉnh táo hẳn.",
+    "relatedWords": [
+      "aufwachen",
+      "Kaffee",
+      "Morgen"
+    ],
+    "antonym": "müde",
+    "emoji": "👀"
+  },
+  {
+    "id": "v-ev-027",
+    "german": "Einkaufswagen",
+    "vietnamese": "xe đẩy siêu thị",
+    "level": "A1",
+    "topicId": "a1-einkaufen",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Einkaufswagen",
+    "pronunciation": "/ˈaɪ̯nkaʊ̯fsˌvaːɡn̩/",
+    "exampleDe": "Für den Einkaufswagen brauchen wir eine Ein-Euro-Münze.",
+    "exampleVi": "Để lấy xe đẩy siêu thị chúng ta cần một đồng xu 1 Euro.",
+    "relatedWords": [
+      "Supermarkt",
+      "einkaufen",
+      "Kasse"
+    ],
+    "emoji": "🛒"
+  },
+  {
+    "id": "v-ev-028",
+    "german": "Wechselgeld",
+    "vietnamese": "tiền thối, tiền trả lại",
+    "level": "A1",
+    "topicId": "a1-einkaufen",
+    "partOfSpeech": "noun",
+    "article": "das",
+    "plural": "kein Plural",
+    "pronunciation": "/ˈvɛksl̩ˌɡɛlt/",
+    "exampleDe": "Hier ist Ihr Wechselgeld, bitte schön!",
+    "exampleVi": "Đây là tiền thối của quý khách, xin mời nhận ạ!",
+    "relatedWords": [
+      "bezahlen",
+      "Bargeld",
+      "Kasse"
+    ],
+    "emoji": "🪙"
+  },
+  {
+    "id": "v-ev-029",
+    "german": "Rabatt",
+    "vietnamese": "giảm giá, chiết khấu",
+    "level": "A1",
+    "topicId": "a1-einkaufen",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Rabatte",
+    "pronunciation": "/ʁaˈbat/",
+    "exampleDe": "Heute gibt es 20 Prozent Rabatt auf alle Jacken.",
+    "exampleVi": "Hôm nay tất cả áo khoác đều được giảm giá 20 phần trăm.",
+    "relatedWords": [
+      "Angebot",
+      "günstig",
+      "Preis"
+    ],
+    "emoji": "🏷️"
+  },
+  {
+    "id": "v-ev-030",
+    "german": "Warteschlange",
+    "vietnamese": "hàng người xếp hàng chờ",
+    "level": "A1",
+    "topicId": "a1-einkaufen",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Warteschlangen",
+    "pronunciation": "/ˈvaʁtəˌʃlaŋə/",
+    "exampleDe": "An der Kasse ist heute eine sehr lange Warteschlange.",
+    "exampleVi": "Hôm nay ở quầy thu ngân hàng người xếp hàng rất dài.",
+    "relatedWords": [
+      "warten",
+      "Kasse",
+      "anstehen"
+    ],
+    "emoji": "🧍"
+  },
+  {
+    "id": "v-ev-031",
+    "german": "Kassenbon",
+    "vietnamese": "hóa đơn tính tiền siêu thị",
+    "level": "A1",
+    "topicId": "a1-einkaufen",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Kassenbons",
+    "pronunciation": "/ˈkasn̩ˌbɔŋ/",
+    "exampleDe": "Brauchen Sie den Kassenbon? – Ja, bitte.",
+    "exampleVi": "Quý khách có cần hóa đơn tính tiền không? – Có, làm ơn cho tôi.",
+    "relatedWords": [
+      "Kasse",
+      "Quittung",
+      "umtauschen"
+    ],
+    "emoji": "🧾"
+  },
+  {
+    "id": "v-ev-032",
+    "german": "Pfand",
+    "vietnamese": "tiền đặt cọc vỏ chai",
+    "level": "A1",
+    "topicId": "a1-einkaufen",
+    "partOfSpeech": "noun",
+    "article": "das",
+    "plural": "die Pfänder",
+    "pronunciation": "/pfant/",
+    "exampleDe": "In Deutschland zahlt man 25 Cent Pfand für eine Plastikflasche.",
+    "exampleVi": "Ở Đức người ta trả 25 xu tiền đặt cọc cho một chai nhựa.",
+    "relatedWords": [
+      "Flasche",
+      "Supermarkt",
+      "zurückgeben"
+    ],
+    "emoji": "♻️"
+  },
+  {
+    "id": "v-ev-033",
+    "german": "Drogerie",
+    "vietnamese": "cửa hàng hóa mỹ phẩm",
+    "level": "A1",
+    "topicId": "a1-einkaufen",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Drogerien",
+    "pronunciation": "/dʁoɡəˈʁiː/",
+    "exampleDe": "Shampoo und Zahnpasta kaufe ich in der Drogerie.",
+    "exampleVi": "Tôi mua dầu gội và kem đánh răng ở cửa hàng hóa mỹ phẩm.",
+    "relatedWords": [
+      "Seife",
+      "Supermarkt",
+      "einkaufen"
+    ],
+    "emoji": "🧴"
+  },
+  {
+    "id": "v-ev-034",
+    "german": "ausgeben",
+    "vietnamese": "chi tiêu (tiền)",
+    "level": "A1",
+    "topicId": "a1-einkaufen",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈaʊ̯sˌɡeːbn̩/",
+    "exampleDe": "Ich möchte diesen Monat nicht so viel Geld ausgeben.",
+    "exampleVi": "Tháng này tôi không muốn chi tiêu quá nhiều tiền.",
+    "relatedWords": [
+      "Geld",
+      "sparen",
+      "bezahlen"
+    ],
+    "infinitive": "ausgeben",
+    "conjugation": {
+      "ich": "gebe aus",
+      "du": "gibst aus",
+      "erSieEs": "gibt aus",
+      "wir": "geben aus",
+      "ihr": "gebt aus",
+      "sieSie": "geben aus"
+    },
+    "emoji": "💸"
+  },
+  {
+    "id": "v-ev-035",
+    "german": "sparen",
+    "vietnamese": "tiết kiệm",
+    "level": "A1",
+    "topicId": "a1-einkaufen",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈʃpaːʁən/",
+    "exampleDe": "Wir sparen Geld für unseren nächsten Urlaub.",
+    "exampleVi": "Chúng tôi đang tiết kiệm tiền cho kỳ nghỉ sắp tới.",
+    "relatedWords": [
+      "Geld",
+      "ausgeben",
+      "Konto"
+    ],
+    "infinitive": "sparen",
+    "conjugation": {
+      "ich": "spare",
+      "du": "sparst",
+      "erSieEs": "spart",
+      "wir": "sparen",
+      "ihr": "spart",
+      "sieSie": "sparen"
+    },
+    "emoji": "🐷"
+  },
+  {
+    "id": "v-ev-036",
+    "german": "praktisch",
+    "vietnamese": "tiện lợi, thiết thực",
+    "level": "A1",
+    "topicId": "a1-einkaufen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈpʁaktɪʃ/",
+    "exampleDe": "Dieser kleine Rucksack ist sehr praktisch für die Stadt.",
+    "exampleVi": "Chiếc ba lô nhỏ này rất tiện lợi khi đi trong thành phố.",
+    "relatedWords": [
+      "nützlich",
+      "einfach",
+      "gut"
+    ],
+    "antonym": "unpraktisch",
+    "emoji": "👍"
+  },
+  {
+    "id": "v-ev-037",
+    "german": "anprobieren",
+    "vietnamese": "mặc thử, đi thử (quần áo, giày dép)",
+    "level": "A1",
+    "topicId": "a1-kleidung",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈanpʁoˌbiːʁən/",
+    "exampleDe": "Kann ich diese Hose in Größe M anprobieren?",
+    "exampleVi": "Tôi có thể mặc thử chiếc quần này cỡ M không?",
+    "relatedWords": [
+      "Kleidung",
+      "Größe",
+      "passen"
+    ],
+    "infinitive": "anprobieren",
+    "conjugation": {
+      "ich": "probiere an",
+      "du": "probierst an",
+      "erSieEs": "probiert an",
+      "wir": "probieren an",
+      "ihr": "probiert an",
+      "sieSie": "probieren an"
+    },
+    "emoji": "👗"
+  },
+  {
+    "id": "v-ev-038",
+    "german": "Sitzplatz",
+    "vietnamese": "chỗ ngồi",
+    "level": "A1",
+    "topicId": "a1-verkehr",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Sitzplätze",
+    "pronunciation": "/ˈzɪtsˌplats/",
+    "exampleDe": "Entschuldigung, ist dieser Sitzplatz noch frei?",
+    "exampleVi": "Xin lỗi, chỗ ngồi này còn trống không ạ?",
+    "relatedWords": [
+      "sitzen",
+      "Zug",
+      "reservieren"
+    ],
+    "emoji": "💺"
+  },
+  {
+    "id": "v-ev-039",
+    "german": "Haltestelle",
+    "vietnamese": "trạm dừng xe buýt, tàu điện",
+    "level": "A1",
+    "topicId": "a1-verkehr",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Haltestellen",
+    "pronunciation": "/ˈhaltəˌʃtɛlə/",
+    "exampleDe": "Die nächste Haltestelle ist direkt vor dem Rathaus.",
+    "exampleVi": "Trạm dừng tiếp theo nằm ngay trước tòa thị chính.",
+    "relatedWords": [
+      "Bus",
+      "Straßenbahn",
+      "aussteigen"
+    ],
+    "emoji": "🚏"
+  },
+  {
+    "id": "v-ev-040",
+    "german": "Fahrplan",
+    "vietnamese": "lịch chạy tàu, xe",
+    "level": "A1",
+    "topicId": "a1-verkehr",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Fahrpläne",
+    "pronunciation": "/ˈfaːɐ̯ˌplaːn/",
+    "exampleDe": "Laut Fahrplan fährt der Bus alle zehn Minuten.",
+    "exampleVi": "Theo lịch chạy xe thì cứ mười phút có một chuyến xe buýt.",
+    "relatedWords": [
+      "Abfahrt",
+      "Ankunft",
+      "Bus"
+    ],
+    "emoji": "🗓️"
+  },
+  {
+    "id": "v-ev-041",
+    "german": "Ampel",
+    "vietnamese": "đèn giao thông",
+    "level": "A1",
+    "topicId": "a1-stadt",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Ampeln",
+    "pronunciation": "/ˈampl̩/",
+    "exampleDe": "Gehen Sie an der Ampel nach links!",
+    "exampleVi": "Bạn hãy rẽ trái ở chỗ đèn giao thông nhé!",
+    "relatedWords": [
+      "Straße",
+      "Kreuzung",
+      "rot"
+    ],
+    "emoji": "🚦"
+  },
+  {
+    "id": "v-ev-042",
+    "german": "Zebrastreifen",
+    "vietnamese": "vạch kẻ đường cho người đi bộ",
+    "level": "A1",
+    "topicId": "a1-stadt",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Zebrastreifen",
+    "pronunciation": "/ˈtseːbʁaˌʃtʁaɪ̯fn̩/",
+    "exampleDe": "Autos müssen am Zebrastreifen für Fußgänger anhalten.",
+    "exampleVi": "Ô tô phải dừng lại ở vạch kẻ đường để nhường người đi bộ.",
+    "relatedWords": [
+      "Ampel",
+      "Straße",
+      "überqueren"
+    ],
+    "emoji": "🚶"
+  },
+  {
+    "id": "v-ev-043",
+    "german": "Parkhaus",
+    "vietnamese": "nhà đỗ xe nhiều tầng",
+    "level": "A1",
+    "topicId": "a1-stadt",
+    "partOfSpeech": "noun",
+    "article": "das",
+    "plural": "die Parkhäuser",
+    "pronunciation": "/ˈpaʁkˌhaʊ̯s/",
+    "exampleDe": "Im Zentrum parken wir das Auto im Parkhaus.",
+    "exampleVi": "Ở trung tâm chúng tôi gửi ô tô trong nhà đỗ xe.",
+    "relatedWords": [
+      "parken",
+      "Auto",
+      "Parkplatz"
+    ],
+    "emoji": "🅿️"
+  },
+  {
+    "id": "v-ev-044",
+    "german": "satt",
+    "vietnamese": "no bụng",
+    "level": "A1",
+    "topicId": "a1-essen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/zat/",
+    "exampleDe": "Danke, das Essen war toll, ich bin ganz satt!",
+    "exampleVi": "Cảm ơn, đồ ăn tuyệt lắm, tôi no căng rồi!",
+    "relatedWords": [
+      "essen",
+      "hungrig",
+      "lecker"
+    ],
+    "antonym": "hungrig",
+    "emoji": "😋"
+  },
+  {
+    "id": "v-ev-045",
+    "german": "hungrig",
+    "vietnamese": "đói bụng",
+    "level": "A1",
+    "topicId": "a1-essen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈhʊŋʁɪç/",
+    "exampleDe": "Wann gibt es Mittagessen? Ich bin schon sehr hungrig.",
+    "exampleVi": "Khi nào có bữa trưa vậy? Tôi đói bụng lắm rồi.",
+    "relatedWords": [
+      "Hunger",
+      "satt",
+      "essen"
+    ],
+    "antonym": "satt",
+    "emoji": "🍽️"
+  },
+  {
+    "id": "v-ev-046",
+    "german": "durstig",
+    "vietnamese": "khát nước",
+    "level": "A1",
+    "topicId": "a1-essen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈdʊʁstɪç/",
+    "exampleDe": "Nach dem Joggen bin ich immer sehr durstig.",
+    "exampleVi": "Sau khi chạy bộ tôi luôn thấy rất khát nước.",
+    "relatedWords": [
+      "Durst",
+      "trinken",
+      "Wasser"
+    ],
+    "antonym": "satt",
+    "emoji": "🥤"
+  },
+  {
+    "id": "v-ev-047",
+    "german": "salzig",
+    "vietnamese": "mặn",
+    "level": "A1",
+    "topicId": "a1-essen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈzaltsɪç/",
+    "exampleDe": "Die Suppe ist mir ein bisschen zu salzig.",
+    "exampleVi": "Món súp này với tôi hơi bị mặn một chút.",
+    "relatedWords": [
+      "Salz",
+      "süß",
+      "würzen"
+    ],
+    "antonym": "süß",
+    "emoji": "🧂"
+  },
+  {
+    "id": "v-ev-048",
+    "german": "scharf",
+    "vietnamese": "cay; sắc (dao)",
+    "level": "A1",
+    "topicId": "a1-essen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ʃaʁf/",
+    "exampleDe": "Isst du gern scharf? – Ja, ich mag Chili!",
+    "exampleVi": "Bạn có thích ăn cay không? – Có, tôi thích ớt lắm!",
+    "relatedWords": [
+      "Chili",
+      "Pfeffer",
+      "mild"
+    ],
+    "antonym": "mild",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "v-ev-049",
+    "german": "sauer",
+    "vietnamese": "chua; tức giận (khẩu ngữ)",
+    "level": "A1",
+    "topicId": "a1-essen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈzaʊ̯ɐ/",
+    "exampleDe": "Zitronen sind sehr sauer, aber gesund.",
+    "exampleVi": "Chanh rất chua nhưng tốt cho sức khỏe.",
+    "relatedWords": [
+      "Zitrone",
+      "süß",
+      "Obst"
+    ],
+    "antonym": "süß",
+    "emoji": "🍋"
+  },
+  {
+    "id": "v-ev-050",
+    "german": "bitter",
+    "vietnamese": "đắng",
+    "level": "A1",
+    "topicId": "a1-essen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈbɪtɐ/",
+    "exampleDe": "Schwarzer Kaffee ohne Zucker schmeckt mir zu bitter.",
+    "exampleVi": "Cà phê đen không đường đối với tôi có vị đắng quá.",
+    "relatedWords": [
+      "Kaffee",
+      "Schokolade",
+      "süß"
+    ],
+    "antonym": "süß",
+    "emoji": "☕"
+  },
+  {
+    "id": "v-ev-051",
+    "german": "frisch",
+    "vietnamese": "tươi mới, trong lành",
+    "level": "A1",
+    "topicId": "a1-essen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/fʁɪʃ/",
+    "exampleDe": "Auf dem Markt kaufe ich jeden Samstag frisches Gemüse.",
+    "exampleVi": "Thứ Bảy nào tôi cũng mua rau củ tươi ngoài chợ.",
+    "relatedWords": [
+      "Gemüse",
+      "Obst",
+      "Brot"
+    ],
+    "antonym": "alt",
+    "emoji": "🥬"
+  },
+  {
+    "id": "v-ev-052",
+    "german": "tiefgekühlt",
+    "vietnamese": "đông lạnh",
+    "level": "A1",
+    "topicId": "a1-essen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈtiːfɡəˌkyːlt/",
+    "exampleDe": "Tiefgekühltes Gemüse hält sich sehr lange.",
+    "exampleVi": "Rau củ đông lạnh bảo quản được rất lâu.",
+    "relatedWords": [
+      "Kühlschrank",
+      "Eis",
+      "frisch"
+    ],
+    "antonym": "frisch",
+    "emoji": "🧊"
+  },
+  {
+    "id": "v-ev-053",
+    "german": "anstoßen",
+    "vietnamese": "cụng ly",
+    "level": "A1",
+    "topicId": "a1-restaurant",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈanˌʃtoːsn̩/",
+    "exampleDe": "Wir stoßen auf deinen Geburtstag an! Prost!",
+    "exampleVi": "Chúng ta cùng cụng ly mừng sinh nhật bạn nhé! Chúc sức khỏe!",
+    "relatedWords": [
+      "Prost",
+      "Glas",
+      "feiern"
+    ],
+    "infinitive": "anstoßen",
+    "conjugation": {
+      "ich": "stoße an",
+      "du": "stößt an",
+      "erSieEs": "stößt an",
+      "wir": "stoßen an",
+      "ihr": "stoßt an",
+      "sieSie": "stoßen an"
+    },
+    "emoji": "🥂"
+  },
+  {
+    "id": "v-ev-054",
+    "german": "wiederholen",
+    "vietnamese": "nhắc lại, ôn lại",
+    "level": "A1",
+    "topicId": "a1-schule",
+    "partOfSpeech": "verb",
+    "pronunciation": "/viːdɐˈhoːlən/",
+    "exampleDe": "Können Sie das bitte noch einmal wiederholen?",
+    "exampleVi": "Ngài có thể nhắc lại câu đó một lần nữa được không ạ?",
+    "relatedWords": [
+      "lernen",
+      "üben",
+      "verstehen"
+    ],
+    "infinitive": "wiederholen",
+    "conjugation": {
+      "ich": "wiederhole",
+      "du": "wiederholst",
+      "erSieEs": "wiederholt",
+      "wir": "wiederholen",
+      "ihr": "wiederholt",
+      "sieSie": "wiederholen"
+    },
+    "emoji": "🔁"
+  },
+  {
+    "id": "v-ev-055",
+    "german": "notieren",
+    "vietnamese": "ghi chú lại",
+    "level": "A1",
+    "topicId": "a1-schule",
+    "partOfSpeech": "verb",
+    "pronunciation": "/noˈtiːʁən/",
+    "exampleDe": "Ich notiere mir deine Telefonnummer im Heft.",
+    "exampleVi": "Tôi ghi chú lại số điện thoại của bạn vào vở.",
+    "relatedWords": [
+      "Notiz",
+      "aufschreiben",
+      "Stift"
+    ],
+    "infinitive": "notieren",
+    "conjugation": {
+      "ich": "notiere",
+      "du": "notierst",
+      "erSieEs": "notiert",
+      "wir": "notieren",
+      "ihr": "notiert",
+      "sieSie": "notieren"
+    },
+    "emoji": "📝"
+  },
+  {
+    "id": "v-ev-056",
+    "german": "markieren",
+    "vietnamese": "đánh dấu, tô sáng",
+    "level": "A1",
+    "topicId": "a1-schule",
+    "partOfSpeech": "verb",
+    "pronunciation": "/maʁˈkiːʁən/",
+    "exampleDe": "Bitte markieren Sie die wichtigen Wörter im Text.",
+    "exampleVi": "Hãy đánh dấu các từ quan trọng trong đoạn văn.",
+    "relatedWords": [
+      "Text",
+      "unterstreichen",
+      "wichtig"
+    ],
+    "infinitive": "markieren",
+    "conjugation": {
+      "ich": "markiere",
+      "du": "markierst",
+      "erSieEs": "markiert",
+      "wir": "markieren",
+      "ihr": "markiert",
+      "sieSie": "markieren"
+    },
+    "emoji": "🖍️"
+  },
+  {
+    "id": "v-ev-057",
+    "german": "übersetzen",
+    "vietnamese": "dịch thuật, phiên dịch",
+    "level": "A1",
+    "topicId": "a1-schule",
+    "partOfSpeech": "verb",
+    "pronunciation": "/yːbɐˈzɛtsn̩/",
+    "exampleDe": "Kannst du diesen Satz ins Deutsche übersetzen?",
+    "exampleVi": "Bạn có thể dịch câu này sang tiếng Đức không?",
+    "relatedWords": [
+      "Sprache",
+      "Wörterbuch",
+      "bedeuten"
+    ],
+    "infinitive": "übersetzen",
+    "conjugation": {
+      "ich": "übersetze",
+      "du": "übersetzt",
+      "erSieEs": "übersetzt",
+      "wir": "übersetzen",
+      "ihr": "übersetzt",
+      "sieSie": "übersetzen"
+    },
+    "emoji": "🌐"
+  },
+  {
+    "id": "v-ev-058",
+    "german": "Einladungskarte",
+    "vietnamese": "thiệp mời",
+    "level": "A1",
+    "topicId": "a1-freizeit",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Einladungskarten",
+    "pronunciation": "/ˈaɪ̯nlaːdʊŋsˌkaʁtə/",
+    "exampleDe": "Ich schreibe heute die Einladungskarten für meine Party.",
+    "exampleVi": "Hôm nay tôi viết thiệp mời cho bữa tiệc của mình.",
+    "relatedWords": [
+      "einladen",
+      "Party",
+      "Geburtstag"
+    ],
+    "emoji": "💌"
+  },
+  {
+    "id": "v-ev-059",
+    "german": "Geschenkpapier",
+    "vietnamese": "giấy gói quà",
+    "level": "A1",
+    "topicId": "a1-freizeit",
+    "partOfSpeech": "noun",
+    "article": "das",
+    "plural": "die Geschenkpapiere",
+    "pronunciation": "/ɡəˈʃɛŋkpaˌpiːɐ̯/",
+    "exampleDe": "Hast du noch buntes Geschenkpapier für das Buch?",
+    "exampleVi": "Bạn còn giấy gói quà nhiều màu để gói cuốn sách không?",
+    "relatedWords": [
+      "Geschenk",
+      "einpacken",
+      "schenken"
+    ],
+    "emoji": "🎁"
+  },
+  {
+    "id": "v-ev-060",
+    "german": "Kopfhörer",
+    "vietnamese": "tai nghe",
+    "level": "A1",
+    "topicId": "a1-freizeit",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Kopfhörer",
+    "pronunciation": "/ˈkɔpfˌhøːʁɐ/",
+    "exampleDe": "Im Zug höre ich immer Musik mit meinen Kopfhörern.",
+    "exampleVi": "Trên tàu tôi luôn nghe nhạc bằng tai nghe của mình.",
+    "relatedWords": [
+      "Musik",
+      "hören",
+      "Handy"
+    ],
+    "emoji": "🎧"
+  },
+  {
+    "id": "v-ev-061",
+    "german": "Pflaster",
+    "vietnamese": "băng dán cá nhân (urgo)",
+    "level": "A2",
+    "topicId": "a2-arztbesuch",
+    "partOfSpeech": "noun",
+    "article": "das",
+    "plural": "die Pflaster",
+    "pronunciation": "/ˈpflastɐ/",
+    "exampleDe": "Ich habe mich am Finger geschnitten und brauche ein Pflaster.",
+    "exampleVi": "Tôi bị đứt tay ở ngón tay và cần một miếng băng dán cá nhân.",
+    "relatedWords": [
+      "Apotheke",
+      "Wunde",
+      "Salbe"
+    ],
+    "emoji": "🩹"
+  },
+  {
+    "id": "v-ev-062",
+    "german": "Salbe",
+    "vietnamese": "thuốc mỡ, kem bôi",
+    "level": "A2",
+    "topicId": "a2-arztbesuch",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Salben",
+    "pronunciation": "/ˈzalbə/",
+    "exampleDe": "Die Ärztin hat mir eine Salbe gegen die Schmerzen verschrieben.",
+    "exampleVi": "Nữ bác sĩ đã kê cho tôi một tuýp thuốc mỡ giảm đau.",
+    "relatedWords": [
+      "Rezept",
+      "Apotheke",
+      "Haut"
+    ],
+    "emoji": "🧴"
+  },
+  {
+    "id": "v-ev-063",
+    "german": "Allergie",
+    "vietnamese": "dị ứng",
+    "level": "A2",
+    "topicId": "a2-arztbesuch",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Allergien",
+    "pronunciation": "/alɛʁˈɡiː/",
+    "exampleDe": "Mein Bruder hat im Frühling eine starke Allergie gegen Pollen.",
+    "exampleVi": "Vào mùa xuân anh trai tôi bị dị ứng phấn hoa rất nặng.",
+    "relatedWords": [
+      "Tablette",
+      "Arzt",
+      "Symptom"
+    ],
+    "emoji": "🤧"
+  },
+  {
+    "id": "v-ev-064",
+    "german": "Fieberthermometer",
+    "vietnamese": "nhiệt kế đo sốt",
+    "level": "A2",
+    "topicId": "a2-arztbesuch",
+    "partOfSpeech": "noun",
+    "article": "das",
+    "plural": "die Fieberthermometer",
+    "pronunciation": "/ˈfiːbɐtɛʁmoˌmeːtɐ/",
+    "exampleDe": "Mit dem Fieberthermometer messe ich meine Temperatur.",
+    "exampleVi": "Tôi đo thân nhiệt của mình bằng nhiệt kế đo sốt.",
+    "relatedWords": [
+      "Fieber",
+      "krank",
+      "messen"
+    ],
+    "emoji": "🌡️"
+  },
+  {
+    "id": "v-ev-065",
+    "german": "Schmerztablette",
+    "vietnamese": "viên thuốc giảm đau",
+    "level": "A2",
+    "topicId": "a2-arztbesuch",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Schmerztabletten",
+    "pronunciation": "/ˈʃmɛʁtstablɛtə/",
+    "exampleDe": "Bei starken Kopfschmerzen nehme ich eine Schmerztablette.",
+    "exampleVi": "Khi bị đau đầu dữ dội tôi uống một viên thuốc giảm đau.",
+    "relatedWords": [
+      "Schmerzen",
+      "Apotheke",
+      "einnehmen"
+    ],
+    "emoji": "💊"
+  },
+  {
+    "id": "v-ev-066",
+    "german": "Blutdruck",
+    "vietnamese": "huyết áp",
+    "level": "A2",
+    "topicId": "a2-gesundheit",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "kein Plural",
+    "pronunciation": "/ˈbluːtˌdʁʊk/",
+    "exampleDe": "Die Krankenschwester misst zuerst meinen Blutdruck.",
+    "exampleVi": "Cô y tá đo huyết áp cho tôi trước tiên.",
+    "relatedWords": [
+      "Herz",
+      "messen",
+      "gesund"
+    ],
+    "emoji": "🩺"
+  },
+  {
+    "id": "v-ev-067",
+    "german": "Impfung",
+    "vietnamese": "tiêm chủng, mũi tiêm phòng",
+    "level": "A2",
+    "topicId": "a2-gesundheit",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Impfungen",
+    "pronunciation": "/ˈɪmpfʊŋ/",
+    "exampleDe": "Vor der Reise brauche ich noch eine Impfung.",
+    "exampleVi": "Trước chuyến đi tôi vẫn cần tiêm một mũi phòng bệnh.",
+    "relatedWords": [
+      "impfen",
+      "Arzt",
+      "Schutz"
+    ],
+    "emoji": "💉"
+  },
+  {
+    "id": "v-ev-068",
+    "german": "Mittagspause",
+    "vietnamese": "giờ nghỉ trưa",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Mittagspausen",
+    "pronunciation": "/ˈmɪtaːksˌpaʊ̯zə/",
+    "exampleDe": "In der Mittagspause gehe ich oft mit Kollegen in die Kantine.",
+    "exampleVi": "Vào giờ nghỉ trưa tôi thường đi ăn ở căng tin cùng đồng nghiệp.",
+    "relatedWords": [
+      "Pause",
+      "Kantine",
+      "Kollege"
+    ],
+    "emoji": "🥪"
+  },
+  {
+    "id": "v-ev-069",
+    "german": "Urlaubsantrag",
+    "vietnamese": "đơn xin nghỉ phép",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Urlaubsanträge",
+    "pronunciation": "/ˈuːɐ̯laʊ̯psˌʔantʁaːk/",
+    "exampleDe": "Ich muss meinen Urlaubsantrag bis Freitag beim Chef abgeben.",
+    "exampleVi": "Tôi phải nộp đơn xin nghỉ phép cho sếp trước thứ Sáu.",
+    "relatedWords": [
+      "Urlaub",
+      "Chef",
+      "Antrag"
+    ],
+    "emoji": "📋"
+  },
+  {
+    "id": "v-ev-070",
+    "german": "Gehaltserhöhung",
+    "vietnamese": "sự tăng lương",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Gehaltserhöhungen",
+    "pronunciation": "/ɡəˈhaltsʔɛɐ̯ˌhøːʊŋ/",
+    "exampleDe": "Nach zwei Jahren in der Firma bittet sie um eine Gehaltserhöhung.",
+    "exampleVi": "Sau hai năm làm việc ở công ty cô ấy đề nghị được tăng lương.",
+    "relatedWords": [
+      "Gehalt",
+      "Lohn",
+      "Vertrag"
+    ],
+    "emoji": "📈"
+  },
+  {
+    "id": "v-ev-071",
+    "german": "Kopierer",
+    "vietnamese": "máy photocopy",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Kopierer",
+    "pronunciation": "/koˈpiːʁɐ/",
+    "exampleDe": "Der Kopierer im Flur hat leider kein Papier mehr.",
+    "exampleVi": "Tiếc quá, máy photocopy ngoài hành lang hết giấy rồi.",
+    "relatedWords": [
+      "kopieren",
+      "Papier",
+      "Drucker"
+    ],
+    "emoji": "📠"
+  },
+  {
+    "id": "v-ev-072",
+    "german": "Drucker",
+    "vietnamese": "máy in",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Drucker",
+    "pronunciation": "/ˈdʁʊkɐ/",
+    "exampleDe": "Der Drucker funktioniert nicht, ich kann das Dokument nicht ausdrucken.",
+    "exampleVi": "Máy in bị hỏng rồi, tôi không thể in tài liệu ra được.",
+    "relatedWords": [
+      "ausdrucken",
+      "Büro",
+      "Kopierer"
+    ],
+    "emoji": "🖨️"
+  },
+  {
+    "id": "v-ev-073",
+    "german": "Datei",
+    "vietnamese": "tệp tin (file)",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Dateien",
+    "pronunciation": "/daˈtaɪ̯/",
+    "exampleDe": "Ich schicke dir die Datei als Anhang per E-Mail.",
+    "exampleVi": "Tôi gửi cho bạn tệp tin đính kèm qua email nhé.",
+    "relatedWords": [
+      "Ordner",
+      "Computer",
+      "speichern"
+    ],
+    "emoji": "📄"
+  },
+  {
+    "id": "v-ev-074",
+    "german": "Ordner",
+    "vietnamese": "thư mục; bìa kẹp hồ sơ",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Ordner",
+    "pronunciation": "/ˈɔʁdnɐ/",
+    "exampleDe": "Alle Rechnungen liegen im blauen Ordner im Regal.",
+    "exampleVi": "Tất cả hóa đơn nằm trong tập hồ sơ màu xanh trên kệ.",
+    "relatedWords": [
+      "Datei",
+      "Dokument",
+      "ordnen"
+    ],
+    "emoji": "📁"
+  },
+  {
+    "id": "v-ev-075",
+    "german": "Passwort",
+    "vietnamese": "mật khẩu",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "noun",
+    "article": "das",
+    "plural": "die Passwörter",
+    "pronunciation": "/ˈpasˌvɔʁt/",
+    "exampleDe": "Bitte wählen Sie ein sicheres Passwort mit mindestens acht Zeichen.",
+    "exampleVi": "Vui lòng chọn một mật khẩu an toàn có ít nhất tám ký tự.",
+    "relatedWords": [
+      "anmelden",
+      "sicher",
+      "Computer"
+    ],
+    "emoji": "🔐"
+  },
+  {
+    "id": "v-ev-076",
+    "german": "ausdrucken",
+    "vietnamese": "in ra (tài liệu)",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈaʊ̯sˌdʁʊkn̩/",
+    "exampleDe": "Ich drucke die Fahrkarte vor der Reise noch aus.",
+    "exampleVi": "Tôi in vé tàu ra trước chuyến đi.",
+    "relatedWords": [
+      "Drucker",
+      "Papier",
+      "Dokument"
+    ],
+    "infinitive": "ausdrucken",
+    "conjugation": {
+      "ich": "drucke aus",
+      "du": "druckst aus",
+      "erSieEs": "druckt aus",
+      "wir": "drucken aus",
+      "ihr": "druckt aus",
+      "sieSie": "drucken aus"
+    },
+    "emoji": "🖨️"
+  },
+  {
+    "id": "v-ev-077",
+    "german": "herunterladen",
+    "vietnamese": "tải xuống (tệp tin, ứng dụng)",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "verb",
+    "pronunciation": "/hɛˈʁʊntɐˌlaːdn̩/",
+    "exampleDe": "Du kannst das Formular einfach von der Website herunterladen.",
+    "exampleVi": "Bạn có thể dễ dàng tải mẫu đơn xuống từ trang web.",
+    "relatedWords": [
+      "Datei",
+      "Internet",
+      "App"
+    ],
+    "infinitive": "herunterladen",
+    "conjugation": {
+      "ich": "lade herunter",
+      "du": "lädst herunter",
+      "erSieEs": "lädt herunter",
+      "wir": "laden herunter",
+      "ihr": "ladet herunter",
+      "sieSie": "laden herunter"
+    },
+    "emoji": "⬇️"
+  },
+  {
+    "id": "v-ev-078",
+    "german": "vorschlagen",
+    "vietnamese": "đề xuất, gợi ý",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈfoːɐ̯ˌʃlaːɡn̩/",
+    "exampleDe": "Ich schlage vor, dass wir das Treffen auf Dienstag verschieben.",
+    "exampleVi": "Tôi đề xuất chúng ta dời cuộc họp sang thứ Ba.",
+    "relatedWords": [
+      "Vorschlag",
+      "Idee",
+      "zustimmen"
+    ],
+    "infinitive": "vorschlagen",
+    "conjugation": {
+      "ich": "schlage vor",
+      "du": "schlägst vor",
+      "erSieEs": "schlägt vor",
+      "wir": "schlagen vor",
+      "ihr": "schlagt vor",
+      "sieSie": "schlagen vor"
+    },
+    "emoji": "💡"
+  },
+  {
+    "id": "v-ev-079",
+    "german": "zustimmen",
+    "vietnamese": "đồng ý, tán thành",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈtsuːˌʃtɪmən/",
+    "exampleDe": "Alle Kolleginnen stimmen dem neuen Plan zu.",
+    "exampleVi": "Tất cả các nữ đồng nghiệp đều tán thành kế hoạch mới.",
+    "relatedWords": [
+      "einverstanden",
+      "ablehnen",
+      "Meinung"
+    ],
+    "infinitive": "zustimmen",
+    "conjugation": {
+      "ich": "stimme zu",
+      "du": "stimmst zu",
+      "erSieEs": "stimmt zu",
+      "wir": "stimmen zu",
+      "ihr": "stimmt zu",
+      "sieSie": "stimmen zu"
+    },
+    "emoji": "✅"
+  },
+  {
+    "id": "v-ev-080",
+    "german": "nützlich",
+    "vietnamese": "hữu ích, có ích",
+    "level": "A2",
+    "topicId": "a2-arbeit",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈnʏtslɪç/",
+    "exampleDe": "Deine Tipps für das Bewerbungsgespräch waren sehr nützlich.",
+    "exampleVi": "Những mẹo của bạn cho buổi phỏng vấn xin việc rất hữu ích.",
+    "relatedWords": [
+      "praktisch",
+      "hilfreich",
+      "sinnvoll"
+    ],
+    "antonym": "nutzlos",
+    "emoji": "🛠️"
+  },
+  {
+    "id": "v-ev-081",
+    "german": "Anschlusszug",
+    "vietnamese": "chuyến tàu nối chuyến",
+    "level": "A2",
+    "topicId": "a2-reisen",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Anschlusszüge",
+    "pronunciation": "/ˈanʃlʊsˌtsuːk/",
+    "exampleDe": "Wegen der Verspätung habe ich meinen Anschlusszug verpasst.",
+    "exampleVi": "Vì tàu đến trễ nên tôi đã lỡ chuyến tàu nối chuyến.",
+    "relatedWords": [
+      "umsteigen",
+      "Verspätung",
+      "Bahnhof"
+    ],
+    "emoji": "🚆"
+  },
+  {
+    "id": "v-ev-082",
+    "german": "umbuchen",
+    "vietnamese": "đổi vé, đổi lịch đặt",
+    "level": "A2",
+    "topicId": "a2-reisen",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈʊmˌbuːxn̩/",
+    "exampleDe": "Kann ich meinen Flug auf nächsten Montag umbuchen?",
+    "exampleVi": "Tôi có thể đổi chuyến bay của mình sang thứ Hai tuần tới không?",
+    "relatedWords": [
+      "buchen",
+      "stornieren",
+      "Flug"
+    ],
+    "infinitive": "umbuchen",
+    "conjugation": {
+      "ich": "buche um",
+      "du": "buchst um",
+      "erSieEs": "bucht um",
+      "wir": "buchen um",
+      "ihr": "bucht um",
+      "sieSie": "buchen um"
+    },
+    "emoji": "🔄"
+  },
+  {
+    "id": "v-ev-083",
+    "german": "einpacken",
+    "vietnamese": "đóng gói (hành lý, đồ đạc)",
+    "level": "A2",
+    "topicId": "a2-reisen",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈaɪ̯nˌpakn̩/",
+    "exampleDe": "Für die Berge packe ich auf jeden Fall eine warme Jacke ein.",
+    "exampleVi": "Đi lên núi thì kiểu gì tôi cũng xếp một chiếc áo khoác ấm vào vali.",
+    "relatedWords": [
+      "Koffer",
+      "auspacken",
+      "mitnehmen"
+    ],
+    "infinitive": "einpacken",
+    "conjugation": {
+      "ich": "packe ein",
+      "du": "packst ein",
+      "erSieEs": "packt ein",
+      "wir": "packen ein",
+      "ihr": "packt ein",
+      "sieSie": "packen ein"
+    },
+    "emoji": "🧳"
+  },
+  {
+    "id": "v-ev-084",
+    "german": "barrierefrei",
+    "vietnamese": "không rào cản (thuận tiện cho xe lăn)",
+    "level": "A2",
+    "topicId": "a2-reisen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/baˈʁi̯eːʁəˌfʁaɪ̯/",
+    "exampleDe": "Der neue Bahnhof ist komplett barrierefrei mit Aufzügen.",
+    "exampleVi": "Nhà ga mới hoàn toàn không có rào cản với hệ thống thang máy.",
+    "relatedWords": [
+      "Aufzug",
+      "Rollstuhl",
+      "Zugang"
+    ],
+    "antonym": "unzugänglich",
+    "emoji": "♿"
+  },
+  {
+    "id": "v-ev-085",
+    "german": "stornieren",
+    "vietnamese": "hủy đặt chỗ, hủy vé",
+    "level": "A2",
+    "topicId": "a2-urlaub",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ʃtɔʁˈniːʁən/",
+    "exampleDe": "Bis zwei Tage vor Anreise können Sie das Hotelzimmer kostenlos stornieren.",
+    "exampleVi": "Trước ngày nhận phòng hai ngày quý khách có thể hủy phòng khách sạn miễn phí.",
+    "relatedWords": [
+      "Hotel",
+      "umbuchen",
+      "absagen"
+    ],
+    "infinitive": "stornieren",
+    "conjugation": {
+      "ich": "storniere",
+      "du": "stornierst",
+      "erSieEs": "storniert",
+      "wir": "stornieren",
+      "ihr": "storniert",
+      "sieSie": "stornieren"
+    },
+    "emoji": "❌"
+  },
+  {
+    "id": "v-ev-086",
+    "german": "auspacken",
+    "vietnamese": "mở hành lý, bóc gói hàng",
+    "level": "A2",
+    "topicId": "a2-urlaub",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈaʊ̯sˌpakn̩/",
+    "exampleDe": "Nach der Ankunft im Hotel packe ich zuerst meinen Koffer aus.",
+    "exampleVi": "Sau khi đến khách sạn việc đầu tiên tôi làm là mở vali dỡ đồ.",
+    "relatedWords": [
+      "Koffer",
+      "einpacken",
+      "Geschenk"
+    ],
+    "infinitive": "auspacken",
+    "conjugation": {
+      "ich": "packe aus",
+      "du": "packst aus",
+      "erSieEs": "packt aus",
+      "wir": "packen aus",
+      "ihr": "packt aus",
+      "sieSie": "packen aus"
+    },
+    "emoji": "📦"
+  },
+  {
+    "id": "v-ev-087",
+    "german": "einzahlen",
+    "vietnamese": "nộp tiền vào tài khoản",
+    "level": "A2",
+    "topicId": "a2-bank-post",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈaɪ̯nˌtsaːlən/",
+    "exampleDe": "Ich möchte 200 Euro am Automaten auf mein Konto einzahlen.",
+    "exampleVi": "Tôi muốn nộp 200 Euro vào tài khoản tại cây ATM.",
+    "relatedWords": [
+      "abheben",
+      "Konto",
+      "Bank"
+    ],
+    "infinitive": "einzahlen",
+    "conjugation": {
+      "ich": "zahle ein",
+      "du": "zahlst ein",
+      "erSieEs": "zahlt ein",
+      "wir": "zahlen ein",
+      "ihr": "zahlt ein",
+      "sieSie": "zahlen ein"
+    },
+    "emoji": "🏦"
+  },
+  {
+    "id": "v-ev-088",
+    "german": "Kontoauszug",
+    "vietnamese": "sao kê tài khoản ngân hàng",
+    "level": "A2",
+    "topicId": "a2-bank-post",
+    "partOfSpeech": "noun",
+    "article": "der",
+    "plural": "die Kontoauszüge",
+    "pronunciation": "/ˈkɔntoˌʔaʊ̯stsuːk/",
+    "exampleDe": "Ich kontrolliere jeden Monat meinen Kontoauszug online.",
+    "exampleVi": "Tháng nào tôi cũng kiểm tra sao kê tài khoản trực tuyến.",
+    "relatedWords": [
+      "Konto",
+      "Bank",
+      "Überweisung"
+    ],
+    "emoji": "📑"
+  },
+  {
+    "id": "v-ev-089",
+    "german": "Geheimzahl",
+    "vietnamese": "mã PIN (thẻ ngân hàng)",
+    "level": "A2",
+    "topicId": "a2-bank-post",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Geheimzahlen",
+    "pronunciation": "/ɡəˈhaɪ̯mˌtsaːl/",
+    "exampleDe": "Bitte geben Sie jetzt Ihre Geheimzahl ein.",
+    "exampleVi": "Vui lòng nhập mã PIN của quý khách ngay bây giờ.",
+    "relatedWords": [
+      "EC-Karte",
+      "Geldautomat",
+      "Passwort"
+    ],
+    "emoji": "🔢"
+  },
+  {
+    "id": "v-ev-090",
+    "german": "umtauschen",
+    "vietnamese": "đổi trả hàng",
+    "level": "A2",
+    "topicId": "a2-dienstleistungen",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈʊmˌtaʊ̯ʃn̩/",
+    "exampleDe": "Der Pullover ist zu klein, ich möchte ihn gern umtauschen.",
+    "exampleVi": "Chiếc áo len này bị chật quá, tôi muốn đổi sang chiếc khác.",
+    "relatedWords": [
+      "Kassenbon",
+      "reklamieren",
+      "Größe"
+    ],
+    "infinitive": "umtauschen",
+    "conjugation": {
+      "ich": "tausche um",
+      "du": "tauschst um",
+      "erSieEs": "tauscht um",
+      "wir": "tauschen um",
+      "ihr": "tauscht um",
+      "sieSie": "tauschen um"
+    },
+    "emoji": "🔁"
+  },
+  {
+    "id": "v-ev-091",
+    "german": "vergleichen",
+    "vietnamese": "so sánh",
+    "level": "A2",
+    "topicId": "a2-dienstleistungen",
+    "partOfSpeech": "verb",
+    "pronunciation": "/fɛɐ̯ˈɡlaɪ̯çn̩/",
+    "exampleDe": "Vor dem Kauf vergleiche ich immer die Preise im Internet.",
+    "exampleVi": "Trước khi mua hàng tôi luôn so sánh giá trên mạng.",
+    "relatedWords": [
+      "Preis",
+      "Angebot",
+      "Unterschied"
+    ],
+    "infinitive": "vergleichen",
+    "conjugation": {
+      "ich": "vergleiche",
+      "du": "vergleichst",
+      "erSieEs": "vergleicht",
+      "wir": "vergleichen",
+      "ihr": "vergleicht",
+      "sieSie": "vergleichen"
+    },
+    "emoji": "⚖️"
+  },
+  {
+    "id": "v-ev-092",
+    "german": "kostenpflichtig",
+    "vietnamese": "có tính phí",
+    "level": "A2",
+    "topicId": "a2-dienstleistungen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈkɔstn̩ˌpflɪçtɪç/",
+    "exampleDe": "Das Parken vor dem Krankenhaus ist kostenpflichtig.",
+    "exampleVi": "Việc đỗ xe trước bệnh viện có tính phí.",
+    "relatedWords": [
+      "Gebühr",
+      "bezahlen",
+      "kostenlos"
+    ],
+    "antonym": "kostenlos",
+    "emoji": "💶"
+  },
+  {
+    "id": "v-ev-093",
+    "german": "reklamieren",
+    "vietnamese": "khiếu nại (hàng lỗi, dịch vụ)",
+    "level": "A2",
+    "topicId": "a2-probleme",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ʁeklaˈmiːʁən/",
+    "exampleDe": "Die neue Kaffeemaschine ist kaputt, ich muss sie reklamieren.",
+    "exampleVi": "Máy pha cà phê mới bị hỏng rồi, tôi phải mang đi khiếu nại.",
+    "relatedWords": [
+      "kaputt",
+      "Garantie",
+      "umtauschen"
+    ],
+    "infinitive": "reklamieren",
+    "conjugation": {
+      "ich": "reklamiere",
+      "du": "reklamierst",
+      "erSieEs": "reklamiert",
+      "wir": "reklamieren",
+      "ihr": "reklamiert",
+      "sieSie": "reklamieren"
+    },
+    "emoji": "🗣️"
+  },
+  {
+    "id": "v-ev-094",
+    "german": "Umleitung",
+    "vietnamese": "đường vòng, phân luồng giao thông",
+    "level": "A2",
+    "topicId": "a2-probleme",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Umleitungen",
+    "pronunciation": "/ˈʊmˌlaɪ̯tʊŋ/",
+    "exampleDe": "Wegen einer Baustelle gibt es heute eine Umleitung.",
+    "exampleVi": "Vì có công trình thi công nên hôm nay phải đi đường vòng.",
+    "relatedWords": [
+      "Baustelle",
+      "Straße",
+      "Stau"
+    ],
+    "emoji": "🚧"
+  },
+  {
+    "id": "v-ev-095",
+    "german": "notwendig",
+    "vietnamese": "cần thiết",
+    "level": "A2",
+    "topicId": "a2-probleme",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈnoːtˌvɛndɪç/",
+    "exampleDe": "Für die Anmeldung ist ein gültiger Reisepass notwendig.",
+    "exampleVi": "Để đăng ký cư trú thì hộ chiếu còn hạn là giấy tờ cần thiết.",
+    "relatedWords": [
+      "wichtig",
+      "brauchen",
+      "dringend"
+    ],
+    "antonym": "unnötig",
+    "emoji": "❗"
+  },
+  {
+    "id": "v-ev-096",
+    "german": "Nachbarschaft",
+    "vietnamese": "khu phố, tình hàng xóm",
+    "level": "A2",
+    "topicId": "a2-wohnungssuche",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "die Nachbarschaften",
+    "pronunciation": "/ˈnaxbaːɐ̯ʃaft/",
+    "exampleDe": "Die Nachbarschaft hier ist sehr ruhig und freundlich.",
+    "exampleVi": "Khu phố hàng xóm ở đây rất yên tĩnh và thân thiện.",
+    "relatedWords": [
+      "Nachbar",
+      "Wohnung",
+      "ruhig"
+    ],
+    "emoji": "🏘️"
+  },
+  {
+    "id": "v-ev-097",
+    "german": "Mülltrennung",
+    "vietnamese": "việc phân loại rác",
+    "level": "A2",
+    "topicId": "a2-wohnungssuche",
+    "partOfSpeech": "noun",
+    "article": "die",
+    "plural": "kein Plural",
+    "pronunciation": "/ˈmʏlˌtʁɛnʊŋ/",
+    "exampleDe": "In Deutschland ist die Mülltrennung in Papier, Plastik und Restmüll wichtig.",
+    "exampleVi": "Ở Đức việc phân loại rác thành giấy, nhựa và rác sinh hoạt rất quan trọng.",
+    "relatedWords": [
+      "Müll",
+      "Umwelt",
+      "Hausordnung"
+    ],
+    "emoji": "♻️"
+  },
+  {
+    "id": "v-ev-098",
+    "german": "ablehnen",
+    "vietnamese": "từ chối",
+    "level": "A2",
+    "topicId": "a2-termine",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈapˌleːnən/",
+    "exampleDe": "Leider muss ich die Einladung aus Zeitgründen ablehnen.",
+    "exampleVi": "Tiếc là tôi phải từ chối lời mời vì lý do thời gian.",
+    "relatedWords": [
+      "absagen",
+      "zustimmen",
+      "Angebot"
+    ],
+    "infinitive": "ablehnen",
+    "conjugation": {
+      "ich": "lehne ab",
+      "du": "lehnst ab",
+      "erSieEs": "lehnt ab",
+      "wir": "lehnen ab",
+      "ihr": "lehnt ab",
+      "sieSie": "lehnen ab"
+    },
+    "emoji": "🙅"
+  },
+  {
+    "id": "v-ev-099",
+    "german": "nachdenken",
+    "vietnamese": "suy nghĩ kỹ, cân nhắc",
+    "level": "A2",
+    "topicId": "a2-zukunft",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈnaːxˌdɛŋkn̩/",
+    "exampleDe": "Ich muss über dieses Jobangebot noch in Ruhe nachdenken.",
+    "exampleVi": "Tôi vẫn cần bình tĩnh suy nghĩ kỹ về lời mời làm việc này.",
+    "relatedWords": [
+      "denken",
+      "entscheiden",
+      "Plan"
+    ],
+    "infinitive": "nachdenken",
+    "conjugation": {
+      "ich": "denke nach",
+      "du": "denkst nach",
+      "erSieEs": "denkt nach",
+      "wir": "denken nach",
+      "ihr": "denkt nach",
+      "sieSie": "denken nach"
+    },
+    "emoji": "🤔"
+  },
+  {
+    "id": "v-ev-100",
+    "german": "aufgeregt",
+    "vietnamese": "hồi hộp, phấn khích",
+    "level": "A2",
+    "topicId": "a2-gefuehle",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈaʊ̯fɡəˌʁeːkt/",
+    "exampleDe": "Vor meiner ersten Reise allein bin ich ziemlich aufgeregt.",
+    "exampleVi": "Trước chuyến đi du lịch một mình đầu tiên tôi thấy khá hồi hộp.",
+    "relatedWords": [
+      "nervös",
+      "freuen",
+      "ruhig"
+    ],
+    "antonym": "ruhig",
+    "emoji": "🤩"
+  }
+]
